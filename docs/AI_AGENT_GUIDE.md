@@ -10,7 +10,7 @@ This guide is for Claude and any other AI coding agent working in this repositor
 - Use `cn` from `@/core/utils/cn` to compose class names.
 - Use `useAPI` from `@/core/hooks/useAPI` for client-side API calls. Do not call `axios`, `fetch`, or `httpClient` directly from feature components.
 - Add new endpoint definitions under `src/core/services/**/apis.ts`, then register the service scope in `src/core/services/apis.ts`.
-- Before any Next.js-specific change, read the relevant version-matched docs in `node_modules/next/dist/docs/`. This project uses Next.js `16.2.7`.
+- Before any Next.js-specific change, read the relevant version-matched docs in `node_modules/next/dist/docs/`. See `package.json` for the installed Next.js version.
 
 ## Project Structure
 
