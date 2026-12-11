@@ -4,11 +4,11 @@ An admin panel built with Next.js, TypeScript, and shadcn/ui. It includes a dash
 
 ## Getting started
 
-Use Node.js 20.9 or later and npm.
+Use Node.js 20.9 or later and pnpm 12.14.0.
 
 ```bash
-npm ci
-npm run dev
+pnpm install --frozen-lockfile
+pnpm dev
 ```
 
 Open [localhost:3000](http://localhost:3000). The home route redirects to `/login`.
@@ -17,8 +17,8 @@ Open [localhost:3000](http://localhost:3000). The home route redirects to `/logi
 
 | Command | Purpose |
 | --- | --- |
-| `npm run lint` | Check formatting and lint rules with Biome. |
-| `npm run build` | Create a production build. The build downloads Inter and Geist Mono from Google Fonts. |
-| `npm start` | Run the production server after building. |
+| `pnpm lint` | Check formatting and lint rules with Biome. |
+| `pnpm build` | Create a production build. The build downloads Inter and Geist Mono from Google Fonts. |
+| `pnpm start` | Run the production server after building. |
 
 See the [documentation index](docs/INDEX.md) for the project structure and development guides.

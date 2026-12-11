@@ -1,0 +1,3 @@
+allowBuilds:
+  msw@2.14.6: false
+  sharp@0.34.5: true

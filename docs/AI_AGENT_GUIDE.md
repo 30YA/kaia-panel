@@ -230,7 +230,7 @@ Before changing a specific area, read the matching internal guide:
 - Use `@/...` imports.
 - Before adding a dependency, check whether the project already has a suitable component, utility, or package.
 - Keep interactive components small and client-side; keep pages and layouts as Server Components when possible.
-- After code changes, run at least `npm run lint`. For larger changes, run `npm run build`.
+- After code changes, run at least `pnpm lint`. For larger changes, run `pnpm build`.
 
 ## Do Not Do This
 

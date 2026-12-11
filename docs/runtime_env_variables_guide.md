@@ -406,7 +406,7 @@ docker run -e NEXT_PUBLIC_ANALYTICS_ID=G-XXXXXXXXXX your-image
 - [ ] متغیر به `PUBLIC_ENV_KEYS` در `route.ts` اضافه شده
 - [ ] متغیر در `.env.local` برای توسعه تعریف شده
 - [ ] در کد فقط از `getEnv()` یا `getServerEnv()` استفاده شده (**نه** `process.env`)
-- [ ] TypeScript errors وجود ندارد (`npm run build`)
+- [ ] TypeScript errors وجود ندارد (`pnpm build`)
 - [ ] متغیر در `docker-compose.yml` (و `docker-compose-test.yml` در صورت نیاز) اضافه شده
 - [ ] جدول «متغیرهای پشتیبانی شده» در این داکیومنت به‌روز شده
 
@@ -428,7 +428,7 @@ docker run -e NEXT_PUBLIC_ANALYTICS_ID=G-XXXXXXXXXX your-image
 **راه‌حل**:
 ```bash
 # 1. Build جدید بسازید
-npm run build
+pnpm build
 
 # 2. Docker image جدید بسازید
 docker build -t your-image-name .

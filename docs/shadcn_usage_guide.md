@@ -15,7 +15,7 @@ shadcn/ui یک مجموعه کامپوننت‌های قابل کپی و تنظ�
 
 ### 2. وابستگی‌های نصب شده:
 ```bash
-npm install tailwindcss-animate class-variance-authority lucide-react @radix-ui/react-slot
+pnpm add tailwindcss-animate class-variance-authority lucide-react @radix-ui/react-slot
 ```
 
 ### 3. ساختار دایرکتری:
@@ -36,12 +36,12 @@ src/
 ### اضافه کردن کامپوننت جدید:
 ```bash
 # روش خودکار (نیاز به اتصال اینترنت)
-npx shadcn add [component-name]
+pnpm exec shadcn add [component-name]
 
 # مثال:
-npx shadcn add button
-npx shadcn add card
-npx shadcn add input
+pnpm exec shadcn add button
+pnpm exec shadcn add card
+pnpm exec shadcn add input
 ```
 
 ### استفاده در کامپوننت‌ها:
@@ -162,8 +162,8 @@ import { Button } from "@/shared/components/ui/button";
 
 ```bash
 # CLI را به‌روزرسانی کنید
-npm update shadcn
+pnpm update shadcn
 
 # کامپوننت‌های موجود را به‌روزرسانی کنید
-npx shadcn@latest diff
+pnpm dlx shadcn@latest diff
 ```

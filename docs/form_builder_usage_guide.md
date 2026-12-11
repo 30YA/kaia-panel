@@ -8,10 +8,10 @@
 ## نصب پکیج‌های لازم
 
 ``` bash
-npm install react-hook-form zod @hookform/resolvers
-npx shadcn-ui init
-npx shadcn-ui add input button label
-npm install react-day-picker date-fns
+pnpm add react-hook-form zod @hookform/resolvers
+pnpm exec shadcn init
+pnpm exec shadcn add input button label
+pnpm add react-day-picker date-fns
 ```
 
 ------------------------------------------------------------------------
