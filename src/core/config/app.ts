@@ -2,6 +2,7 @@ export type Direction = "ltr" | "rtl";
 export type Locale = "en" | "fa";
 
 export interface AppConfig {
+  name: string;
   direction: Direction;
   locale: Locale;
 }
@@ -14,6 +15,7 @@ export interface AppConfig {
  * direction: "rtl" → Vazirmatn font, right-to-left
  */
 export const appConfig: AppConfig = {
+  name: "kaia-panel",
   direction: "rtl",
   locale: "fa",
 };

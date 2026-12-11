@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { appConfig } from "@/core/config";
 import { Button } from "@/shared/components/ui/button";
 import { Input } from "@/shared/components/ui/input";
 import { Label } from "@/shared/components/ui/label";
@@ -30,8 +31,8 @@ export function LoginForm() {
       <div className="w-full max-w-sm space-y-6">
         {/* Logo */}
         <div className="flex items-center gap-2">
-          <Image src={'/images/logo/mofid.svg'} width={35} className="rounded-md" height={35} alt="Logo" />
-          <span className="text-base font-semibold">کارگزاری مفید</span>
+          <Command aria-hidden="true" className="size-5" />
+          <span className="text-base font-semibold">{appConfig.name}</span>
         </div>
 
         {/* Header */}

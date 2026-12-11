@@ -1,7 +1,7 @@
 import { ChatLayout } from "@/features/chat";
 
 export const metadata = {
-  title: "پیام‌ها | پنل شدکس",
+  title: "پیام‌ها",
   description: "گفتگوها و پیام‌های شما",
 };
 

@@ -54,7 +54,6 @@ import {
   SidebarRail,
   useSidebar,
 } from "@/shared/components/ui/sidebar";
-import Image from "next/image";
 
 type NavLink = {
   label: string;
@@ -127,10 +126,10 @@ export function AppSidebar() {
             <SidebarMenuButton size="lg" asChild>
               <Link href="/dashboard">
                 <div className="flex aspect-square size-8 items-center justify-center rounded-md bg-primary text-primary-foreground">
-                  <Image src="/images/logo/mofid.svg" className="rounded-md" width={35} height={35} alt="Logo" />
+                  <Command aria-hidden="true" className="size-4" />
                 </div>
                 <div className="flex flex-col gap-0.5 justify-start leading-none">
-                  <span className="font-semibold">کارگزاری مفید</span>
+                  <span className="font-semibold">{appConfig.name}</span>
                   <span className="text-xs text-muted-foreground text-right">نسخه ۱.۰.۰</span>
                 </div>
               </Link>

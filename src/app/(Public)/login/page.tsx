@@ -1,7 +1,7 @@
 import { LoginFeature } from "@/features/login";
 
 export const metadata = {
-  title: "ورود | پنل شدکس",
+  title: "ورود",
   description: "ورود به حساب کاربری",
 };
 

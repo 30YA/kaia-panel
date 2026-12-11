@@ -5,6 +5,6 @@ export default function AiChatPage() {
 }
 
 export const metadata = {
-  title: "چت هوش مصنوعی | پنل شدکس",
+  title: "چت هوش مصنوعی",
   description: "گفتگو با دستیار هوش مصنوعی",
 };

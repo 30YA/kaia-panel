@@ -1,7 +1,7 @@
 import { FileUploadShowcaseFeature } from "@/features/file-upload-showcase";
 
 export const metadata = {
-  title: "بارگذاری فایل | پنل شدکس",
+  title: "بارگذاری فایل",
   description: "نمایش امکانات بارگذاری فایل",
 };
 

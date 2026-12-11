@@ -1,4 +1,4 @@
-# Kaia Panel
+# kaia-panel
 
 An admin panel built with Next.js, TypeScript, and shadcn/ui. It includes a dashboard, a customer data grid, a file upload demo, messaging, and an AI chat interface.
 

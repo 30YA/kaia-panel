@@ -1,7 +1,7 @@
 import { PricingFeature } from "@/features/pricing";
 
 export const metadata = {
-  title: "قیمت‌گذاری | پنل شدکس",
+  title: "قیمت‌گذاری",
   description: "پلن‌ها و قیمت‌های اشتراک",
 };
 

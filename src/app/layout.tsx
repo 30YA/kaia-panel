@@ -15,7 +15,10 @@ const activeFontFamily = isRtl
 const activeFontClass = isRtl ? "" : inter.variable;
 
 export const metadata: Metadata = {
-  title: "پنل شدکس",
+  title: {
+    default: appConfig.name,
+    template: `%s | ${appConfig.name}`,
+  },
   description: "پنل مدیریت ساخته شده با Next.js و shadcn/ui",
 };
 

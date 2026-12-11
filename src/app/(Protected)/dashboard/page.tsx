@@ -1,7 +1,7 @@
 import { DashboardFeature } from "@/features/dashboard";
 
 export const metadata = {
-  title: "داشبورد | پنل شدکس",
+  title: "داشبورد",
   description: "نمای کلی داشبورد مدیریت",
 };
 
