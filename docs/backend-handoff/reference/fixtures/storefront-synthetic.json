@@ -1,0 +1,2708 @@
+{
+  "sourceRevision": "0fc3c49c5ce4aed481c020bd0cb40066e6e6cdf6",
+  "synthetic": true,
+  "products": [
+    {
+      "slug": "moonrise",
+      "salesCount": 86,
+      "rating": 4.6,
+      "name": "تیشرت طلوع ماه",
+      "description": "ماه کامل و ابرهای مرکبی روی تیشرت آزاد نخی.",
+      "categoryId": "tees",
+      "collectionIds": [
+        "nature",
+        "cosmos"
+      ],
+      "priceToman": 790000,
+      "colors": [
+        "black",
+        "bone"
+      ],
+      "createdAt": "2026-11-18",
+      "id": "moonrise",
+      "image": {
+        "src": "/images/products/v2/moonrise.webp",
+        "alt": "تیشرت طلوع ماه با طرح چاپی کایا"
+      },
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "isFeatured": false,
+      "isBestSeller": false,
+      "isNew": true,
+      "variants": [
+        {
+          "id": "moonrise-black-S",
+          "sku": "KAIA-MOONRISE-BLACK-S",
+          "color": "black",
+          "size": "S",
+          "stock": 3
+        },
+        {
+          "id": "moonrise-black-M",
+          "sku": "KAIA-MOONRISE-BLACK-M",
+          "color": "black",
+          "size": "M",
+          "stock": 6
+        },
+        {
+          "id": "moonrise-black-L",
+          "sku": "KAIA-MOONRISE-BLACK-L",
+          "color": "black",
+          "size": "L",
+          "stock": 8
+        },
+        {
+          "id": "moonrise-black-XL",
+          "sku": "KAIA-MOONRISE-BLACK-XL",
+          "color": "black",
+          "size": "XL",
+          "stock": 2
+        },
+        {
+          "id": "moonrise-bone-S",
+          "sku": "KAIA-MOONRISE-BONE-S",
+          "color": "bone",
+          "size": "S",
+          "stock": 6
+        },
+        {
+          "id": "moonrise-bone-M",
+          "sku": "KAIA-MOONRISE-BONE-M",
+          "color": "bone",
+          "size": "M",
+          "stock": 8
+        },
+        {
+          "id": "moonrise-bone-L",
+          "sku": "KAIA-MOONRISE-BONE-L",
+          "color": "bone",
+          "size": "L",
+          "stock": 2
+        },
+        {
+          "id": "moonrise-bone-XL",
+          "sku": "KAIA-MOONRISE-BONE-XL",
+          "color": "bone",
+          "size": "XL",
+          "stock": 3
+        }
+      ]
+    },
+    {
+      "slug": "wave",
+      "salesCount": 214,
+      "rating": 4.9,
+      "name": "تیشرت موج",
+      "description": "موجی از خطوط مرکبی و خورشیدی خاکی روی پنبه نرم.",
+      "categoryId": "tees",
+      "collectionIds": [
+        "nature",
+        "art"
+      ],
+      "priceToman": 790000,
+      "colors": [
+        "cream",
+        "black",
+        "charcoal"
+      ],
+      "createdAt": "2026-10-14",
+      "id": "wave",
+      "image": {
+        "src": "/images/products/v2/wave.webp",
+        "alt": "تیشرت موج با طرح چاپی کایا"
+      },
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "isFeatured": true,
+      "isBestSeller": true,
+      "isNew": false,
+      "variants": [
+        {
+          "id": "wave-cream-S",
+          "sku": "KAIA-WAVE-CREAM-S",
+          "color": "cream",
+          "size": "S",
+          "stock": 3
+        },
+        {
+          "id": "wave-cream-M",
+          "sku": "KAIA-WAVE-CREAM-M",
+          "color": "cream",
+          "size": "M",
+          "stock": 6
+        },
+        {
+          "id": "wave-cream-L",
+          "sku": "KAIA-WAVE-CREAM-L",
+          "color": "cream",
+          "size": "L",
+          "stock": 8
+        },
+        {
+          "id": "wave-cream-XL",
+          "sku": "KAIA-WAVE-CREAM-XL",
+          "color": "cream",
+          "size": "XL",
+          "stock": 2
+        },
+        {
+          "id": "wave-black-S",
+          "sku": "KAIA-WAVE-BLACK-S",
+          "color": "black",
+          "size": "S",
+          "stock": 6
+        },
+        {
+          "id": "wave-black-M",
+          "sku": "KAIA-WAVE-BLACK-M",
+          "color": "black",
+          "size": "M",
+          "stock": 8
+        },
+        {
+          "id": "wave-black-L",
+          "sku": "KAIA-WAVE-BLACK-L",
+          "color": "black",
+          "size": "L",
+          "stock": 2
+        },
+        {
+          "id": "wave-black-XL",
+          "sku": "KAIA-WAVE-BLACK-XL",
+          "color": "black",
+          "size": "XL",
+          "stock": 3
+        },
+        {
+          "id": "wave-charcoal-S",
+          "sku": "KAIA-WAVE-CHARCOAL-S",
+          "color": "charcoal",
+          "size": "S",
+          "stock": 8
+        },
+        {
+          "id": "wave-charcoal-M",
+          "sku": "KAIA-WAVE-CHARCOAL-M",
+          "color": "charcoal",
+          "size": "M",
+          "stock": 2
+        },
+        {
+          "id": "wave-charcoal-L",
+          "sku": "KAIA-WAVE-CHARCOAL-L",
+          "color": "charcoal",
+          "size": "L",
+          "stock": 3
+        },
+        {
+          "id": "wave-charcoal-XL",
+          "sku": "KAIA-WAVE-CHARCOAL-XL",
+          "color": "charcoal",
+          "size": "XL",
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "slug": "mountain",
+      "salesCount": 102,
+      "rating": 4.8,
+      "name": "تیشرت کوهستان",
+      "description": "خط افق کوهستان و خورشید مسی، چاپ‌شده روی پنبه ضخیم با برش آزاد.",
+      "categoryId": "tees",
+      "collectionIds": [
+        "nature"
+      ],
+      "priceToman": 890000,
+      "colors": [
+        "bone",
+        "olive",
+        "charcoal"
+      ],
+      "createdAt": "2026-11-21",
+      "id": "mountain",
+      "image": {
+        "src": "/images/products/v2/mountain.webp",
+        "alt": "تیشرت کوهستان با طرح چاپی کایا"
+      },
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "isFeatured": false,
+      "isBestSeller": false,
+      "isNew": true,
+      "variants": [
+        {
+          "id": "mountain-bone-S",
+          "sku": "KAIA-MOUNTAIN-BONE-S",
+          "color": "bone",
+          "size": "S",
+          "stock": 3
+        },
+        {
+          "id": "mountain-bone-M",
+          "sku": "KAIA-MOUNTAIN-BONE-M",
+          "color": "bone",
+          "size": "M",
+          "stock": 6
+        },
+        {
+          "id": "mountain-bone-L",
+          "sku": "KAIA-MOUNTAIN-BONE-L",
+          "color": "bone",
+          "size": "L",
+          "stock": 8
+        },
+        {
+          "id": "mountain-bone-XL",
+          "sku": "KAIA-MOUNTAIN-BONE-XL",
+          "color": "bone",
+          "size": "XL",
+          "stock": 2
+        },
+        {
+          "id": "mountain-olive-S",
+          "sku": "KAIA-MOUNTAIN-OLIVE-S",
+          "color": "olive",
+          "size": "S",
+          "stock": 6
+        },
+        {
+          "id": "mountain-olive-M",
+          "sku": "KAIA-MOUNTAIN-OLIVE-M",
+          "color": "olive",
+          "size": "M",
+          "stock": 8
+        },
+        {
+          "id": "mountain-olive-L",
+          "sku": "KAIA-MOUNTAIN-OLIVE-L",
+          "color": "olive",
+          "size": "L",
+          "stock": 2
+        },
+        {
+          "id": "mountain-olive-XL",
+          "sku": "KAIA-MOUNTAIN-OLIVE-XL",
+          "color": "olive",
+          "size": "XL",
+          "stock": 3
+        },
+        {
+          "id": "mountain-charcoal-S",
+          "sku": "KAIA-MOUNTAIN-CHARCOAL-S",
+          "color": "charcoal",
+          "size": "S",
+          "stock": 8
+        },
+        {
+          "id": "mountain-charcoal-M",
+          "sku": "KAIA-MOUNTAIN-CHARCOAL-M",
+          "color": "charcoal",
+          "size": "M",
+          "stock": 2
+        },
+        {
+          "id": "mountain-charcoal-L",
+          "sku": "KAIA-MOUNTAIN-CHARCOAL-L",
+          "color": "charcoal",
+          "size": "L",
+          "stock": 3
+        },
+        {
+          "id": "mountain-charcoal-XL",
+          "sku": "KAIA-MOUNTAIN-CHARCOAL-XL",
+          "color": "charcoal",
+          "size": "XL",
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "slug": "apollo",
+      "salesCount": 167,
+      "rating": 4.7,
+      "name": "تیشرت آپولو",
+      "description": "برداشتی گرافیکی از مجسمه کلاسیک آپولو، با برش راحت.",
+      "categoryId": "tees",
+      "collectionIds": [
+        "art"
+      ],
+      "priceToman": 890000,
+      "colors": [
+        "cream",
+        "bone"
+      ],
+      "createdAt": "2026-09-10",
+      "id": "apollo",
+      "image": {
+        "src": "/images/products/v2/apollo.webp",
+        "alt": "تیشرت آپولو با طرح چاپی کایا"
+      },
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "isFeatured": false,
+      "isBestSeller": true,
+      "isNew": false,
+      "variants": [
+        {
+          "id": "apollo-cream-S",
+          "sku": "KAIA-APOLLO-CREAM-S",
+          "color": "cream",
+          "size": "S",
+          "stock": 3
+        },
+        {
+          "id": "apollo-cream-M",
+          "sku": "KAIA-APOLLO-CREAM-M",
+          "color": "cream",
+          "size": "M",
+          "stock": 6
+        },
+        {
+          "id": "apollo-cream-L",
+          "sku": "KAIA-APOLLO-CREAM-L",
+          "color": "cream",
+          "size": "L",
+          "stock": 8
+        },
+        {
+          "id": "apollo-cream-XL",
+          "sku": "KAIA-APOLLO-CREAM-XL",
+          "color": "cream",
+          "size": "XL",
+          "stock": 2
+        },
+        {
+          "id": "apollo-bone-S",
+          "sku": "KAIA-APOLLO-BONE-S",
+          "color": "bone",
+          "size": "S",
+          "stock": 6
+        },
+        {
+          "id": "apollo-bone-M",
+          "sku": "KAIA-APOLLO-BONE-M",
+          "color": "bone",
+          "size": "M",
+          "stock": 8
+        },
+        {
+          "id": "apollo-bone-L",
+          "sku": "KAIA-APOLLO-BONE-L",
+          "color": "bone",
+          "size": "L",
+          "stock": 2
+        },
+        {
+          "id": "apollo-bone-XL",
+          "sku": "KAIA-APOLLO-BONE-XL",
+          "color": "bone",
+          "size": "XL",
+          "stock": 3
+        }
+      ]
+    },
+    {
+      "slug": "koi",
+      "salesCount": 132,
+      "rating": 4.8,
+      "name": "تیشرت ماهی کوی",
+      "description": "دو ماهی مرکبی روی پارچه نخی کرم با برش معمولی.",
+      "categoryId": "tees",
+      "collectionIds": [
+        "art",
+        "nature"
+      ],
+      "priceToman": 760000,
+      "colors": [
+        "cream",
+        "charcoal"
+      ],
+      "createdAt": "2026-09-18",
+      "id": "koi",
+      "image": {
+        "src": "/images/products/v2/koi.webp",
+        "alt": "تیشرت ماهی کوی با طرح چاپی کایا"
+      },
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "isFeatured": false,
+      "isBestSeller": true,
+      "isNew": false,
+      "variants": [
+        {
+          "id": "koi-cream-S",
+          "sku": "KAIA-KOI-CREAM-S",
+          "color": "cream",
+          "size": "S",
+          "stock": 3
+        },
+        {
+          "id": "koi-cream-M",
+          "sku": "KAIA-KOI-CREAM-M",
+          "color": "cream",
+          "size": "M",
+          "stock": 6
+        },
+        {
+          "id": "koi-cream-L",
+          "sku": "KAIA-KOI-CREAM-L",
+          "color": "cream",
+          "size": "L",
+          "stock": 8
+        },
+        {
+          "id": "koi-cream-XL",
+          "sku": "KAIA-KOI-CREAM-XL",
+          "color": "cream",
+          "size": "XL",
+          "stock": 2
+        },
+        {
+          "id": "koi-charcoal-S",
+          "sku": "KAIA-KOI-CHARCOAL-S",
+          "color": "charcoal",
+          "size": "S",
+          "stock": 6
+        },
+        {
+          "id": "koi-charcoal-M",
+          "sku": "KAIA-KOI-CHARCOAL-M",
+          "color": "charcoal",
+          "size": "M",
+          "stock": 8
+        },
+        {
+          "id": "koi-charcoal-L",
+          "sku": "KAIA-KOI-CHARCOAL-L",
+          "color": "charcoal",
+          "size": "L",
+          "stock": 2
+        },
+        {
+          "id": "koi-charcoal-XL",
+          "sku": "KAIA-KOI-CHARCOAL-XL",
+          "color": "charcoal",
+          "size": "XL",
+          "stock": 3
+        }
+      ]
+    },
+    {
+      "slug": "orbit",
+      "salesCount": 108,
+      "rating": 4.7,
+      "name": "تیشرت مدار",
+      "description": "مدار سیاره‌ها با خطوط ظریف روی تیشرت آزاد مشکی.",
+      "categoryId": "tees",
+      "collectionIds": [
+        "cosmos"
+      ],
+      "priceToman": 860000,
+      "colors": [
+        "black",
+        "charcoal"
+      ],
+      "createdAt": "2026-11-07",
+      "id": "orbit",
+      "image": {
+        "src": "/images/products/v2/orbit.webp",
+        "alt": "تیشرت مدار با طرح چاپی کایا"
+      },
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "isFeatured": true,
+      "isBestSeller": false,
+      "isNew": false,
+      "variants": [
+        {
+          "id": "orbit-black-S",
+          "sku": "KAIA-ORBIT-BLACK-S",
+          "color": "black",
+          "size": "S",
+          "stock": 3
+        },
+        {
+          "id": "orbit-black-M",
+          "sku": "KAIA-ORBIT-BLACK-M",
+          "color": "black",
+          "size": "M",
+          "stock": 6
+        },
+        {
+          "id": "orbit-black-L",
+          "sku": "KAIA-ORBIT-BLACK-L",
+          "color": "black",
+          "size": "L",
+          "stock": 8
+        },
+        {
+          "id": "orbit-black-XL",
+          "sku": "KAIA-ORBIT-BLACK-XL",
+          "color": "black",
+          "size": "XL",
+          "stock": 2
+        },
+        {
+          "id": "orbit-charcoal-S",
+          "sku": "KAIA-ORBIT-CHARCOAL-S",
+          "color": "charcoal",
+          "size": "S",
+          "stock": 6
+        },
+        {
+          "id": "orbit-charcoal-M",
+          "sku": "KAIA-ORBIT-CHARCOAL-M",
+          "color": "charcoal",
+          "size": "M",
+          "stock": 8
+        },
+        {
+          "id": "orbit-charcoal-L",
+          "sku": "KAIA-ORBIT-CHARCOAL-L",
+          "color": "charcoal",
+          "size": "L",
+          "stock": 2
+        },
+        {
+          "id": "orbit-charcoal-XL",
+          "sku": "KAIA-ORBIT-CHARCOAL-XL",
+          "color": "charcoal",
+          "size": "XL",
+          "stock": 3
+        }
+      ]
+    },
+    {
+      "slug": "silence",
+      "salesCount": 41,
+      "rating": 4.3,
+      "name": "تیشرت سکوت",
+      "description": "یک چهره خطی با برش آزاد، روی پارچه زغالی نرم.",
+      "categoryId": "tees",
+      "collectionIds": [
+        "art"
+      ],
+      "priceToman": 690000,
+      "colors": [
+        "charcoal",
+        "cream"
+      ],
+      "createdAt": "2026-10-22",
+      "id": "silence",
+      "image": {
+        "src": "/images/products/v2/silence.webp",
+        "alt": "تیشرت سکوت با طرح چاپی کایا"
+      },
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "isFeatured": false,
+      "isBestSeller": false,
+      "isNew": false,
+      "variants": [
+        {
+          "id": "silence-charcoal-S",
+          "sku": "KAIA-SILENCE-CHARCOAL-S",
+          "color": "charcoal",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "id": "silence-charcoal-M",
+          "sku": "KAIA-SILENCE-CHARCOAL-M",
+          "color": "charcoal",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "id": "silence-charcoal-L",
+          "sku": "KAIA-SILENCE-CHARCOAL-L",
+          "color": "charcoal",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "id": "silence-charcoal-XL",
+          "sku": "KAIA-SILENCE-CHARCOAL-XL",
+          "color": "charcoal",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "id": "silence-cream-S",
+          "sku": "KAIA-SILENCE-CREAM-S",
+          "color": "cream",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "id": "silence-cream-M",
+          "sku": "KAIA-SILENCE-CREAM-M",
+          "color": "cream",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "id": "silence-cream-L",
+          "sku": "KAIA-SILENCE-CREAM-L",
+          "color": "cream",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "id": "silence-cream-XL",
+          "sku": "KAIA-SILENCE-CREAM-XL",
+          "color": "cream",
+          "size": "XL",
+          "stock": 0
+        }
+      ]
+    },
+    {
+      "slug": "horizon",
+      "salesCount": 52,
+      "rating": 4.4,
+      "name": "تیشرت افق",
+      "description": "رد کم‌رنگ خورشید روی خط افق، بر پارچه نخی زیتونی.",
+      "categoryId": "tees",
+      "collectionIds": [
+        "nature"
+      ],
+      "priceToman": 740000,
+      "colors": [
+        "olive",
+        "black"
+      ],
+      "createdAt": "2026-11-28",
+      "id": "horizon",
+      "image": {
+        "src": "/images/products/v2/horizon.webp",
+        "alt": "تیشرت افق با طرح چاپی کایا"
+      },
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "isFeatured": false,
+      "isBestSeller": false,
+      "isNew": true,
+      "variants": [
+        {
+          "id": "horizon-olive-S",
+          "sku": "KAIA-HORIZON-OLIVE-S",
+          "color": "olive",
+          "size": "S",
+          "stock": 3
+        },
+        {
+          "id": "horizon-olive-M",
+          "sku": "KAIA-HORIZON-OLIVE-M",
+          "color": "olive",
+          "size": "M",
+          "stock": 6
+        },
+        {
+          "id": "horizon-olive-L",
+          "sku": "KAIA-HORIZON-OLIVE-L",
+          "color": "olive",
+          "size": "L",
+          "stock": 8
+        },
+        {
+          "id": "horizon-olive-XL",
+          "sku": "KAIA-HORIZON-OLIVE-XL",
+          "color": "olive",
+          "size": "XL",
+          "stock": 2
+        },
+        {
+          "id": "horizon-black-S",
+          "sku": "KAIA-HORIZON-BLACK-S",
+          "color": "black",
+          "size": "S",
+          "stock": 6
+        },
+        {
+          "id": "horizon-black-M",
+          "sku": "KAIA-HORIZON-BLACK-M",
+          "color": "black",
+          "size": "M",
+          "stock": 8
+        },
+        {
+          "id": "horizon-black-L",
+          "sku": "KAIA-HORIZON-BLACK-L",
+          "color": "black",
+          "size": "L",
+          "stock": 2
+        },
+        {
+          "id": "horizon-black-XL",
+          "sku": "KAIA-HORIZON-BLACK-XL",
+          "color": "black",
+          "size": "XL",
+          "stock": 3
+        }
+      ]
+    },
+    {
+      "slug": "forest",
+      "salesCount": 248,
+      "rating": 5,
+      "name": "هودی جنگل",
+      "description": "جنگلی آرام زیر هلال ماه، روی هودی پنبه‌ای ضخیم.",
+      "categoryId": "hoodies",
+      "collectionIds": [
+        "nature"
+      ],
+      "priceToman": 1590000,
+      "colors": [
+        "olive",
+        "black",
+        "bone"
+      ],
+      "createdAt": "2026-10-11",
+      "gallery": {
+        "olive": [
+          {
+            "src": "/images/products/detail/forest-mountain.webp",
+            "alt": "طرح کاج و هلال ماه در پشت هودی زیتونی جنگل، در کوهستان مه‌آلود"
+          },
+          {
+            "src": "/images/products/detail/forest-front.webp",
+            "alt": "نمای جلو و جیب کانگورویی هودی زیتونی جنگل"
+          },
+          {
+            "src": "/images/products/v2/forest.webp",
+            "alt": "نمای پشت هودی زیتونی جنگل با چاپ کاج و هلال ماه"
+          },
+          {
+            "src": "/images/products/detail/forest-fabric.webp",
+            "alt": "نمای نزدیک بافت و دوخت هودی زیتونی جنگل"
+          }
+        ],
+        "black": [
+          {
+            "src": "/images/products/detail/forest-black.webp",
+            "alt": "نمای پشت هودی مشکی جنگل با چاپ کاج و هلال ماه"
+          }
+        ]
+      },
+      "detail": {
+        "note": "طرح پشت هودی از سکوت جنگل در شب و روشنایی کم‌رنگ هلال ماه الهام گرفته است.",
+        "specifications": [
+          {
+            "label": "پارچه",
+            "value": "پنبهٔ ضخیم"
+          },
+          {
+            "label": "طرح",
+            "value": "چاپ کاج و هلال ماه در پشت"
+          },
+          {
+            "label": "جیب",
+            "value": "کانگورویی"
+          }
+        ],
+        "care": [
+          "لباس را پشت‌ورو و با آب سرد بشوی.",
+          "برای محافظت از طرح، اتو را مستقیم روی چاپ نگذار."
+        ]
+      },
+      "id": "forest",
+      "image": {
+        "src": "/images/products/v2/forest.webp",
+        "alt": "هودی جنگل با طرح چاپی کایا"
+      },
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "isFeatured": true,
+      "isBestSeller": true,
+      "isNew": false,
+      "variants": [
+        {
+          "id": "forest-olive-S",
+          "sku": "KAIA-FOREST-OLIVE-S",
+          "color": "olive",
+          "size": "S",
+          "stock": 3
+        },
+        {
+          "id": "forest-olive-M",
+          "sku": "KAIA-FOREST-OLIVE-M",
+          "color": "olive",
+          "size": "M",
+          "stock": 6
+        },
+        {
+          "id": "forest-olive-L",
+          "sku": "KAIA-FOREST-OLIVE-L",
+          "color": "olive",
+          "size": "L",
+          "stock": 8
+        },
+        {
+          "id": "forest-olive-XL",
+          "sku": "KAIA-FOREST-OLIVE-XL",
+          "color": "olive",
+          "size": "XL",
+          "stock": 2
+        },
+        {
+          "id": "forest-black-S",
+          "sku": "KAIA-FOREST-BLACK-S",
+          "color": "black",
+          "size": "S",
+          "stock": 6
+        },
+        {
+          "id": "forest-black-M",
+          "sku": "KAIA-FOREST-BLACK-M",
+          "color": "black",
+          "size": "M",
+          "stock": 8
+        },
+        {
+          "id": "forest-black-L",
+          "sku": "KAIA-FOREST-BLACK-L",
+          "color": "black",
+          "size": "L",
+          "price": {
+            "priceToman": 1690000
+          },
+          "stock": 2
+        },
+        {
+          "id": "forest-black-XL",
+          "sku": "KAIA-FOREST-BLACK-XL",
+          "color": "black",
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "id": "forest-bone-S",
+          "sku": "KAIA-FOREST-BONE-S",
+          "color": "bone",
+          "size": "S",
+          "stock": 8
+        },
+        {
+          "id": "forest-bone-M",
+          "sku": "KAIA-FOREST-BONE-M",
+          "color": "bone",
+          "size": "M",
+          "stock": 2
+        },
+        {
+          "id": "forest-bone-L",
+          "sku": "KAIA-FOREST-BONE-L",
+          "color": "bone",
+          "size": "L",
+          "stock": 3
+        },
+        {
+          "id": "forest-bone-XL",
+          "sku": "KAIA-FOREST-BONE-XL",
+          "color": "bone",
+          "size": "XL",
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "slug": "alpine",
+      "salesCount": 198,
+      "rating": 4.8,
+      "name": "هودی کوهستان",
+      "description": "قله‌های مرکبی و طلوع مسی، روی هودی آزاد استخوانی.",
+      "categoryId": "hoodies",
+      "collectionIds": [
+        "nature"
+      ],
+      "priceToman": 1490000,
+      "compareAtPriceToman": 1690000,
+      "colors": [
+        "bone",
+        "olive",
+        "black"
+      ],
+      "createdAt": "2026-10-24",
+      "id": "alpine",
+      "image": {
+        "src": "/images/products/v2/alpine.webp",
+        "alt": "هودی کوهستان با طرح چاپی کایا"
+      },
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "isFeatured": true,
+      "isBestSeller": true,
+      "isNew": false,
+      "variants": [
+        {
+          "id": "alpine-bone-S",
+          "sku": "KAIA-ALPINE-BONE-S",
+          "color": "bone",
+          "size": "S",
+          "stock": 3
+        },
+        {
+          "id": "alpine-bone-M",
+          "sku": "KAIA-ALPINE-BONE-M",
+          "color": "bone",
+          "size": "M",
+          "stock": 6
+        },
+        {
+          "id": "alpine-bone-L",
+          "sku": "KAIA-ALPINE-BONE-L",
+          "color": "bone",
+          "size": "L",
+          "stock": 8
+        },
+        {
+          "id": "alpine-bone-XL",
+          "sku": "KAIA-ALPINE-BONE-XL",
+          "color": "bone",
+          "size": "XL",
+          "stock": 2
+        },
+        {
+          "id": "alpine-olive-S",
+          "sku": "KAIA-ALPINE-OLIVE-S",
+          "color": "olive",
+          "size": "S",
+          "stock": 6
+        },
+        {
+          "id": "alpine-olive-M",
+          "sku": "KAIA-ALPINE-OLIVE-M",
+          "color": "olive",
+          "size": "M",
+          "stock": 8
+        },
+        {
+          "id": "alpine-olive-L",
+          "sku": "KAIA-ALPINE-OLIVE-L",
+          "color": "olive",
+          "size": "L",
+          "stock": 2
+        },
+        {
+          "id": "alpine-olive-XL",
+          "sku": "KAIA-ALPINE-OLIVE-XL",
+          "color": "olive",
+          "size": "XL",
+          "stock": 3
+        },
+        {
+          "id": "alpine-black-S",
+          "sku": "KAIA-ALPINE-BLACK-S",
+          "color": "black",
+          "size": "S",
+          "stock": 8
+        },
+        {
+          "id": "alpine-black-M",
+          "sku": "KAIA-ALPINE-BLACK-M",
+          "color": "black",
+          "size": "M",
+          "stock": 2
+        },
+        {
+          "id": "alpine-black-L",
+          "sku": "KAIA-ALPINE-BLACK-L",
+          "color": "black",
+          "size": "L",
+          "stock": 3
+        },
+        {
+          "id": "alpine-black-XL",
+          "sku": "KAIA-ALPINE-BLACK-XL",
+          "color": "black",
+          "size": "XL",
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "slug": "botanical",
+      "salesCount": 96,
+      "rating": 4.9,
+      "name": "هودی گیاه‌شناسی",
+      "description": "شاخه‌ای ظریف با چاپ هنری روی پارچه پنبه‌ای کرم.",
+      "categoryId": "hoodies",
+      "collectionIds": [
+        "nature",
+        "art"
+      ],
+      "priceToman": 1690000,
+      "colors": [
+        "cream",
+        "olive"
+      ],
+      "createdAt": "2026-11-25",
+      "id": "botanical",
+      "image": {
+        "src": "/images/products/v2/botanical.webp",
+        "alt": "هودی گیاه‌شناسی با طرح چاپی کایا"
+      },
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "isFeatured": false,
+      "isBestSeller": false,
+      "isNew": true,
+      "variants": [
+        {
+          "id": "botanical-cream-S",
+          "sku": "KAIA-BOTANICAL-CREAM-S",
+          "color": "cream",
+          "size": "S",
+          "stock": 3
+        },
+        {
+          "id": "botanical-cream-M",
+          "sku": "KAIA-BOTANICAL-CREAM-M",
+          "color": "cream",
+          "size": "M",
+          "stock": 6
+        },
+        {
+          "id": "botanical-cream-L",
+          "sku": "KAIA-BOTANICAL-CREAM-L",
+          "color": "cream",
+          "size": "L",
+          "stock": 8
+        },
+        {
+          "id": "botanical-cream-XL",
+          "sku": "KAIA-BOTANICAL-CREAM-XL",
+          "color": "cream",
+          "size": "XL",
+          "stock": 2
+        },
+        {
+          "id": "botanical-olive-S",
+          "sku": "KAIA-BOTANICAL-OLIVE-S",
+          "color": "olive",
+          "size": "S",
+          "stock": 6
+        },
+        {
+          "id": "botanical-olive-M",
+          "sku": "KAIA-BOTANICAL-OLIVE-M",
+          "color": "olive",
+          "size": "M",
+          "stock": 8
+        },
+        {
+          "id": "botanical-olive-L",
+          "sku": "KAIA-BOTANICAL-OLIVE-L",
+          "color": "olive",
+          "size": "L",
+          "stock": 2
+        },
+        {
+          "id": "botanical-olive-XL",
+          "sku": "KAIA-BOTANICAL-OLIVE-XL",
+          "color": "olive",
+          "size": "XL",
+          "stock": 3
+        }
+      ]
+    },
+    {
+      "slug": "galaxy",
+      "salesCount": 64,
+      "rating": 4.6,
+      "name": "هودی کهکشان",
+      "description": "سیاره‌ای حلقه‌دار روی هودی مشکی با رویه نرم و کلاه آزاد.",
+      "categoryId": "hoodies",
+      "collectionIds": [
+        "cosmos"
+      ],
+      "priceToman": 1890000,
+      "colors": [
+        "black",
+        "charcoal"
+      ],
+      "createdAt": "2026-11-30",
+      "id": "galaxy",
+      "image": {
+        "src": "/images/products/v2/galaxy.webp",
+        "alt": "هودی کهکشان با طرح چاپی کایا"
+      },
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "isFeatured": false,
+      "isBestSeller": false,
+      "isNew": true,
+      "variants": [
+        {
+          "id": "galaxy-black-S",
+          "sku": "KAIA-GALAXY-BLACK-S",
+          "color": "black",
+          "size": "S",
+          "stock": 3
+        },
+        {
+          "id": "galaxy-black-M",
+          "sku": "KAIA-GALAXY-BLACK-M",
+          "color": "black",
+          "size": "M",
+          "stock": 6
+        },
+        {
+          "id": "galaxy-black-L",
+          "sku": "KAIA-GALAXY-BLACK-L",
+          "color": "black",
+          "size": "L",
+          "stock": 8
+        },
+        {
+          "id": "galaxy-black-XL",
+          "sku": "KAIA-GALAXY-BLACK-XL",
+          "color": "black",
+          "size": "XL",
+          "stock": 2
+        },
+        {
+          "id": "galaxy-charcoal-S",
+          "sku": "KAIA-GALAXY-CHARCOAL-S",
+          "color": "charcoal",
+          "size": "S",
+          "stock": 0
+        },
+        {
+          "id": "galaxy-charcoal-M",
+          "sku": "KAIA-GALAXY-CHARCOAL-M",
+          "color": "charcoal",
+          "size": "M",
+          "stock": 0
+        },
+        {
+          "id": "galaxy-charcoal-L",
+          "sku": "KAIA-GALAXY-CHARCOAL-L",
+          "color": "charcoal",
+          "size": "L",
+          "stock": 0
+        },
+        {
+          "id": "galaxy-charcoal-XL",
+          "sku": "KAIA-GALAXY-CHARCOAL-XL",
+          "color": "charcoal",
+          "size": "XL",
+          "stock": 0
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "tees",
+      "name": "تیشرت‌ها"
+    },
+    {
+      "id": "hoodies",
+      "name": "هودی‌ها"
+    }
+  ],
+  "colors": {
+    "black": {
+      "name": "مشکی",
+      "hex": "#232221"
+    },
+    "bone": {
+      "name": "سفید استخوانی",
+      "hex": "#e5ded2"
+    },
+    "cream": {
+      "name": "کرم",
+      "hex": "#cdbda8"
+    },
+    "olive": {
+      "name": "سبز زیتونی",
+      "hex": "#505644"
+    },
+    "charcoal": {
+      "name": "خاکستری زغالی",
+      "hex": "#555351"
+    }
+  },
+  "collections": [
+    {
+      "id": "nature",
+      "name": "مجموعه طبیعت",
+      "description": "کوهستان، جنگل و آرامش بیرون از شهر",
+      "image": {
+        "src": "/images/collections/nature.webp",
+        "alt": "مدل با هودی مشکی رو به کوهستان مه‌آلود"
+      },
+      "hero": {
+        "src": "/images/brand/v2/alpine.webp",
+        "alt": "قله‌ای برفی در میان مه و درختان پاییزی"
+      },
+      "tagline": "بازگشت به ریشه‌ها.",
+      "concept": "طرح‌هایی الهام‌گرفته از سکوت، آزادی و قدرت طبیعت.",
+      "story": {
+        "title": "خطی که از کوه شروع شد",
+        "paragraphs": [
+          "خط‌الرأس از دور شبیه خطی ساده به نظر می‌رسد. در طرح‌های این مجموعه، همان خط در کنار سایه‌های جنگل و شاخه‌های ظریف، به نقش‌هایی برای لباس روزمره تبدیل شده است.",
+          "زیتونی، زغالی و سفید استخوانی از رنگ‌هایی می‌آیند که کنار سنگ، درخت و برف می‌بینیم. هر رنگ بخشی از چشم‌انداز را با خود می‌آورد."
+        ],
+        "quote": "گاهی یک خط کافی است تا یک منظره به یادمان بیاید.",
+        "image": {
+          "src": "/images/brand/v2/trail.webp",
+          "alt": "نور گرم بین دره و قله‌های مه‌گرفته"
+        }
+      },
+      "lookbook": [
+        {
+          "image": {
+            "src": "/images/products/detail/forest-mountain.webp",
+            "alt": "مدل با هودی جنگل در برابر کوهستان"
+          },
+          "caption": "نقش جنگل در چشم‌انداز کوهستان",
+          "productId": "forest"
+        },
+        {
+          "image": {
+            "src": "/images/products/detail/forest-fabric.webp",
+            "alt": "نمای نزدیک از چین و دوخت هودی جنگل"
+          },
+          "caption": "بافت و جزئیات هودی جنگل",
+          "productId": "forest"
+        },
+        {
+          "image": {
+            "src": "/images/products/v2/mountain.webp",
+            "alt": "مدل با تیشرت استخوانی کوهستان"
+          },
+          "caption": "خط افق و سایه‌های سنگی",
+          "productId": "mountain"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "id": "art",
+      "name": "مجموعه هنر",
+      "description": "خط، فرم و برداشت‌هایی از هنر کلاسیک",
+      "image": {
+        "src": "/images/collections/art.webp",
+        "alt": "مدل با تیشرت کرم و طراحی خطی چهره کنار دیوار بتنی"
+      },
+      "hero": {
+        "src": "/images/collections/art.webp",
+        "alt": "نور و سایه روی تیشرت کرم با چهرهٔ خطی"
+      },
+      "heroFocus": "35% 36%",
+      "tagline": "وقتی لباس به بوم تبدیل می‌شود.",
+      "concept": "چهره‌ها، حرکت قلم و فرم‌های آشنا روی بوم زندگی روزمره.",
+      "story": {
+        "title": "جایی برای خط و فضای خالی",
+        "paragraphs": [
+          "یک چهره با چند خط، موجی در حرکت یا بخشی از یک تندیس می‌تواند نقطهٔ شروع یک طرح باشد. فاصلهٔ میان این نشانه‌ها به چشم فرصت می‌دهد خودش میان آن‌ها رابطه پیدا کند.",
+          "زمینه‌های کرم و زغالی دو حال‌وهوای متفاوت به یک خط می‌دهند. در این مجموعه، سادگی زمینه به فرم اصلی اجازهٔ دیده‌شدن می‌دهد."
+        ],
+        "image": {
+          "src": "/images/products/v2/silence.webp",
+          "alt": "مدل با تیشرت زغالی سکوت با طرح خطی چهره"
+        }
+      },
+      "lookbook": [
+        {
+          "image": {
+            "src": "/images/products/v2/apollo.webp",
+            "alt": "تیشرت کرم با نقش گرافیکی آپولو"
+          },
+          "caption": "برداشتی گرافیکی از یک فرم کلاسیک",
+          "productId": "apollo"
+        },
+        {
+          "image": {
+            "src": "/images/products/v2/koi.webp",
+            "alt": "تیشرت کرم با نقش دو ماهی مرکبی"
+          },
+          "caption": "حرکت مرکب در طرح ماهی کوی",
+          "productId": "koi"
+        }
+      ]
+    },
+    {
+      "id": "cosmos",
+      "name": "مجموعه کیهان",
+      "description": "طرح‌هایی از مدار، ماه و ستاره‌ها",
+      "image": {
+        "src": "/images/collections/cosmos.webp",
+        "alt": "مدل با هودی زیتونی و طرح سیارهٔ حلقه‌دار"
+      },
+      "hero": {
+        "src": "/images/collections/cosmos.webp",
+        "alt": "نقش سیاره و حلقه‌های روشن روی هودی زیتونی"
+      },
+      "heroFocus": "34% 39%",
+      "tagline": "فراتر از آنچه می‌بینیم.",
+      "concept": "خطوط مدار، نور ماه و فاصله‌هایی که چشم را به دنبال خود می‌کشند.",
+      "story": {
+        "title": "نقطه‌ای روشن در یک زمینهٔ تیره",
+        "paragraphs": [
+          "یک حلقه دور سیاره یا هلالی که از میان ابر می‌گذرد، با کمترین عناصر هم قابل تشخیص است. ریتم تکرار همین شکل‌ها از یک نقش کوچک، تصویری بازتر می‌سازد.",
+          "زمینهٔ تیره به خطوط مدار جا می‌دهد تا مثل نشانه‌هایی دوردست دیده شوند. ترکیب را می‌شود از نزدیک دنبال کرد یا از دور به‌شکل یک فرم واحد دید."
+        ],
+        "image": {
+          "src": "/images/products/v2/orbit.webp",
+          "alt": "مدل با تیشرت مشکی و ردیفی از مدار سیاره‌ها"
+        }
+      },
+      "lookbook": [
+        {
+          "image": {
+            "src": "/images/products/v2/moonrise.webp",
+            "alt": "نمای پشت تیشرت با تصویر ماه و ابرهای مرکبی"
+          },
+          "caption": "ماه در میان ابرهای مرکبی",
+          "productId": "moonrise"
+        },
+        {
+          "image": {
+            "src": "/images/products/v2/galaxy.webp",
+            "alt": "هودی مشکی کهکشان با چاپ سیارهٔ حلقه‌دار"
+          },
+          "caption": "حلقه‌های روشن روی زمینهٔ مشکی",
+          "productId": "galaxy"
+        }
+      ]
+    }
+  ],
+  "provinces": [
+    {
+      "id": "tehran",
+      "title": "تهران",
+      "cities": [
+        {
+          "id": "tehran",
+          "title": "تهران"
+        },
+        {
+          "id": "rey",
+          "title": "ری"
+        },
+        {
+          "id": "pardis",
+          "title": "پردیس"
+        }
+      ]
+    },
+    {
+      "id": "alborz",
+      "title": "البرز",
+      "cities": [
+        {
+          "id": "karaj",
+          "title": "کرج"
+        },
+        {
+          "id": "fardis",
+          "title": "فردیس"
+        }
+      ]
+    },
+    {
+      "id": "isfahan",
+      "title": "اصفهان",
+      "cities": [
+        {
+          "id": "isfahan",
+          "title": "اصفهان"
+        },
+        {
+          "id": "kashan",
+          "title": "کاشان"
+        }
+      ]
+    },
+    {
+      "id": "fars",
+      "title": "فارس",
+      "cities": [
+        {
+          "id": "shiraz",
+          "title": "شیراز"
+        },
+        {
+          "id": "marvdasht",
+          "title": "مرودشت"
+        }
+      ]
+    },
+    {
+      "id": "razavi",
+      "title": "خراسان رضوی",
+      "cities": [
+        {
+          "id": "mashhad",
+          "title": "مشهد"
+        },
+        {
+          "id": "neyshabur",
+          "title": "نیشابور"
+        }
+      ]
+    }
+  ],
+  "shippingMethods": [
+    {
+      "id": "standard",
+      "title": "ارسال استاندارد",
+      "description": "تحویل عادی در مقصد",
+      "cost": 59000,
+      "eta": "۳ تا ۵ روز کاری",
+      "supportsFreeShipping": true,
+      "tehranOnly": false
+    },
+    {
+      "id": "express",
+      "title": "ارسال سریع",
+      "description": "تحویل در بازهٔ کوتاه‌تر",
+      "cost": 99000,
+      "eta": "۱ تا ۳ روز کاری",
+      "supportsFreeShipping": false,
+      "tehranOnly": false
+    },
+    {
+      "id": "tehran-special",
+      "title": "ارسال ویژه تهران",
+      "description": "ویژهٔ مقصد شهر تهران",
+      "cost": 149000,
+      "eta": "۱ روز کاری",
+      "supportsFreeShipping": false,
+      "tehranOnly": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "00000000-0000-4000-8000-000000007104",
+      "orderNumber": "KA-000000007104",
+      "userId": "test-customer-a",
+      "createdAt": 1796718600000,
+      "status": "processing",
+      "events": [
+        {
+          "status": "confirmed",
+          "at": 1796718600000
+        },
+        {
+          "status": "processing",
+          "at": 1796740200000
+        }
+      ],
+      "items": [
+        {
+          "productId": "forest",
+          "productName": "هودی جنگل",
+          "color": "olive",
+          "size": "M",
+          "unitPrice": 1490000,
+          "quantity": 1,
+          "lineTotal": 1490000,
+          "variantId": "forest-olive-M",
+          "sku": "KAIA-FOREST-OLIVE-M",
+          "image": {
+            "src": "/images/products/v2/forest.webp",
+            "alt": "هودی جنگل"
+          }
+        },
+        {
+          "productId": "moonrise",
+          "productName": "تیشرت طلوع ماه",
+          "color": "black",
+          "size": "M",
+          "unitPrice": 750000,
+          "quantity": 1,
+          "lineTotal": 750000,
+          "variantId": "moonrise-black-M",
+          "sku": "KAIA-MOONRISE-BLACK-M",
+          "image": {
+            "src": "/images/products/v2/moonrise.webp",
+            "alt": "تیشرت طلوع ماه"
+          }
+        }
+      ],
+      "paymentStatus": "paid",
+      "pricing": {
+        "subtotal": 2240000,
+        "compareAtSubtotal": 2240000,
+        "discountedSubtotal": 2240000,
+        "productDiscount": 0,
+        "couponDiscount": 0,
+        "shippingCost": 59000,
+        "finalTotal": 2299000,
+        "currency": "toman"
+      },
+      "shippingMethod": {
+        "id": "standard",
+        "title": "ارسال استاندارد",
+        "eta": "۳ تا ۵ روز کاری"
+      },
+      "paymentMethod": "mock-online",
+      "isMock": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000007103",
+      "orderNumber": "KA-000000007103",
+      "userId": "test-customer-a",
+      "createdAt": 1796454900000,
+      "status": "readyToShip",
+      "events": [
+        {
+          "status": "confirmed",
+          "at": 1796454900000
+        },
+        {
+          "status": "processing",
+          "at": 1796476500000
+        },
+        {
+          "status": "readyToShip",
+          "at": 1796498100000
+        }
+      ],
+      "items": [
+        {
+          "productId": "alpine",
+          "productName": "هودی کوهستان",
+          "color": "bone",
+          "size": "L",
+          "unitPrice": 1490000,
+          "quantity": 1,
+          "lineTotal": 1490000,
+          "variantId": "alpine-bone-L",
+          "sku": "KAIA-ALPINE-BONE-L",
+          "image": {
+            "src": "/images/products/v2/alpine.webp",
+            "alt": "هودی کوهستان"
+          }
+        }
+      ],
+      "paymentStatus": "paid",
+      "pricing": {
+        "subtotal": 1490000,
+        "compareAtSubtotal": 1490000,
+        "discountedSubtotal": 1490000,
+        "productDiscount": 0,
+        "couponDiscount": 0,
+        "shippingCost": 59000,
+        "finalTotal": 1549000,
+        "currency": "toman"
+      },
+      "shippingMethod": {
+        "id": "standard",
+        "title": "ارسال استاندارد",
+        "eta": "۳ تا ۵ روز کاری"
+      },
+      "paymentMethod": "mock-online",
+      "isMock": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000007102",
+      "orderNumber": "KA-000000007102",
+      "userId": "test-customer-a",
+      "createdAt": 1796119800000,
+      "status": "shipped",
+      "events": [
+        {
+          "status": "confirmed",
+          "at": 1796119800000
+        },
+        {
+          "status": "processing",
+          "at": 1796141400000
+        },
+        {
+          "status": "readyToShip",
+          "at": 1796163000000
+        },
+        {
+          "status": "shipped",
+          "at": 1796184600000
+        }
+      ],
+      "items": [
+        {
+          "productId": "wave",
+          "productName": "تیشرت موج",
+          "color": "cream",
+          "size": "M",
+          "unitPrice": 750000,
+          "quantity": 1,
+          "lineTotal": 750000,
+          "variantId": "wave-cream-M",
+          "sku": "KAIA-WAVE-CREAM-M",
+          "image": {
+            "src": "/images/products/v2/wave.webp",
+            "alt": "تیشرت موج"
+          }
+        }
+      ],
+      "paymentStatus": "paid",
+      "pricing": {
+        "subtotal": 750000,
+        "compareAtSubtotal": 750000,
+        "discountedSubtotal": 750000,
+        "productDiscount": 0,
+        "couponDiscount": 0,
+        "shippingCost": 59000,
+        "finalTotal": 809000,
+        "currency": "toman"
+      },
+      "shippingMethod": {
+        "id": "standard",
+        "title": "ارسال استاندارد",
+        "eta": "۳ تا ۵ روز کاری"
+      },
+      "paymentMethod": "mock-online",
+      "isMock": true,
+      "trackingCode": "KA-DEMO-7102"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000007101",
+      "orderNumber": "KA-000000007101",
+      "userId": "test-customer-a",
+      "createdAt": 1795518000000,
+      "status": "delivered",
+      "events": [
+        {
+          "status": "confirmed",
+          "at": 1795518000000
+        },
+        {
+          "status": "processing",
+          "at": 1795539600000
+        },
+        {
+          "status": "readyToShip",
+          "at": 1795561200000
+        },
+        {
+          "status": "shipped",
+          "at": 1795582800000
+        },
+        {
+          "status": "delivered",
+          "at": 1795604400000
+        }
+      ],
+      "items": [
+        {
+          "productId": "orbit",
+          "productName": "تیشرت مدار",
+          "color": "black",
+          "size": "M",
+          "unitPrice": 790000,
+          "quantity": 1,
+          "lineTotal": 790000,
+          "variantId": "orbit-black-M",
+          "sku": "KAIA-ORBIT-BLACK-M",
+          "image": {
+            "src": "/images/products/v2/orbit.webp",
+            "alt": "تیشرت مدار"
+          }
+        },
+        {
+          "productId": "silence",
+          "productName": "تیشرت سکوت",
+          "color": "charcoal",
+          "size": "L",
+          "unitPrice": 650000,
+          "quantity": 1,
+          "lineTotal": 650000,
+          "variantId": "silence-charcoal-L",
+          "sku": "KAIA-SILENCE-CHARCOAL-L",
+          "image": {
+            "src": "/images/products/v2/silence.webp",
+            "alt": "تیشرت سکوت"
+          }
+        }
+      ],
+      "paymentStatus": "paid",
+      "pricing": {
+        "subtotal": 1440000,
+        "compareAtSubtotal": 1440000,
+        "discountedSubtotal": 1440000,
+        "productDiscount": 0,
+        "couponDiscount": 0,
+        "shippingCost": 59000,
+        "finalTotal": 1499000,
+        "currency": "toman"
+      },
+      "shippingMethod": {
+        "id": "standard",
+        "title": "ارسال استاندارد",
+        "eta": "۳ تا ۵ روز کاری"
+      },
+      "paymentMethod": "mock-online",
+      "isMock": true,
+      "trackingCode": "KA-DEMO-7101"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000007100",
+      "orderNumber": "KA-000000007100",
+      "userId": "test-customer-a",
+      "createdAt": 1795162200000,
+      "status": "cancelled",
+      "events": [
+        {
+          "status": "pending",
+          "at": 1795162200000
+        },
+        {
+          "status": "cancelled",
+          "at": 1795183800000
+        }
+      ],
+      "items": [
+        {
+          "productId": "mountain",
+          "productName": "تیشرت کوهستان",
+          "color": "bone",
+          "size": "M",
+          "unitPrice": 850000,
+          "quantity": 1,
+          "lineTotal": 850000,
+          "variantId": "mountain-bone-M",
+          "sku": "KAIA-MOUNTAIN-BONE-M",
+          "image": {
+            "src": "/images/products/v2/mountain.webp",
+            "alt": "تیشرت کوهستان"
+          }
+        }
+      ],
+      "paymentStatus": "cancelled",
+      "pricing": {
+        "subtotal": 850000,
+        "compareAtSubtotal": 850000,
+        "discountedSubtotal": 850000,
+        "productDiscount": 0,
+        "couponDiscount": 0,
+        "shippingCost": 59000,
+        "finalTotal": 909000,
+        "currency": "toman"
+      },
+      "shippingMethod": {
+        "id": "standard",
+        "title": "ارسال استاندارد",
+        "eta": "۳ تا ۵ روز کاری"
+      },
+      "paymentMethod": "mock-online",
+      "isMock": true
+    }
+  ],
+  "tickets": [
+    {
+      "id": "00000000-0000-4000-8000-000000008501",
+      "ticketNumber": "KA-S-000000008501",
+      "userId": "test-customer-a",
+      "category": "sizing",
+      "subject": "راهنمای انتخاب سایز هودی",
+      "status": "awaitingCustomer",
+      "createdAt": 1796805000000,
+      "updatedAt": 1796810400000,
+      "isMock": true,
+      "messages": [
+        {
+          "id": "00000000-0000-4000-8000-000000008501:question",
+          "ticketId": "00000000-0000-4000-8000-000000008501",
+          "sender": "customer",
+          "content": "برای مقایسهٔ اندازه‌های هودی از کجا شروع کنم؟",
+          "createdAt": 1796805000000,
+          "isMock": true
+        },
+        {
+          "id": "00000000-0000-4000-8000-000000008501:sample-reply",
+          "ticketId": "00000000-0000-4000-8000-000000008501",
+          "sender": "support",
+          "content": "پاسخ نمونهٔ کایا: هودی راحتت را روی سطح صاف پهن کن. عرض سینه را از زیر بغل تا زیر بغل بگیر و با جدول همان محصول مقایسه کن.",
+          "createdAt": 1796810400000,
+          "isMock": true
+        }
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": "minimal-style",
+      "slug": "minimal-style-guide",
+      "title": "چطور یک استایل مینیمال داشته باشیم؟",
+      "excerpt": "از انتخاب چند رنگ پایه تا پیدا کردن فرم دلخواه، با لباس‌هایی که همین حالا داری شروع کن.",
+      "cover": {
+        "src": "/images/brand/v2/layers.webp",
+        "alt": "پارچه‌های مشکی و استخوانی در کنار هم"
+      },
+      "category": "style",
+      "tags": [
+        "مینیمال",
+        "رنگ‌های خنثی",
+        "تیشرت"
+      ],
+      "author": "کایا",
+      "publishedAt": "2026-12-09",
+      "status": "published",
+      "featured": true,
+      "intro": "به ترکیبی فکر کن که در یک صبح شلوغ بی‌درنگ سراغش می‌روی. شاید تیشرتی استخوانی و شلواری زغالی باشد، یا هودی‌ای که روی تقریباً هر لباسی می‌نشیند. همان ترکیب نقطهٔ شروع خوبی برای ساختن استایلی است که با زندگی خودت جور درمی‌آید.",
+      "sections": [
+        {
+          "id": "palette",
+          "title": "با رنگ‌های پایه شروع کن",
+          "paragraphs": [
+            "دو رنگی را که واقعاً می‌پوشی کنار هم بگذار. اگر بیشتر شلوارهای تو تیره‌اند، یک تیشرت روشن می‌تواند مرز میان بالاتنه و پایین‌تنه را مشخص کند. اگر بیشتر لباس‌هایت روشن‌اند، زغالی یا زیتونی تیره به ترکیب عمق می‌دهد.",
+            "لباس‌ها را یک بار در نور روز کنار هم نگاه کن. تفاوت میان کرم گرم و سفید سرد در نور اتاق کمتر به چشم می‌آید، اما می‌تواند حس کل ترکیب را عوض کند."
+          ]
+        },
+        {
+          "id": "fit",
+          "title": "فرم لباس را در حرکت ببین",
+          "paragraphs": [
+            "برای امتحان کردن یک ترکیب فقط روبه‌روی آینه نایست. دست‌ها را بالا ببر، بنشین و چند قدم بردار. طول آستین، محل قرار گرفتن شانه و برخورد لبهٔ لباس با شلوار در حرکت بهتر دیده می‌شود.",
+            "بالاتنهٔ آزاد در کنار شلوار با خط صاف، فرم مشخصی می‌سازد. اگر هر دو لباس آزادند، یک لایهٔ کوتاه‌تر یا تا کردن سادهٔ لبهٔ آستین می‌تواند نقطهٔ تمرکز ایجاد کند."
+          ],
+          "quote": "ترکیبی را نگه دار که در یک روز معمولی هم دلت بخواهد بپوشی."
+        },
+        {
+          "id": "detail",
+          "title": "یک جزئیات را برجسته کن",
+          "paragraphs": [
+            "نقش کوچک پشت تیشرت، اختلاف دو بافت یا یک کفش با رنگ گرم برای شکل دادن به ترکیب کافی است. وقتی یکی برجسته است، بگذار بقیهٔ اجزا فضا و آرامش ترکیب را نگه دارند.",
+            "پیش از خرید بعدی، با همان لباس‌های کمد سه ترکیب بساز و از آن‌ها عکس بگیر. پس از چند بار پوشیدن، راحت‌تر می‌بینی کدام رنگ و فرم به انتخاب روزانه‌ات تبدیل شده است."
+          ]
+        }
+      ],
+      "relatedProductIds": [
+        "horizon",
+        "silence"
+      ]
+    },
+    {
+      "id": "hoodie-in-layers",
+      "slug": "hoodie-layering",
+      "title": "هودی؛ همراه روزهای سرد و مسیرهای طولانی",
+      "excerpt": "چطور هودی را برای پیاده‌روی، رفت‌وآمد و تغییر دما در طول روز لایه‌لایه بپوشیم.",
+      "cover": {
+        "src": "/images/products/detail/forest-mountain.webp",
+        "alt": "مدل با هودی زیتونی جنگل در مسیر کوهستان"
+      },
+      "coverFocus": "50% 39%",
+      "category": "outdoors",
+      "tags": [
+        "هودی",
+        "لایه‌بندی",
+        "روزمره"
+      ],
+      "author": "کایا",
+      "publishedAt": "2026-12-07",
+      "status": "published",
+      "intro": "صبح سرد، ظهر آفتابی و عصر خنک می‌توانند بخش‌های یک پیاده‌روی ساده باشند. اگر لایه‌هایت را جداگانه دوست داشته باشی و راحت بتوانی کم‌وزیادشان کنی، همان ترکیب در طول روز همراهت می‌ماند.",
+      "sections": [
+        {
+          "id": "base-layer",
+          "title": "لایهٔ اول را ساده انتخاب کن",
+          "paragraphs": [
+            "یک تیشرت با یقه‌ای که زیر هودی جمع نشود، شروع راحتی است. برای بیرون ماندنِ لبهٔ تیشرت، اختلاف طول دو لباس را جلوی آینه امتحان کن. یک فاصلهٔ کوتاه به رنگ روشن اجازه می‌دهد از زیر هودی دیده شود.",
+            "اگر هودی نقش بزرگی دارد، تیشرت ساده کمک می‌کند همان نقش بیشتر به چشم بیاید. برای هودی ساده می‌توان رنگ یا بافت لایهٔ زیرین را کمی متفاوت انتخاب کرد."
+          ]
+        },
+        {
+          "id": "outer-layer",
+          "title": "فرم کلاه و لایهٔ بیرونی",
+          "paragraphs": [
+            "کت یا ژاکتی را روی هودی امتحان کن که پشت گردن و بالای شانه جمع نشود. یک بار زیپ را ببند و کلاه را بیرون بگذار. بعد با باز کردن زیپ ببین آیا ترکیب هنوز فرم دلخواهت را دارد.",
+            "زیتونی با خاکستری سنگی و مشکی با سفید استخوانی دو نقطهٔ شروع‌اند. کفش یا کیف می‌تواند یکی از همین رنگ‌ها را در جای دیگری تکرار کند."
+          ]
+        },
+        {
+          "id": "walking",
+          "title": "ترکیب را با مسیر امتحان کن",
+          "paragraphs": [
+            "پیش از بیرون رفتن، دست‌ها را در جیب بگذار و چند قدم در خانه راه برو. اگر یقه جابه‌جا می‌شود یا آستین بالا می‌رود، انتخاب یک لایهٔ آزادتر ارزش امتحان کردن دارد.",
+            "در یک مسیر شهری کوتاه ترکیبت را امتحان کن. در پایان روز می‌دانی کدام لایه بیشتر به کار آمده و دفعهٔ بعد چه چیزی را سبک‌تر برداری."
+          ]
+        }
+      ],
+      "relatedProductIds": [
+        "forest",
+        "alpine"
+      ]
+    },
+    {
+      "id": "nature-design",
+      "slug": "nature-collection-story",
+      "title": "داستان طراحی مجموعه طبیعت",
+      "excerpt": "از خط‌الرأس و سایهٔ جنگل تا نقش‌هایی که بخشی از یک چشم‌انداز را با خود می‌آورند.",
+      "cover": {
+        "src": "/images/brand/v2/trail.webp",
+        "alt": "کوهنوردی روی خط‌الرأس در روشنایی گرم افق"
+      },
+      "category": "collections",
+      "tags": [
+        "طبیعت",
+        "کوهستان",
+        "مینیمال"
+      ],
+      "author": "کایا",
+      "publishedAt": "2026-12-05",
+      "status": "published",
+      "intro": "تصویر یک منظره معمولاً با همهٔ جزئیاتش در ذهن نمی‌ماند. گاهی فقط خط تاریکی که دو دامنه را از هم جدا می‌کند یا رنگ ابری که از میان درخت‌ها پیدا بود به یاد می‌ماند. مجموعهٔ طبیعت از همان تکه‌های کوچک شروع می‌شود.",
+      "sections": [
+        {
+          "id": "ridgeline",
+          "title": "از منظره تا خط",
+          "paragraphs": [
+            "وقتی درختان یک دامنه از دور به لکه‌هایی تیره بدل می‌شوند، فاصلهٔ میان قله‌ها بهتر دیده می‌شود. در طرح کوهستان، همین فاصله به‌اندازهٔ خود خطوط اهمیت دارد.",
+            "کادر کوچک‌تر چشم را به یک بخش از منظره نزدیک می‌کند. یک خط روشن روی آستین یا خط تیره روی پشت لباس، هر کدام دعوتی است برای دقیق‌تر دیدن فرم."
+          ]
+        },
+        {
+          "id": "colors",
+          "title": "رنگ‌هایی که از هم فاصله دارند",
+          "paragraphs": [
+            "زیتونی یادآور بخش کم‌نور جنگل است و استخوانی به روشنایی سنگ نزدیک‌تر است. تفاوت میان این دو رنگ در لباس، حال‌وهوای طرح را از یک قاب روشن به چشم‌اندازی آرام‌تر می‌برد."
+          ],
+          "figure": {
+            "image": {
+              "src": "/images/brand/ridge.webp",
+              "alt": "ردیف قله‌های سنگی در مه صبح"
+            },
+            "caption": "خطوطی که در فاصله، روشن‌تر و آرام‌تر می‌شوند."
+          }
+        },
+        {
+          "id": "day-to-day",
+          "title": "چشم‌انداز در زندگی روزمره",
+          "paragraphs": [
+            "اندازه و جای طرح تعیین می‌کند اولین چیزی باشد که می‌بینی یا بعد از مدتی متوجه آن شوی. این دو تجربه در هودی جنگل و تیشرت کوهستان حس متفاوتی دارند.",
+            "اگر می‌خواهی این تفاوت را دنبال کنی، تصاویر مجموعه را کنار هم ببین. شباهت میان نشانه‌ها را می‌توان از ترکیب رنگ یا از مسیر حرکت خط پیدا کرد."
+          ]
+        }
+      ],
+      "relatedProductIds": [
+        "forest",
+        "mountain"
+      ],
+      "relatedCollectionIds": [
+        "nature"
+      ]
+    },
+    {
+      "id": "quiet-design",
+      "slug": "lasting-simple-design",
+      "title": "چرا طرح‌های ساده ماندگارترند؟",
+      "excerpt": "نگاهی به نقش فضای خالی، خوانایی فرم و جزئیاتی که با دوباره دیدن پیدا می‌شوند.",
+      "cover": {
+        "src": "/images/collections/art.webp",
+        "alt": "تیشرت کرم با چهرهٔ خطی در کنار دیوار بتنی"
+      },
+      "coverFocus": "50% 42%",
+      "category": "design",
+      "tags": [
+        "مینیمال",
+        "طراحی خطی",
+        "فضای خالی"
+      ],
+      "author": "کایا",
+      "publishedAt": "2026-12-03",
+      "status": "published",
+      "intro": "به طرحی فکر کن که حتی با چشم نیمه‌باز می‌توانی شکلش را به یاد بیاوری. شاید فقط یک منحنی یا چند خط داشته باشد، اما رابطهٔ میان آن‌ها هنوز واضح است. همین وضوح کمک می‌کند طرح در جاهای مختلف و کنار لباس‌های متفاوت خوانا بماند.",
+      "sections": [
+        {
+          "id": "negative-space",
+          "title": "فضای خالی هم در طرح سهم دارد",
+          "paragraphs": [
+            "میان دو خط نزدیک، چشم مسیر کوتاه‌تری طی می‌کند. با گذاشتن فاصله‌ای بزرگ‌تر، همان دو خط می‌توانند به دو فرم مستقل تبدیل شوند. زمینهٔ بدون چاپ این فاصله را حفظ می‌کند.",
+            "برای مقایسه، طرح را یک بار از فاصلهٔ دور نگاه کن. جایی که چشم ناخودآگاه روی آن می‌ایستد معمولاً نقطهٔ آغاز خواندن تصویر است."
+          ]
+        },
+        {
+          "id": "scale",
+          "title": "نقش را در دو اندازه ببین",
+          "paragraphs": [
+            "یک طرح کوچک ممکن است از نزدیک پرجزئیات به نظر برسد، اما روی پشت لباس به شکلی آرام تبدیل شود. خیلی بزرگ کردن همان طرح گاهی منحنی‌ها و فاصله‌ها را به عناصر اصلی لباس بدل می‌کند.",
+            "در یک چهرهٔ خطی، مسیر یک منحنی می‌تواند هم گونه را نشان دهد و هم جهت نگاه را. به همین دلیل تغییر کوچک نسبت‌ها روی حال‌وهوای کل تصویر اثر می‌گذارد."
+          ]
+        },
+        {
+          "id": "revisit",
+          "title": "جایی برای دوباره دیدن",
+          "paragraphs": [
+            "طرحی که از دور خوانا است می‌تواند از نزدیک هم چیزی برای کشف داشته باشد. به انتهای خط‌ها، تغییر ضخامت یا نسبت رنگ چاپ با رنگ زمینه نگاه کن.",
+            "در مجموعهٔ هنر، کنار هم گذاشتن نقش‌های خطی و گرافیکی فرصت خوبی برای دیدن همین انتخاب‌هاست. یک فرم را روی دو زمینه در ذهن مجسم کن و ببین کدام جزئیات بیشتر دیده می‌شوند."
+          ]
+        }
+      ],
+      "relatedProductIds": [
+        "silence",
+        "apollo"
+      ],
+      "relatedCollectionIds": [
+        "art"
+      ]
+    },
+    {
+      "id": "print-care",
+      "slug": "printed-clothing-care",
+      "title": "چطور از لباس‌های چاپ‌دار مراقبت کنیم؟",
+      "excerpt": "از خواندن برچسب تا خشک‌کردن لباس، چند عادت ساده برای مراقبت روزمره از پوشاک چاپ‌دار.",
+      "cover": {
+        "src": "/images/brand/label.webp",
+        "alt": "نمای نزدیک از لیبل دوخته‌شده روی پارچه"
+      },
+      "category": "care",
+      "tags": [
+        "نگهداری لباس",
+        "چاپ پارچه",
+        "تیشرت"
+      ],
+      "author": "کایا",
+      "publishedAt": "2026-12-01",
+      "status": "published",
+      "intro": "وقتی برچسب دو لباس چاپ‌دار دستورهای متفاوتی دارد، برای هر کدام همان دستور را دنبال کن. نوشته‌ها و علامت‌های روی برچسب را پیش از اولین شست‌وشو بخوان، به‌ویژه اگر آن لباس را در همان نوبت با پوشاک دیگر می‌شویی.",
+      "sections": [
+        {
+          "id": "read-label",
+          "title": "قبل از شستن، برچسب را بخوان",
+          "paragraphs": [
+            "روش شست‌وشو، دمای مجاز و امکان استفاده از خشک‌کن را از برچسب یا راهنمای همان لباس بررسی کن. اگر روش شست‌وشوی دو لباس با هم فرق دارد، برایشان نوبت جدا در نظر بگیر.",
+            "جیب‌ها را خالی کن و لباس‌هایی با زیپ یا قطعات زبر را جدا بگذار. اگر راهنمای لباس اجازه می‌دهد، پشت‌ورو کردن آن می‌تواند تماس مستقیم سطح چاپ با لباس‌های دیگر را کمتر کند."
+          ]
+        },
+        {
+          "id": "drying",
+          "title": "برای خشک‌شدن وقت بگذار",
+          "paragraphs": [
+            "طبق دستور برچسب تصمیم بگیر لباس را آویزان کنی، روی سطح صاف پهن کنی یا از خشک‌کن استفاده کنی. جای پهن کردن لباس را پیش از شست‌وشو آماده کن تا موقع بیرون آوردن بین گزینه‌ها سرگردان نشوی.",
+            "برای اتو هم به راهنمای همان لباس مراجعه کن. اگر برچسب تماس با چاپ را مجاز اعلام نکرده، سطح چاپ را از صفحهٔ داغ دور نگه دار."
+          ]
+        },
+        {
+          "id": "storage",
+          "title": "لباس را آمادهٔ پوشیدن بعدی بگذار",
+          "paragraphs": [
+            "بعد از خشک شدن کامل، لباس را طوری تا کن که چین تیز روی بخش بزرگ چاپ نیفتد. اگر لباس را آویزان می‌کنی، فرم شانه‌ها را بعد از مدتی بررسی کن.",
+            "اگر مراقبت چند لباس محبوبت با هم فرق دارد، یک یادداشت کوتاه از دستور هر کدام نزدیک سبد لباس بگذار تا نوبت بعدی انتخاب آسان‌تر شود."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neutral-tones",
+      "slug": "neutral-color-guide",
+      "title": "رنگ‌های خنثی؛ پایه یک استایل شخصی",
+      "excerpt": "مشکی، استخوانی، کرم، خاکستری و زیتونی را کنار هم ببین و ترکیب روزمره‌ات را بساز.",
+      "cover": {
+        "src": "/images/brand/story.webp",
+        "alt": "لباس‌های تاخوردهٔ کرم، مشکی و خاکستری روی میز"
+      },
+      "category": "style",
+      "tags": [
+        "رنگ‌های خنثی",
+        "مینیمال",
+        "لایه‌بندی"
+      ],
+      "author": "کایا",
+      "publishedAt": "2026-11-29",
+      "status": "published",
+      "intro": "پالت لباس‌های روزمره می‌تواند از سه رنگی شروع شود که کنار هم در کمدت می‌بینی. وقتی نسبت روشن و تیره را در همان چند رنگ تغییر می‌دهی، یک تیشرت ثابت می‌تواند در دو ترکیب کاملاً متفاوت به نظر برسد.",
+      "sections": [
+        {
+          "id": "contrast",
+          "title": "کنتراست را از یک مرز بساز",
+          "paragraphs": [
+            "تیشرت استخوانی روی شلوار مشکی یک مرز واضح می‌سازد. خاکستری روی زغالی همان مرز را نرم‌تر می‌کند و چشم مسیر طولانی‌تری روی ترکیب طی می‌کند.",
+            "اگر یک رنگ را در دو جای ترکیب تکرار می‌کنی، به جنس پارچه هم نگاه کن. یک بافت نرم و یک سطح صاف می‌توانند از دور شبیه هم و از نزدیک متفاوت باشند."
+          ]
+        },
+        {
+          "id": "olive",
+          "title": "زیتونی را کنار رنگ‌های گرم امتحان کن",
+          "paragraphs": [
+            "زیتونی تیره در کنار کرم هر دو رنگ را گرم‌تر نشان می‌دهد. همان زیتونی با مشکی ساده بیشتر به بخش سایهٔ ترکیب نزدیک می‌شود.",
+            "اگر میان دو طیف مرددی، هر ترکیب را کنار پنجره و سپس زیر نور اتاق ببین. انتخابی را در نظر بگیر که در موقعیت‌های عادی برایت خوشایندتر است."
+          ]
+        },
+        {
+          "id": "real-wardrobe",
+          "title": "از کمد خودت نمونه بردار",
+          "paragraphs": [
+            "سه لباس پرکاربردت را کنار هم بگذار و برای هر کدام یک شریک روشن و یک شریک تیره پیدا کن. حتی اگر بعضی ترکیب‌ها را هیچ‌وقت نپوشیده‌ای، آن‌ها را یک بار روی تن امتحان کن.",
+            "از ترکیب‌هایی که در آن‌ها راحتی عکس بگیر. بعد از مدتی، در کنار آن‌ها الگوی رنگی شخصی‌ات را می‌بینی و می‌توانی تصمیم بگیری چه طیفی جایش در کمد خالی است."
+          ]
+        }
+      ],
+      "relatedProductIds": [
+        "horizon",
+        "alpine"
+      ]
+    }
+  ],
+  "brand": {
+    "hero": {
+      "title": "بیشتر از یک لباس،\nیک هویت.",
+      "description": "کایا، الهام‌گرفته از طبیعت و مسیرهایی که خودمان انتخاب می‌کنیم.",
+      "image": {
+        "src": "/images/hero/v2/campaign-1920.webp",
+        "alt": "مدل با هودی مشکی کایا در برابر قله‌ای برفی"
+      },
+      "mobileImage": {
+        "src": "/images/hero/v2/campaign-mobile-800.webp",
+        "alt": "مدل با هودی مشکی کایا در برابر قله‌ای برفی"
+      }
+    },
+    "manifesto": {
+      "title": "سادگی، انتخاب ماست.",
+      "text": "به قدرت خطوط ساده، رنگ‌های طبیعی و جزئیاتی که بی‌صدا حرف می‌زنند باور داریم. کایا را برای کسانی تصور می‌کنیم که از دل انتخاب‌های روزمره، سبک خودشان را پیدا می‌کنند."
+    },
+    "story": {
+      "title": "داستان کایا",
+      "paragraphs": [
+        "خط یک قله روی افق، سکوت جنگل یا نوری که از میان مه می‌گذرد، می‌توانند آغاز یک طرح باشند. کایا از همین لحظه‌های ساده و از میل به بیان هویت فردی الهام می‌گیرد.",
+        "در طرح‌هایمان، حس آزادی، آرامش و قدرت طبیعت را در فرم‌هایی جست‌وجو می‌کنیم که به زندگی روزمره نزدیک‌اند. لباسی که هم روی یک مسیر تازه و هم در خیابانی آشنا، بخشی از روایت شخصی تو باشد."
+      ],
+      "image": {
+        "src": "/images/brand/v2/trail.webp",
+        "alt": "کوهنوردی روی خط‌الرأس رو به دره‌های مه‌گرفته در نور صبح"
+      }
+    },
+    "philosophy": [
+      {
+        "title": "سادگی",
+        "text": "کمتر، اما با معنای بیشتر."
+      },
+      {
+        "title": "اصالت",
+        "text": "طراحی‌هایی که از هویت خودمان می‌آیند."
+      },
+      {
+        "title": "آزادی",
+        "text": "برای کسانی که مسیر خودشان را می‌سازند."
+      }
+    ],
+    "process": {
+      "title": "از یک ایده تا یک لباس.",
+      "image": {
+        "src": "/images/brand/story.webp",
+        "alt": "سه لباس تاخورده با رنگ‌های خنثی روی میز چوبی"
+      },
+      "steps": [
+        {
+          "title": "دیدن",
+          "text": "پیدا کردن یک خط، رنگ یا بافت در طبیعت و هنر."
+        },
+        {
+          "title": "طرح اولیه",
+          "text": "آزمودن چند ترکیب برای رسیدن به فرم اصلی."
+        },
+        {
+          "title": "رنگ و فرم",
+          "text": "کنار هم گذاشتن رنگ‌های آرام و تنظیم نسبت‌ها."
+        },
+        {
+          "title": "طرح روی لباس",
+          "text": "در نظر گرفتن جای نقش و خوانایی آن روی فرم لباس."
+        },
+        {
+          "title": "جزئیات آخر",
+          "text": "بازبینی فاصله‌ها، خط‌ها و تعادل طرح."
+        }
+      ]
+    },
+    "craftsmanship": {
+      "title": "کیفیت، در جزئیات است.",
+      "text": "بافت، دوخت و جای نقش، هر کدام بخشی از تجربهٔ پوشیدن‌اند. از نزدیک به همان جزئیاتی نگاه کن که از دور تنها یک خط یا سایه به نظر می‌رسند.",
+      "images": [
+        {
+          "src": "/images/brand/v2/stitch.webp",
+          "alt": "دوخت روی پارچهٔ زغالی و گلدوزی طرح قله"
+        },
+        {
+          "src": "/images/brand/label.webp",
+          "alt": "لیبل کایا روی بافت پارچهٔ گرم"
+        },
+        {
+          "src": "/images/products/detail/forest-fabric.webp",
+          "alt": "نمای نزدیک از چین و دوخت هودی زیتونی"
+        }
+      ]
+    },
+    "values": [
+      {
+        "title": "طبیعت در نگاه ما",
+        "text": "خطوط، سایه‌ها و رنگ‌هایی که از چشم‌اندازها به یاد می‌مانند."
+      },
+      {
+        "title": "طراحی آگاهانه",
+        "text": "هر فرم، رنگ و فاصله جایی در ترکیب دارد."
+      },
+      {
+        "title": "استقلال در انتخاب",
+        "text": "فضا برای ساختن سبک شخصی و دوباره پوشیدن آنچه دوست داری."
+      }
+    ],
+    "invitation": {
+      "title": "مسیر خودت رو پیدا کن.",
+      "text": "مجموعه‌های اختصاصی کایا رو کشف کن.",
+      "image": {
+        "src": "/images/brand/ridge.webp",
+        "alt": "خط‌الرأس‌های کوهستانی در میان مه روشن"
+      }
+    }
+  },
+  "faqCategories": [
+    {
+      "id": "orders",
+      "title": "خرید و ثبت سفارش",
+      "description": "سبد خرید، تخفیف و پیگیری سفارش"
+    },
+    {
+      "id": "products",
+      "title": "محصولات و سایزبندی",
+      "description": "اندازه‌ها، رنگ و نگهداری پوشاک"
+    },
+    {
+      "id": "shipping",
+      "title": "ارسال و تحویل",
+      "description": "مقصدها، هزینه و روش‌های ارسال"
+    },
+    {
+      "id": "returns",
+      "title": "بازگشت و تعویض",
+      "description": "ثبت درخواست بررسی سفارش"
+    },
+    {
+      "id": "account",
+      "title": "حساب کاربری",
+      "description": "ورود، آدرس‌ها و علاقه‌مندی‌ها"
+    },
+    {
+      "id": "payment",
+      "title": "پرداخت",
+      "description": "وضعیت و نتیجهٔ پرداخت آزمایشی"
+    }
+  ],
+  "faqs": [
+    {
+      "slug": "place-order",
+      "category": "orders",
+      "question": "چطور محصول دلخواهم را سفارش بدهم؟",
+      "answer": "در صفحهٔ محصول رنگ و سایز موجود را انتخاب کن، آن را به سبد اضافه کن و مراحل تکمیل سفارش آزمایشی را ادامه بده.",
+      "links": [
+        {
+          "href": "/products",
+          "label": "مشاهدهٔ محصولات"
+        }
+      ],
+      "keywords": "",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "slug": "guest-checkout",
+      "category": "orders",
+      "question": "برای خرید باید حساب کاربری داشته باشم؟",
+      "answer": "ثبت سفارش آزمایشی به‌صورت مهمان هم ممکن است. برای دیدن تاریخچه و پیگیری در حساب، قبل از ثبت سفارش وارد شو.",
+      "links": [
+        {
+          "href": "/auth",
+          "label": "ورود به حساب"
+        }
+      ],
+      "keywords": "",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "slug": "edit-cart",
+      "category": "orders",
+      "question": "چطور سبد خریدم را تغییر بدهم؟",
+      "answer": "می‌توانی تعداد، رنگ یا سایز موجود را تغییر بدهی یا کالا را از سبد حذف کنی. مبلغ با قیمت و موجودی فعلی دوباره محاسبه می‌شود.",
+      "links": [
+        {
+          "href": "/cart",
+          "label": "سبد خرید"
+        }
+      ],
+      "keywords": "",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "slug": "discount-code",
+      "category": "orders",
+      "question": "کد تخفیف را کجا وارد کنم؟",
+      "answer": "در سبد خرید، کد را در قسمت تخفیف وارد و اعمال کن. هر سبد یک کد می‌پذیرد و اعتبار آن با تغییر سبد دوباره بررسی می‌شود.",
+      "links": [
+        {
+          "href": "/cart",
+          "label": "سبد خرید"
+        }
+      ],
+      "keywords": "کوپن تخفیف",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "slug": "track-order",
+      "category": "orders",
+      "question": "چطور وضعیت سفارشم را پیگیری کنم؟",
+      "answer": "از سفارش‌های من، جزئیات سفارش ثبت‌شده با همان حساب را باز کن. برای سفارش مهمان، نتیجهٔ آزمایشی در مرورگر ثبت سفارش در دسترس است و رهگیری عمومی وجود ندارد.",
+      "links": [
+        {
+          "href": "/account/orders",
+          "label": "سفارش‌های من"
+        }
+      ],
+      "keywords": "پیگیری رهگیری",
+      "featured": true,
+      "status": "published"
+    },
+    {
+      "slug": "choose-size",
+      "category": "products",
+      "question": "چطور سایز مناسب را انتخاب کنم؟",
+      "answer": "اندازهٔ یک لباس راحت را در حالت صاف با جدول همان محصول مقایسه کن. جدول عمومی برای آشنایی با اندازه‌گیری است و اعداد آن نمونه‌اند.",
+      "links": [
+        {
+          "href": "/size-guide",
+          "label": "راهنمای سایزبندی"
+        }
+      ],
+      "keywords": "اندازه تیشرت هودی",
+      "featured": true,
+      "status": "published"
+    },
+    {
+      "slug": "change-variant",
+      "category": "products",
+      "question": "رنگ و سایز محصول را چطور عوض کنم؟",
+      "answer": "در صفحهٔ محصول از گزینه‌های رنگ و سایز استفاده کن. امکان افزودن به سبد پس از انتخاب یک ترکیب موجود فعال می‌شود.",
+      "links": [
+        {
+          "href": "/products",
+          "label": "مشاهدهٔ محصولات"
+        }
+      ],
+      "keywords": "",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "slug": "printed-care",
+      "category": "products",
+      "question": "چطور از لباس چاپ‌دار مراقبت کنم؟",
+      "answer": "تیشرت را پشت‌ورو و با آب سرد بشوی. برای حفظ چاپ، از سفیدکننده استفاده نکن و لباس را در سایه خشک کن.",
+      "links": [
+        {
+          "href": "/products?category=tees",
+          "label": "مشاهدهٔ تیشرت‌ها"
+        }
+      ],
+      "keywords": "",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "slug": "measure-garment",
+      "category": "products",
+      "question": "اندازه‌های جدول مربوط به بدن است یا لباس؟",
+      "answer": "جدول اندازهٔ خود لباس روی سطح صاف را نشان می‌دهد. برای مقایسه، لباس مشابهی را که اندازه‌ات است روی سطح صاف اندازه بگیر.",
+      "links": [
+        {
+          "href": "/size-guide",
+          "label": "روش اندازه‌گیری"
+        }
+      ],
+      "keywords": "",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "slug": "free-shipping",
+      "category": "shipping",
+      "question": "ارسال رایگان چطور محاسبه می‌شود؟",
+      "answer": "ارسال استاندارد برای سبدی که پس از تخفیف به ۲٬۰۰۰٬۰۰۰ تومان برسد رایگان است.",
+      "links": [
+        {
+          "href": "/shipping",
+          "label": "راهنمای ارسال"
+        }
+      ],
+      "keywords": "2000000",
+      "featured": true,
+      "status": "published"
+    },
+    {
+      "slug": "shipping-cost",
+      "category": "shipping",
+      "question": "هزینهٔ ارسال چه زمانی مشخص می‌شود؟",
+      "answer": "پس از انتخاب استان، شهر و روش ارسال در تکمیل سفارش، هزینهٔ آزمایشی در خلاصهٔ سفارش نمایش داده می‌شود.",
+      "links": [
+        {
+          "href": "/shipping",
+          "label": "هزینه و زمان ارسال"
+        }
+      ],
+      "keywords": "کرایه",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "slug": "shipping-methods",
+      "category": "shipping",
+      "question": "چه روش‌هایی برای ارسال وجود دارد؟",
+      "answer": "روش‌های آزمایشی عبارت‌اند از ارسال استاندارد، ارسال سریع، ارسال ویژه تهران. روش ویژه تنها برای مقصد شهر تهران در دسترس است.",
+      "links": [
+        {
+          "href": "/shipping",
+          "label": "روش‌های ارسال"
+        }
+      ],
+      "keywords": "",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "slug": "guest-tracking",
+      "category": "shipping",
+      "question": "اگر مهمان خرید کرده باشم، چطور راهنمایی بگیرم؟",
+      "answer": "برای سؤال دربارهٔ سفارش مهمان می‌توانی از فرم عمومی استفاده کنی. ارسال و رهگیری واقعی در این محیط انجام نمی‌شود.",
+      "links": [
+        {
+          "href": "/contact",
+          "label": "ارتباط با کایا"
+        }
+      ],
+      "keywords": "",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "slug": "return-exchange",
+      "category": "returns",
+      "question": "آیا امکان بازگشت یا تعویض کالا هست؟",
+      "answer": "مدت، هزینه و شرایط رسمی بازگشت و تعویض هنوز تأیید نشده‌اند. نسخهٔ نهایی پیش از آغاز فروش واقعی منتشر می‌شود.",
+      "links": [
+        {
+          "href": "/returns",
+          "label": "راهنمای بازگشت و تعویض"
+        }
+      ],
+      "keywords": "مرجوعی بازپرداخت",
+      "featured": true,
+      "status": "published"
+    },
+    {
+      "slug": "return-request",
+      "category": "returns",
+      "question": "چطور درخواست بررسی تعویض ثبت کنم؟",
+      "answer": "از جزئیات سفارش در حساب، فرم پشتیبانی را باز کن و دستهٔ بازگشت و تعویض را انتخاب کن. ثبت آزمایشی درخواست صرفاً برای بررسی جریان کار است.",
+      "links": [
+        {
+          "href": "/account/support/new?category=returns",
+          "label": "ثبت درخواست پشتیبانی"
+        }
+      ],
+      "keywords": "",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "slug": "sign-in",
+      "category": "account",
+      "question": "چطور وارد حساب کاربری شوم؟",
+      "answer": "از صفحهٔ ورود، یک شمارهٔ نمونه را انتخاب کن و کد آزمایشی نمایش‌داده‌شده را وارد کن.",
+      "links": [
+        {
+          "href": "/auth",
+          "label": "ورود آزمایشی"
+        }
+      ],
+      "keywords": "",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "slug": "expired-code",
+      "category": "account",
+      "question": "اگر اعتبار کد تأیید تمام شود چه کنم؟",
+      "answer": "پس از پایان زمان انتظار، از دکمهٔ دریافت مجدد کد استفاده کن و کد جدید را وارد کن.",
+      "links": [
+        {
+          "href": "/auth",
+          "label": "ورود به حساب"
+        }
+      ],
+      "keywords": "",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "slug": "change-address",
+      "category": "account",
+      "question": "چطور آدرس تحویل را تغییر بدهم؟",
+      "answer": "پیش از ثبت سفارش، آدرس را در مرحلهٔ ارسال انتخاب یا وارد کن. برای مدیریت آدرس‌های نمونه می‌توانی به بخش آدرس‌های حساب بروی.",
+      "links": [
+        {
+          "href": "/account/addresses",
+          "label": "آدرس‌های من"
+        }
+      ],
+      "keywords": "",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "slug": "wishlist",
+      "category": "account",
+      "question": "چطور محصول را به علاقه‌مندی‌ها اضافه کنم؟",
+      "answer": "با دکمهٔ نشان قلب روی محصول، آن را به علاقه‌مندی‌های همین مرورگر اضافه کن.",
+      "links": [
+        {
+          "href": "/account/wishlist",
+          "label": "علاقه‌مندی‌ها"
+        }
+      ],
+      "keywords": "",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "slug": "support-ticket",
+      "category": "account",
+      "question": "چطور درخواست پشتیبانی ثبت کنم؟",
+      "answer": "در حساب آزمایشی، دسته و شرح درخواست را انتخاب و ثبت کن. درخواست‌های تازه و گفتگوها تا بارگذاری کامل صفحه یا پایان نشست در حافظه می‌مانند.",
+      "links": [
+        {
+          "href": "/account/support/new",
+          "label": "ثبت درخواست"
+        }
+      ],
+      "keywords": "",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "slug": "failed-payment",
+      "category": "payment",
+      "question": "اگر پرداخت ناموفق باشد چه کنم؟",
+      "answer": "نتیجهٔ ناموفق را در صفحهٔ پرداخت ببین و دوباره تلاش کن. پرداخت ناموفق سفارش موفق ایجاد نمی‌کند.",
+      "links": [
+        {
+          "href": "/checkout",
+          "label": "تکمیل سفارش"
+        }
+      ],
+      "keywords": "",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "slug": "mock-payment",
+      "category": "payment",
+      "question": "آیا پرداخت فعلی واقعی است؟",
+      "answer": "گزینه‌های موفق، ناموفق و انصراف در شبیه‌ساز هستند. برای امتحان هر نتیجه نیازی به ورود اطلاعات بانکی نیست.",
+      "links": [
+        {
+          "href": "/checkout",
+          "label": "تکمیل سفارش آزمایشی"
+        }
+      ],
+      "keywords": "",
+      "featured": false,
+      "status": "published"
+    }
+  ],
+  "users": [
+    {
+      "id": "test-customer-a",
+      "displayName": "کاربر آزمایشی الف",
+      "maskedPhone": "09•••••••01"
+    },
+    {
+      "id": "test-customer-b",
+      "displayName": "کاربر آزمایشی ب",
+      "maskedPhone": "09•••••••02"
+    }
+  ],
+  "pricingInputs": {
+    "freeShippingMinimumToman": 2000000,
+    "coupons": [
+      {
+        "code": "KAIA10",
+        "kind": "percent",
+        "value": 10,
+        "maximum": 500000
+      },
+      {
+        "code": "KAIA200",
+        "kind": "fixed",
+        "value": 200000,
+        "minimum": 2000000
+      },
+      {
+        "code": "INACTIVE",
+        "kind": "fixed",
+        "value": 100000,
+        "active": false
+      },
+      {
+        "code": "EXPIRED",
+        "kind": "percent",
+        "value": 10,
+        "expiresAt": "2020-01-01T00:00:00Z"
+      }
+    ]
+  }
+}

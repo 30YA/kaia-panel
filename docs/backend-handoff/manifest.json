@@ -1,0 +1,194 @@
+{
+  "packageVersion": "1.0.0",
+  "contractVersion": "0.1.0-draft",
+  "extractionDate": "2026-12-11",
+  "source": {
+    "project": "KAIA Storefront",
+    "revision": "0fc3c49c5ce4aed481c020bd0cb40066e6e6cdf6",
+    "workingTreeDirtyAtExtraction": false
+  },
+  "counts": {
+    "domains": 27,
+    "requirements": 28,
+    "localOnlyRequirements": 1,
+    "businessRules": 28,
+    "mockServiceAndBoundaryRecords": 145,
+    "apiPaths": 63,
+    "apiOperations": 72,
+    "acceptanceScenarios": 41,
+    "blockingDecisions": 15,
+    "openDecisions": 16,
+    "packageFiles": 37
+  },
+  "validation": {
+    "openapi": {
+      "status": "passed",
+      "validator": "openapi-spec-validator 0.7.2",
+      "version": "3.1.1",
+      "schemas": 70,
+      "localReferenceOccurrences": 598,
+      "exampleSchemaChecks": 1471,
+      "examplesValidator": "jsonschema 4.25.1 Draft 2020-12"
+    },
+    "traceability": "All proposed operations map to one requirement and at least one acceptance scenario.",
+    "storefront": {
+      "lint": "passed",
+      "typecheck": "passed",
+      "nodeTestsPassed": 71,
+      "integrationSubsetPassed": 24,
+      "chromiumSuitesPassed": 5,
+      "httpSweep": "passed; 67 links and 65 fragments",
+      "build": "Standard command blocked by environment helper port. Direct Next CLI and pnpm build --webpack passed. The direct run emitted a Turbopack worker warning."
+    },
+    "scope": "Design and contract validation against the existing mock storefront. No live backend/provider was exercised."
+  },
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "ad39f87ba90cb14a4ce46d2093f776639679b78fcd6320c13e5042aaf2b23570"
+    },
+    {
+      "path": "README.md",
+      "sha256": "a479fd36c50975b6bed5c7741ab278acc59786aa351e7eeddfd702f848b6aeb8"
+    },
+    {
+      "path": "acceptance-criteria.md",
+      "sha256": "e15edbb6dbf9acac5174001850821dec57a42bd98213cf75b7ae24636ff5ef4a"
+    },
+    {
+      "path": "admin-requirements.md",
+      "sha256": "042e893b352eaccccc2c8516a579a0214e4f1a0ce33452f97bb19a7560693f58"
+    },
+    {
+      "path": "api/CHANGELOG.md",
+      "sha256": "488e3d787a0e2e75c06cbde0f65c3af7b14eea2c7f422abcdb5ecd26f68f57c1"
+    },
+    {
+      "path": "api/api-examples.json",
+      "sha256": "3a5cf029994c105247203a3067d1709616c9924d0795b8f64d005d59326a23d7"
+    },
+    {
+      "path": "api/conventions.md",
+      "sha256": "09bf3bee1dc76f23b4f3086f35e4a7d1d086bc48dd828188de691be132399f3c"
+    },
+    {
+      "path": "api/error-codes.md",
+      "sha256": "209b99c408c07a418a03bddef23cb575e7253a9b98a5a60bfeeaad6fb9892636"
+    },
+    {
+      "path": "api/openapi.yaml",
+      "sha256": "3f6ef1879a07002f9c8df20cad8d4839defbfb811812c2fed99780686d7615ff"
+    },
+    {
+      "path": "authentication-security.md",
+      "sha256": "908eaa67fbf2e0a18659a8e2027b80ce3a341b39ccb2249eebc6b521aabc20aa"
+    },
+    {
+      "path": "business-rules.md",
+      "sha256": "d03519e3818861ba2b95f92d695eab19a03564bdb4f303bedebbf9459b405f8b"
+    },
+    {
+      "path": "database-requirements.md",
+      "sha256": "2b96a9a5725f778bce5da1db0341a80ecf943cdb3aae8fd688f08de79b0cecb4"
+    },
+    {
+      "path": "diagrams/authentication-sequence.md",
+      "sha256": "dd378cf5a2d025af796a9561c04d87b53765b4b858ad6d6b06dd21311aa7a36b"
+    },
+    {
+      "path": "diagrams/checkout-sequence.md",
+      "sha256": "e10e598418f24b16a62394834bb9c69928a7eaac79ff0fedb04b30eafb7d89a1"
+    },
+    {
+      "path": "diagrams/domain-relationships.md",
+      "sha256": "8ec271a2775e86aae9d11dfd5e0e5006d54807b4db7ed26da6a1d8c68a616cb2"
+    },
+    {
+      "path": "diagrams/frontend-integration.md",
+      "sha256": "366632ba79e65d9ce5ac8a9c0c783785f1473d3946f23d67006a6b259e15bcd8"
+    },
+    {
+      "path": "diagrams/logical-erd.md",
+      "sha256": "e3b6091f38ac44ceea90f9984457aafcacf60bf315baa2bf6a31a7d45c3f2d6b"
+    },
+    {
+      "path": "diagrams/order-state-machine.md",
+      "sha256": "d111b7751728a995b470b1506f2d0cc8a9143645a6d03089707ba9b78acb130b"
+    },
+    {
+      "path": "diagrams/payment-sequence.md",
+      "sha256": "c9e5437cc0329fad1406d1722f2368590274522e8d9add9750a761b1320ccfed"
+    },
+    {
+      "path": "diagrams/payment-state-machine.md",
+      "sha256": "f23fc5480e648c818bc4d92f6375c9eff7fee04f389ddc8721a364bf9c1d9922"
+    },
+    {
+      "path": "diagrams/support-ticket-state-machine.md",
+      "sha256": "f3c028f17f22ec90c350b18dd48e9a1f269ccac44248cb1e3861e4998f235473"
+    },
+    {
+      "path": "diagrams/system-context.md",
+      "sha256": "36cccc3de962e4d14bbc34a2598dfb8c4edc41e5367b294784c6ddaf8d418edf"
+    },
+    {
+      "path": "domain-models.md",
+      "sha256": "e1ad84f94c8be387c307ea0c06364ca1e5783c2c9ed576a0c5038aaf9ed8dbc0"
+    },
+    {
+      "path": "frontend-service-map.md",
+      "sha256": "9a7a009e03c7955ca1d9fc1cc1e7ec3e7630eff2baf4e7d01da77311cf1ac109"
+    },
+    {
+      "path": "implementation-roadmap.md",
+      "sha256": "546c5902021b649dfa8949dfa2ed15a95f34ad5583333e09fdbe1cdff51dd29e"
+    },
+    {
+      "path": "integration-guide.md",
+      "sha256": "b4bdb648c3ac2b8ce99e167262a91659fd99fb1729a2e5b020fcda748d9a81c0"
+    },
+    {
+      "path": "open-decisions.md",
+      "sha256": "6fd0991dd08010966867e5e75215acbb5846d15d9b1e03915b14bbcae2de75b7"
+    },
+    {
+      "path": "product-requirements.md",
+      "sha256": "4ebe6ff6bafb5e6b7b42dc7a63d062a07eccc1ac74a0340ad7979dbb3b83f99a"
+    },
+    {
+      "path": "reference/fixtures/README.md",
+      "sha256": "8f94ef0728f7a49d04e21f8ad3891cb4954f0f017518d81452da8877e9246675"
+    },
+    {
+      "path": "reference/fixtures/storefront-synthetic.json",
+      "sha256": "23d9405743842587cb4e7bc3073d1774aea9bd0a960b41cc2a45367a2e2bbb69"
+    },
+    {
+      "path": "reference/test-scenarios/README.md",
+      "sha256": "b1476ff47b1f8db0a07871bf64a2615bede95ff118f54acd6a676f76bbbfd542"
+    },
+    {
+      "path": "reference/test-scenarios/validate-contract.py",
+      "sha256": "0a8c377208d72ed86d2fd59daa4ab49e169315a84b0e14ba51d63e5ce1534652"
+    },
+    {
+      "path": "reference/types/storefront-types.md",
+      "sha256": "22c1de5878f443e5a248c9e0aaf013d49047e67d8a5a141893fe93344c12e203"
+    },
+    {
+      "path": "source-audit.md",
+      "sha256": "427152c51476f1b1c50beb9944a2c9487cb46c3fb70bea67277e5a17c537b8b8"
+    },
+    {
+      "path": "traceability-matrix.md",
+      "sha256": "61bacea68e4545bdf93f050e64ff35995d7849796e8754941d4271313f80d051"
+    },
+    {
+      "path": "workflows.md",
+      "sha256": "0dca15993fe422770288fd1baa40b8fcd1c38d2ebda53b0986e3faee9ea2eb11"
+    },
+    {
+      "path": "manifest.json"
+    }
+  ]
+}
