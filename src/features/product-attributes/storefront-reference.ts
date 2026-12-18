@@ -1,0 +1,77 @@
+// Color and size projections from the twelve products in the Storefront handoff.
+export const storefrontColors = [
+  {
+    id: "black",
+    name: "مشکی",
+    slug: "black",
+    hexCode: "#232221",
+    sortOrder: 0,
+    usageCount: 28,
+  },
+  {
+    id: "bone",
+    name: "سفید استخوانی",
+    slug: "bone",
+    hexCode: "#E5DED2",
+    sortOrder: 1,
+    usageCount: 20,
+  },
+  {
+    id: "cream",
+    name: "کرم",
+    slug: "cream",
+    hexCode: "#CDBDA8",
+    sortOrder: 2,
+    usageCount: 20,
+  },
+  {
+    id: "olive",
+    name: "سبز زیتونی",
+    slug: "olive",
+    hexCode: "#505644",
+    sortOrder: 3,
+    usageCount: 20,
+  },
+  {
+    id: "charcoal",
+    name: "خاکستری زغالی",
+    slug: "charcoal",
+    hexCode: "#555351",
+    sortOrder: 4,
+    usageCount: 24,
+  },
+];
+export const storefrontSizes = [
+  {
+    id: "S",
+    code: "S",
+    displayName: "S",
+    description: "",
+    sortOrder: 0,
+    usageCount: 28,
+  },
+  {
+    id: "M",
+    code: "M",
+    displayName: "M",
+    description: "",
+    sortOrder: 1,
+    usageCount: 28,
+  },
+  {
+    id: "L",
+    code: "L",
+    displayName: "L",
+    description: "",
+    sortOrder: 2,
+    usageCount: 28,
+  },
+  {
+    id: "XL",
+    code: "XL",
+    displayName: "XL",
+    description: "",
+    sortOrder: 3,
+    usageCount: 28,
+  },
+];

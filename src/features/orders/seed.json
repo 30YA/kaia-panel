@@ -1,0 +1,766 @@
+[
+  {
+    "id": "00000000-0000-4000-8000-000000007104",
+    "number": "KA-000000007104",
+    "customerId": "test-customer-a",
+    "customer": null,
+    "address": null,
+    "items": [
+      {
+        "id": "00000000-0000-4000-8000-000000007104:item:1",
+        "productId": "forest",
+        "variantId": "forest-olive-M",
+        "name": "هودی جنگل",
+        "sku": "KAIA-FOREST-OLIVE-M",
+        "color": "olive",
+        "size": "M",
+        "image": {
+          "src": "/images/products/v2/forest.webp",
+          "alt": "هودی جنگل"
+        },
+        "quantity": 1,
+        "unitPrice": 1490000,
+        "lineTotal": 1490000,
+        "discount": null
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000007104:item:2",
+        "productId": "moonrise",
+        "variantId": "moonrise-black-M",
+        "name": "تیشرت طلوع ماه",
+        "sku": "KAIA-MOONRISE-BLACK-M",
+        "color": "black",
+        "size": "M",
+        "image": {
+          "src": "/images/products/v2/moonrise.webp",
+          "alt": "تیشرت طلوع ماه"
+        },
+        "quantity": 1,
+        "unitPrice": 750000,
+        "lineTotal": 750000,
+        "discount": null
+      }
+    ],
+    "orderStatus": "confirmed",
+    "paymentStatus": "paid",
+    "stage": "processing",
+    "sourceStatus": "processing",
+    "inventoryEvidence": "unknown",
+    "finance": {
+      "currency": "TOMAN",
+      "subtotal": 2240000,
+      "productDiscount": 0,
+      "couponDiscount": 0,
+      "shipping": 59000,
+      "total": 2299000,
+      "paid": null,
+      "refunded": null
+    },
+    "payment": {
+      "method": "mock-online",
+      "reference": null,
+      "verifiedAt": null
+    },
+    "shipping": {
+      "id": "standard",
+      "title": "ارسال استاندارد",
+      "eta": "۳ تا ۵ روز کاری"
+    },
+    "shipment": null,
+    "cancellation": null,
+    "picked": {},
+    "packing": null,
+    "events": [
+      {
+        "id": "00000000-0000-4000-8000-000000007104:source:0",
+        "kind": "source.confirmed",
+        "orderId": "00000000-0000-4000-8000-000000007104",
+        "actorType": "source",
+        "actorId": null,
+        "at": "2026-12-08T08:30:00.000Z",
+        "before": null,
+        "after": "confirmed",
+        "reason": null,
+        "referenceId": null,
+        "correlationId": null
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000007104:source:1",
+        "kind": "source.processing",
+        "orderId": "00000000-0000-4000-8000-000000007104",
+        "actorType": "source",
+        "actorId": null,
+        "at": "2026-12-08T14:30:00.000Z",
+        "before": "confirmed",
+        "after": "processing",
+        "reason": null,
+        "referenceId": null,
+        "correlationId": null
+      }
+    ],
+    "notes": [],
+    "issues": [],
+    "createdAt": "2026-12-08T08:30:00.000Z",
+    "updatedAt": "2026-12-08T14:30:00.000Z",
+    "confirmedAt": "2026-12-08T08:30:00.000Z",
+    "cancelledAt": null,
+    "version": 1
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000007103",
+    "number": "KA-000000007103",
+    "customerId": "test-customer-a",
+    "customer": null,
+    "address": null,
+    "items": [
+      {
+        "id": "00000000-0000-4000-8000-000000007103:item:1",
+        "productId": "alpine",
+        "variantId": "alpine-bone-L",
+        "name": "هودی کوهستان",
+        "sku": "KAIA-ALPINE-BONE-L",
+        "color": "bone",
+        "size": "L",
+        "image": {
+          "src": "/images/products/v2/alpine.webp",
+          "alt": "هودی کوهستان"
+        },
+        "quantity": 1,
+        "unitPrice": 1490000,
+        "lineTotal": 1490000,
+        "discount": null
+      }
+    ],
+    "orderStatus": "confirmed",
+    "paymentStatus": "paid",
+    "stage": "packed",
+    "sourceStatus": "readyToShip",
+    "inventoryEvidence": "unknown",
+    "finance": {
+      "currency": "TOMAN",
+      "subtotal": 1490000,
+      "productDiscount": 0,
+      "couponDiscount": 0,
+      "shipping": 59000,
+      "total": 1549000,
+      "paid": null,
+      "refunded": null
+    },
+    "payment": {
+      "method": "mock-online",
+      "reference": null,
+      "verifiedAt": null
+    },
+    "shipping": {
+      "id": "standard",
+      "title": "ارسال استاندارد",
+      "eta": "۳ تا ۵ روز کاری"
+    },
+    "shipment": null,
+    "cancellation": null,
+    "picked": {},
+    "packing": null,
+    "events": [
+      {
+        "id": "00000000-0000-4000-8000-000000007103:source:0",
+        "kind": "source.confirmed",
+        "orderId": "00000000-0000-4000-8000-000000007103",
+        "actorType": "source",
+        "actorId": null,
+        "at": "2026-12-05T07:15:00.000Z",
+        "before": null,
+        "after": "confirmed",
+        "reason": null,
+        "referenceId": null,
+        "correlationId": null
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000007103:source:1",
+        "kind": "source.processing",
+        "orderId": "00000000-0000-4000-8000-000000007103",
+        "actorType": "source",
+        "actorId": null,
+        "at": "2026-12-05T13:15:00.000Z",
+        "before": "confirmed",
+        "after": "processing",
+        "reason": null,
+        "referenceId": null,
+        "correlationId": null
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000007103:source:2",
+        "kind": "source.readyToShip",
+        "orderId": "00000000-0000-4000-8000-000000007103",
+        "actorType": "source",
+        "actorId": null,
+        "at": "2026-12-05T19:15:00.000Z",
+        "before": "processing",
+        "after": "readyToShip",
+        "reason": null,
+        "referenceId": null,
+        "correlationId": null
+      }
+    ],
+    "notes": [],
+    "issues": [],
+    "createdAt": "2026-12-05T07:15:00.000Z",
+    "updatedAt": "2026-12-05T19:15:00.000Z",
+    "confirmedAt": "2026-12-05T07:15:00.000Z",
+    "cancelledAt": null,
+    "version": 1
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000007102",
+    "number": "KA-000000007102",
+    "customerId": "test-customer-a",
+    "customer": null,
+    "address": null,
+    "items": [
+      {
+        "id": "00000000-0000-4000-8000-000000007102:item:1",
+        "productId": "wave",
+        "variantId": "wave-cream-M",
+        "name": "تیشرت موج",
+        "sku": "KAIA-WAVE-CREAM-M",
+        "color": "cream",
+        "size": "M",
+        "image": {
+          "src": "/images/products/v2/wave.webp",
+          "alt": "تیشرت موج"
+        },
+        "quantity": 1,
+        "unitPrice": 750000,
+        "lineTotal": 750000,
+        "discount": null
+      }
+    ],
+    "orderStatus": "confirmed",
+    "paymentStatus": "paid",
+    "stage": "shipped",
+    "sourceStatus": "shipped",
+    "inventoryEvidence": "unknown",
+    "finance": {
+      "currency": "TOMAN",
+      "subtotal": 750000,
+      "productDiscount": 0,
+      "couponDiscount": 0,
+      "shipping": 59000,
+      "total": 809000,
+      "paid": null,
+      "refunded": null
+    },
+    "payment": {
+      "method": "mock-online",
+      "reference": null,
+      "verifiedAt": null
+    },
+    "shipping": {
+      "id": "standard",
+      "title": "ارسال استاندارد",
+      "eta": "۳ تا ۵ روز کاری"
+    },
+    "shipment": {
+      "id": "shipment:00000000-0000-4000-8000-000000007102",
+      "orderId": "00000000-0000-4000-8000-000000007102",
+      "number": "shipment:00000000-0000-4000-8000-000000007102",
+      "carrier": null,
+      "method": "ارسال استاندارد",
+      "tracking": "KA-DEMO-7102",
+      "status": "shipped",
+      "shippedAt": "2026-12-02T04:10:00.000Z",
+      "deliveredAt": null,
+      "createdAt": null,
+      "updatedAt": "2026-12-02T04:10:00.000Z",
+      "version": 1
+    },
+    "cancellation": null,
+    "picked": {},
+    "packing": null,
+    "events": [
+      {
+        "id": "00000000-0000-4000-8000-000000007102:source:0",
+        "kind": "source.confirmed",
+        "orderId": "00000000-0000-4000-8000-000000007102",
+        "actorType": "source",
+        "actorId": null,
+        "at": "2026-12-01T10:10:00.000Z",
+        "before": null,
+        "after": "confirmed",
+        "reason": null,
+        "referenceId": null,
+        "correlationId": null
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000007102:source:1",
+        "kind": "source.processing",
+        "orderId": "00000000-0000-4000-8000-000000007102",
+        "actorType": "source",
+        "actorId": null,
+        "at": "2026-12-01T16:10:00.000Z",
+        "before": "confirmed",
+        "after": "processing",
+        "reason": null,
+        "referenceId": null,
+        "correlationId": null
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000007102:source:2",
+        "kind": "source.readyToShip",
+        "orderId": "00000000-0000-4000-8000-000000007102",
+        "actorType": "source",
+        "actorId": null,
+        "at": "2026-12-01T22:10:00.000Z",
+        "before": "processing",
+        "after": "readyToShip",
+        "reason": null,
+        "referenceId": null,
+        "correlationId": null
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000007102:source:3",
+        "kind": "source.shipped",
+        "orderId": "00000000-0000-4000-8000-000000007102",
+        "actorType": "source",
+        "actorId": null,
+        "at": "2026-12-02T04:10:00.000Z",
+        "before": "readyToShip",
+        "after": "shipped",
+        "reason": null,
+        "referenceId": null,
+        "correlationId": null
+      }
+    ],
+    "notes": [],
+    "issues": [],
+    "createdAt": "2026-12-01T10:10:00.000Z",
+    "updatedAt": "2026-12-02T04:10:00.000Z",
+    "confirmedAt": "2026-12-01T10:10:00.000Z",
+    "cancelledAt": null,
+    "version": 1
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000007101",
+    "number": "KA-000000007101",
+    "customerId": "test-customer-a",
+    "customer": null,
+    "address": null,
+    "items": [
+      {
+        "id": "00000000-0000-4000-8000-000000007101:item:1",
+        "productId": "orbit",
+        "variantId": "orbit-black-M",
+        "name": "تیشرت مدار",
+        "sku": "KAIA-ORBIT-BLACK-M",
+        "color": "black",
+        "size": "M",
+        "image": {
+          "src": "/images/products/v2/orbit.webp",
+          "alt": "تیشرت مدار"
+        },
+        "quantity": 1,
+        "unitPrice": 790000,
+        "lineTotal": 790000,
+        "discount": null
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000007101:item:2",
+        "productId": "silence",
+        "variantId": "silence-charcoal-L",
+        "name": "تیشرت سکوت",
+        "sku": "KAIA-SILENCE-CHARCOAL-L",
+        "color": "charcoal",
+        "size": "L",
+        "image": {
+          "src": "/images/products/v2/silence.webp",
+          "alt": "تیشرت سکوت"
+        },
+        "quantity": 1,
+        "unitPrice": 650000,
+        "lineTotal": 650000,
+        "discount": null
+      }
+    ],
+    "orderStatus": "completed",
+    "paymentStatus": "paid",
+    "stage": "delivered",
+    "sourceStatus": "delivered",
+    "inventoryEvidence": "unknown",
+    "finance": {
+      "currency": "TOMAN",
+      "subtotal": 1440000,
+      "productDiscount": 0,
+      "couponDiscount": 0,
+      "shipping": 59000,
+      "total": 1499000,
+      "paid": null,
+      "refunded": null
+    },
+    "payment": {
+      "method": "mock-online",
+      "reference": null,
+      "verifiedAt": null
+    },
+    "shipping": {
+      "id": "standard",
+      "title": "ارسال استاندارد",
+      "eta": "۳ تا ۵ روز کاری"
+    },
+    "shipment": {
+      "id": "shipment:00000000-0000-4000-8000-000000007101",
+      "orderId": "00000000-0000-4000-8000-000000007101",
+      "number": "shipment:00000000-0000-4000-8000-000000007101",
+      "carrier": null,
+      "method": "ارسال استاندارد",
+      "tracking": "KA-DEMO-7101",
+      "status": "delivered",
+      "shippedAt": "2026-11-25T05:00:00.000Z",
+      "deliveredAt": "2026-11-25T11:00:00.000Z",
+      "createdAt": null,
+      "updatedAt": "2026-11-25T11:00:00.000Z",
+      "version": 1
+    },
+    "cancellation": null,
+    "picked": {},
+    "packing": null,
+    "events": [
+      {
+        "id": "00000000-0000-4000-8000-000000007101:source:0",
+        "kind": "source.confirmed",
+        "orderId": "00000000-0000-4000-8000-000000007101",
+        "actorType": "source",
+        "actorId": null,
+        "at": "2026-11-24T11:00:00.000Z",
+        "before": null,
+        "after": "confirmed",
+        "reason": null,
+        "referenceId": null,
+        "correlationId": null
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000007101:source:1",
+        "kind": "source.processing",
+        "orderId": "00000000-0000-4000-8000-000000007101",
+        "actorType": "source",
+        "actorId": null,
+        "at": "2026-11-24T17:00:00.000Z",
+        "before": "confirmed",
+        "after": "processing",
+        "reason": null,
+        "referenceId": null,
+        "correlationId": null
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000007101:source:2",
+        "kind": "source.readyToShip",
+        "orderId": "00000000-0000-4000-8000-000000007101",
+        "actorType": "source",
+        "actorId": null,
+        "at": "2026-11-24T23:00:00.000Z",
+        "before": "processing",
+        "after": "readyToShip",
+        "reason": null,
+        "referenceId": null,
+        "correlationId": null
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000007101:source:3",
+        "kind": "source.shipped",
+        "orderId": "00000000-0000-4000-8000-000000007101",
+        "actorType": "source",
+        "actorId": null,
+        "at": "2026-11-25T05:00:00.000Z",
+        "before": "readyToShip",
+        "after": "shipped",
+        "reason": null,
+        "referenceId": null,
+        "correlationId": null
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000007101:source:4",
+        "kind": "source.delivered",
+        "orderId": "00000000-0000-4000-8000-000000007101",
+        "actorType": "source",
+        "actorId": null,
+        "at": "2026-11-25T11:00:00.000Z",
+        "before": "shipped",
+        "after": "delivered",
+        "reason": null,
+        "referenceId": null,
+        "correlationId": null
+      }
+    ],
+    "notes": [],
+    "issues": [],
+    "createdAt": "2026-11-24T11:00:00.000Z",
+    "updatedAt": "2026-11-25T11:00:00.000Z",
+    "confirmedAt": "2026-11-24T11:00:00.000Z",
+    "cancelledAt": null,
+    "version": 1
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000007100",
+    "number": "KA-000000007100",
+    "customerId": "test-customer-a",
+    "customer": null,
+    "address": null,
+    "items": [
+      {
+        "id": "00000000-0000-4000-8000-000000007100:item:1",
+        "productId": "mountain",
+        "variantId": "mountain-bone-M",
+        "name": "تیشرت کوهستان",
+        "sku": "KAIA-MOUNTAIN-BONE-M",
+        "color": "bone",
+        "size": "M",
+        "image": {
+          "src": "/images/products/v2/mountain.webp",
+          "alt": "تیشرت کوهستان"
+        },
+        "quantity": 1,
+        "unitPrice": 850000,
+        "lineTotal": 850000,
+        "discount": null
+      }
+    ],
+    "orderStatus": "cancelled",
+    "paymentStatus": "cancelled",
+    "stage": "unfulfilled",
+    "sourceStatus": "cancelled",
+    "inventoryEvidence": "unknown",
+    "finance": {
+      "currency": "TOMAN",
+      "subtotal": 850000,
+      "productDiscount": 0,
+      "couponDiscount": 0,
+      "shipping": 59000,
+      "total": 909000,
+      "paid": null,
+      "refunded": null
+    },
+    "payment": {
+      "method": "mock-online",
+      "reference": null,
+      "verifiedAt": null
+    },
+    "shipping": {
+      "id": "standard",
+      "title": "ارسال استاندارد",
+      "eta": "۳ تا ۵ روز کاری"
+    },
+    "shipment": null,
+    "cancellation": null,
+    "picked": {},
+    "packing": null,
+    "events": [
+      {
+        "id": "00000000-0000-4000-8000-000000007100:source:0",
+        "kind": "source.pending",
+        "orderId": "00000000-0000-4000-8000-000000007100",
+        "actorType": "source",
+        "actorId": null,
+        "at": "2026-11-20T08:10:00.000Z",
+        "before": null,
+        "after": "pending",
+        "reason": null,
+        "referenceId": null,
+        "correlationId": null
+      },
+      {
+        "id": "00000000-0000-4000-8000-000000007100:source:1",
+        "kind": "source.cancelled",
+        "orderId": "00000000-0000-4000-8000-000000007100",
+        "actorType": "source",
+        "actorId": null,
+        "at": "2026-11-20T14:10:00.000Z",
+        "before": "pending",
+        "after": "cancelled",
+        "reason": null,
+        "referenceId": null,
+        "correlationId": null
+      }
+    ],
+    "notes": [],
+    "issues": [],
+    "createdAt": "2026-11-20T08:10:00.000Z",
+    "updatedAt": "2026-11-20T14:10:00.000Z",
+    "confirmedAt": null,
+    "cancelledAt": "2026-11-20T14:10:00.000Z",
+    "version": 1
+  },
+  {
+    "id": "demo-fulfillment-1",
+    "number": "KA-DEMO-F01",
+    "customerId": null,
+    "customer": {
+      "displayName": "مشتری کاملاً آزمایشی 1",
+      "phone": null
+    },
+    "address": {
+      "recipient": "گیرندهٔ آزمایشی 1",
+      "phone": null,
+      "province": "استان نمونه",
+      "city": "شهر نمونه",
+      "postalCode": null,
+      "address": "نشانی ساختگی؛ مرسوله ارسال نشود",
+      "instructions": "فقط برای تمرین آماده‌سازی"
+    },
+    "items": [
+      {
+        "id": "demo-fulfillment-1:item:1",
+        "productId": "moonrise",
+        "variantId": "moonrise-black-M",
+        "name": "تیشرت طلوع ماه",
+        "sku": "KAIA-MOONRISE-BLACK-M",
+        "color": "black",
+        "size": "M",
+        "image": {
+          "src": "/images/products/v2/moonrise.webp",
+          "alt": "تیشرت طلوع ماه"
+        },
+        "quantity": 1,
+        "unitPrice": 750000,
+        "lineTotal": 750000,
+        "discount": null
+      }
+    ],
+    "orderStatus": "confirmed",
+    "paymentStatus": "paid",
+    "stage": "unfulfilled",
+    "sourceStatus": "synthetic",
+    "inventoryEvidence": "mock_pre_settled",
+    "finance": {
+      "currency": "TOMAN",
+      "subtotal": 750000,
+      "productDiscount": 0,
+      "couponDiscount": 0,
+      "shipping": 59000,
+      "total": 809000,
+      "paid": 809000,
+      "refunded": null
+    },
+    "payment": {
+      "method": "mock-online",
+      "reference": "demo-payment-1",
+      "verifiedAt": "2026-12-08T08:30:00.000Z"
+    },
+    "shipping": {
+      "id": "standard",
+      "title": "ارسال استاندارد",
+      "eta": "۳ تا ۵ روز کاری"
+    },
+    "shipment": null,
+    "cancellation": null,
+    "picked": {},
+    "packing": null,
+    "events": [
+      {
+        "id": "demo-fulfillment-1:source:0",
+        "kind": "source.confirmed",
+        "orderId": "demo-fulfillment-1",
+        "actorType": "source",
+        "actorId": null,
+        "at": "2026-12-08T08:30:00.000Z",
+        "before": null,
+        "after": "confirmed",
+        "reason": null,
+        "referenceId": null,
+        "correlationId": null
+      }
+    ],
+    "notes": [],
+    "issues": [],
+    "createdAt": "2026-12-08T08:30:00.000Z",
+    "updatedAt": "2026-12-08T14:30:00.000Z",
+    "confirmedAt": "2026-12-08T08:30:00.000Z",
+    "cancelledAt": null,
+    "version": 1
+  },
+  {
+    "id": "demo-fulfillment-2",
+    "number": "KA-DEMO-F02",
+    "customerId": null,
+    "customer": {
+      "displayName": "مشتری کاملاً آزمایشی 2",
+      "phone": null
+    },
+    "address": {
+      "recipient": "گیرندهٔ آزمایشی 2",
+      "phone": null,
+      "province": "استان نمونه",
+      "city": "شهر نمونه",
+      "postalCode": null,
+      "address": "نشانی ساختگی؛ مرسوله ارسال نشود",
+      "instructions": "فقط برای تمرین آماده‌سازی"
+    },
+    "items": [
+      {
+        "id": "demo-fulfillment-2:item:1",
+        "productId": "moonrise",
+        "variantId": "moonrise-black-M",
+        "name": "تیشرت طلوع ماه",
+        "sku": "KAIA-MOONRISE-BLACK-M",
+        "color": "black",
+        "size": "M",
+        "image": {
+          "src": "/images/products/v2/moonrise.webp",
+          "alt": "تیشرت طلوع ماه"
+        },
+        "quantity": 1,
+        "unitPrice": 750000,
+        "lineTotal": 750000,
+        "discount": null
+      }
+    ],
+    "orderStatus": "confirmed",
+    "paymentStatus": "paid",
+    "stage": "unfulfilled",
+    "sourceStatus": "synthetic",
+    "inventoryEvidence": "mock_pre_settled",
+    "finance": {
+      "currency": "TOMAN",
+      "subtotal": 750000,
+      "productDiscount": 0,
+      "couponDiscount": 0,
+      "shipping": 59000,
+      "total": 809000,
+      "paid": 809000,
+      "refunded": null
+    },
+    "payment": {
+      "method": "mock-online",
+      "reference": "demo-payment-2",
+      "verifiedAt": "2026-12-08T08:30:00.000Z"
+    },
+    "shipping": {
+      "id": "standard",
+      "title": "ارسال استاندارد",
+      "eta": "۳ تا ۵ روز کاری"
+    },
+    "shipment": null,
+    "cancellation": null,
+    "picked": {},
+    "packing": null,
+    "events": [
+      {
+        "id": "demo-fulfillment-2:source:0",
+        "kind": "source.confirmed",
+        "orderId": "demo-fulfillment-2",
+        "actorType": "source",
+        "actorId": null,
+        "at": "2026-12-08T08:30:00.000Z",
+        "before": null,
+        "after": "confirmed",
+        "reason": null,
+        "referenceId": null,
+        "correlationId": null
+      }
+    ],
+    "notes": [],
+    "issues": [],
+    "createdAt": "2026-12-08T08:30:00.000Z",
+    "updatedAt": "2026-12-08T14:30:00.000Z",
+    "confirmedAt": "2026-12-08T08:30:00.000Z",
+    "cancelledAt": null,
+    "version": 1
+  }
+]

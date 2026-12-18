@@ -1,0 +1,30 @@
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+
+  body:has(.sheet) * {
+    visibility: hidden;
+  }
+
+  body:has(.sheet) :is(.sheet, .sheet *) {
+    visibility: visible;
+  }
+
+  .sheet {
+    position: absolute;
+    inset: 0 0 auto;
+    border: 0;
+    background: white;
+    color: black;
+  }
+
+  .sheet table {
+    white-space: normal;
+  }
+
+  .sheet tr {
+    break-inside: avoid;
+  }
+}

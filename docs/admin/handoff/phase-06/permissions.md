@@ -1,0 +1,7 @@
+# Proposed Finance permissions
+
+All Finance operations require `finance.read`. Use `finance.summary.read`, `payments.read`, `refunds.read`, `reconciliation.read` and `settlements.read` for their resource views. Reuse `refunds.request`, `refunds.approve` and `payments.reconcile`. Separate review, reject, execute, retry and cancellation grants. Scope `reconciliation.review` and `reconciliation.resolve` by role. Sensitive payment identifiers, internal financial notes and CSV use `payments.sensitive.read`, `finance.notes.read` and `finance.notes.create`, and `finance.export`. Displaying even a synthetic customer name requires the existing order customer details grant. Finance projects no address or telephone.
+
+The development maker role can request, review and cancel, inspect reconciliation and settlements, write financial notes and export. The new reviewer role can review and approve or reject requests and acknowledge issues. Owner has execution and retry. A maker cannot approve its own request even with an approval grant. Inventory, Catalog and Support receive no automatic finance workflow authority. The mock identities for role testing are `demo-finance`, `demo-finance-reviewer` and `demo-owner`. See the [source-aligned Phase 02 matrix](../phase-02/role-permission-matrix.md).
+
+Backend enforces staff identity, positive resource scope, field grants on reads, search counts and exports, and command-specific authorization before replay. Define per-capture approval limits, escalation, execution assignment and audit retention.

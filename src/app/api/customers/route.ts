@@ -34,6 +34,9 @@ function compareValues(a: unknown, b: unknown, direction: "asc" | "desc") {
 }
 
 export async function GET(request: Request) {
+  if (process.env.NODE_ENV !== "development") {
+    return new NextResponse(null, { status: 404 });
+  }
   const { searchParams } = new URL(request.url);
 
   const page = Math.max(1, Number(searchParams.get("page")) || 1);

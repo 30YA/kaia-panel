@@ -1,0 +1,5 @@
+# Draft reservation contract
+
+Recorded holds contain ID, Variant ID, positive quantity, status, reference type/ID, createdAt, expiresAt, releasedAt and committedAt. Active and committed examples count toward reserved. Expiration date is descriptive; overdue active rows remain held until authoritative transition. Monitoring is read-only. Compare held totals to the inventory snapshot and block writes on disagreement.
+
+The proposed transition contract permits setting a hold only within availability, then committing or releasing/expiring it once. Committed stock stays held until the approved physical deduction point. A proposed fulfillment transition consumes physical/reserved exactly once. Pure tests demonstrate the alternative shipment-based model; no runtime checkout adapter or Admin reservation command is exposed. Backend must govern retry identity, status, atomic TTL expiry and late-payment recovery. Storefront workflow currently proposes consuming reservations at successful settlement, so D06 must reconcile that wording and the physical deduction point.

@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { Geist_Mono, Inter } from "next/font/google";
 import "@/styles/globals.css";
-import { QueryClientProvider } from "@/shared/providers/QueryClientProvider";
 import { ThemeProvider } from "next-themes";
 import { appConfig } from "@/core/config";
+import { AuthProvider } from "@/features/auth/components/AuthProvider";
+import { QueryClientProvider } from "@/shared/providers/QueryClientProvider";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-mono", subsets: ["latin"] });
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
     default: appConfig.name,
     template: `%s | ${appConfig.name}`,
   },
-  description: "پنل مدیریت ساخته شده با Next.js و shadcn/ui",
+  description: "پنل مدیریت فروشگاه کایا",
 };
 
 export default function RootLayout({
@@ -44,8 +45,12 @@ export default function RootLayout({
         style={{ fontFamily: activeFontFamily }}
       >
         <QueryClientProvider>
-          <ThemeProvider attribute="class" defaultTheme="light" disableTransitionOnChange>
-            {children}
+          <ThemeProvider
+            attribute="class"
+            defaultTheme="light"
+            disableTransitionOnChange
+          >
+            <AuthProvider>{children}</AuthProvider>
           </ThemeProvider>
         </QueryClientProvider>
       </body>

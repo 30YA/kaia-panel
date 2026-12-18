@@ -1,0 +1,3 @@
+# Draft inventory permissions
+
+Use the [generated permissions](../phase-02/permission-registry.json) and [role matrix](../phase-02/role-permission-matrix.md). Reuse inventory.read, inventory.adjust and inventory.history.read for the equivalent movement grant. New grants are inventory.receive, inventory.threshold.update, inventory.reservations.read and inventory.counts.read/create/update/apply/cancel. Inventory Manager and Owner have operational grants for this mock. Administrator retains existing inventory read. Catalog, finance and support roles do not inherit mutation grants. Count Apply is independent of Adjust and Update. Enforce route and feature permissions on the client and authenticate, authorize scopes and field writes on Backend. D15 remains open.

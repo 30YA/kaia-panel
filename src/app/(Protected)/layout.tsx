@@ -1,3 +1,6 @@
+import { redirect } from "next/navigation";
+import { AuthGuard } from "@/features/auth/components/AuthGuard";
+import { isMockAuthEnabled } from "@/features/auth/service";
 import { AppShell } from "@/shared/components/layout/AppShell";
 
 export default function ProtectedLayout({
@@ -5,5 +8,11 @@ export default function ProtectedLayout({
 }: {
   children: React.ReactNode;
 }) {
-  return <AppShell>{children}</AppShell>;
+  if (!isMockAuthEnabled(process.env.NODE_ENV)) redirect("/login");
+
+  return (
+    <AuthGuard>
+      <AppShell>{children}</AppShell>
+    </AuthGuard>
+  );
 }

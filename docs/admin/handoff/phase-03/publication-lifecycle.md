@@ -1,0 +1,5 @@
+# Draft publication lifecycle
+
+Draft → published or archived. Published → archived. Archived is terminal. Publish and archive are explicit permission-checked commands. Mock publication only changes Admin state. Readiness checks name, unique slug, active category, published collections, description, active primary and gallery assets, at least one active variant, active color/size references, distinct global SKU, valid effective prices and coverage by any assigned size guide. No size guide is a warning. Stock quantity is not a predicate.
+
+The mock fixes category/slug and variant identities of published products and keeps description, pricing and primary asset valid on sensitive updates. Preview is a protected route presenting the saved snapshot. Approve live edit versus draft revision, binary rendition readiness, protected Storefront preview and re-publication policy before integration. Server publication must repeat every validation inside a version-checked transaction and record UTC timestamp, actor, action, resource ID and correlation ID.

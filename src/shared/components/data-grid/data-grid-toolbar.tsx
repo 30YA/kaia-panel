@@ -80,17 +80,17 @@ export function DataGridToolbar<TData>({
   const filterCount = columnFilters.length;
 
   return (
-    <div className="flex flex-col gap-3">
+    <div className="flex min-w-0 flex-col gap-3">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="flex min-w-0 max-w-full flex-wrap items-center gap-2">
           {enableSearch ? (
-            <div className="relative">
+            <div className="relative w-64 max-w-full">
               <Search className="pointer-events-none absolute start-2.5 top-1/2 size-3.5 -translate-y-1/2 text-muted-foreground" />
               <Input
                 value={draftSearch}
                 onChange={(e) => setDraftSearch(e.target.value)}
                 placeholder={searchPlaceholder}
-                className="h-8 w-64 ps-8 pe-8"
+                className="h-8 w-full ps-8 pe-8"
                 aria-label="جستجو"
               />
               {draftSearch ? (
@@ -122,7 +122,7 @@ export function DataGridToolbar<TData>({
           ) : null}
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="flex min-w-0 max-w-full flex-wrap items-center gap-2">
           {slots?.endContent}
 
           {enableColumnVisibility ? (

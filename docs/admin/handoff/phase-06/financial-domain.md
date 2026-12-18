@@ -1,0 +1,7 @@
+# Financial domain
+
+Payment attempt, capture, refund request, execution attempt, settlement, issue and audit event have distinct identities. Attempt represents checkout work. Capture represents confirmed money with separate evidence and nullable amount. An order may have many attempts. A failed or expired attempt leaves earlier captures intact. Confirmed and refund amounts are independent of the order snapshot. A pending refund reserves capacity. Successful money is counted once per request.
+
+The mock finance store holds financial records, notes and command receipts. It reads stable order evidence from the Phase 05 repository and derives projections rather than writing order state. Fixtures include legacy missing evidence, matched and duplicate captures, unknown verification, an unmatched capture, simulated refund outcomes and settlement differences. Existing synthetic fulfillment payment evidence is projected into matching fixture captures. Additional synthetic finance orders use reserved mock IDs. The order store merges those IDs into older development sessions and retains existing orders and receipts.
+
+Reports distinguish orders, attempts and captured transactions. Confirmed trends use confirmation dates. Successful refunds use success dates. Open queues and unresolved settlement amounts use their recorded issue or period dates. Tehran is the mock reporting zone and the current month follows the Persian calendar. Net received is captured minus successful refunds in the selected window and can be negative.

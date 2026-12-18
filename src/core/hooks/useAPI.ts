@@ -9,6 +9,7 @@ import type {
   UseQueryResult,
 } from "@tanstack/react-query";
 import {
+  CancelledError,
   useInfiniteQuery,
   useMutation,
   useQuery,
@@ -21,6 +22,7 @@ import type { MethodType } from "@/core/utils/client";
 import { httpClient } from "@/core/utils/client";
 import { fillUrl } from "@/core/utils/fill-url";
 import { jsonToFormData } from "@/core/utils/jsonToFormData";
+import { captureSessionCache } from "@/core/utils/session-cache";
 import { queryClient } from "@/shared/providers/QueryClientProvider";
 
 const cfgToClientMethodMapper: Record<string, MethodType> = {
@@ -40,18 +42,32 @@ type ServiceDef<S extends Scope, M extends Endpoint<S>> = Services[S][M] & {
 };
 
 // Helpers
-type ApiPathParams<S extends Scope, M extends Endpoint<S>> =
-  ServiceDef<S, M> extends { pathParams: infer P } ? P : undefined;
-type ApiParams<S extends Scope, M extends Endpoint<S>> =
-  ServiceDef<S, M> extends { params: infer P } ? P : undefined;
-type ApiRequestBody<S extends Scope, M extends Endpoint<S>> =
-  ServiceDef<S, M> extends { request: infer R } ? R : undefined;
-type ApiResponseBody<S extends Scope, M extends Endpoint<S>> =
-  ServiceDef<S, M> extends { response: infer R }
-    ? R extends (...args: unknown[]) => infer ReturnType
-      ? ReturnType
-      : R
-    : unknown;
+type ApiPathParams<S extends Scope, M extends Endpoint<S>> = ServiceDef<
+  S,
+  M
+> extends { pathParams: infer P }
+  ? P
+  : undefined;
+type ApiParams<S extends Scope, M extends Endpoint<S>> = ServiceDef<
+  S,
+  M
+> extends { params: infer P }
+  ? P
+  : undefined;
+type ApiRequestBody<S extends Scope, M extends Endpoint<S>> = ServiceDef<
+  S,
+  M
+> extends { request: infer R }
+  ? R
+  : undefined;
+type ApiResponseBody<S extends Scope, M extends Endpoint<S>> = ServiceDef<
+  S,
+  M
+> extends { response: infer R }
+  ? R extends (...args: unknown[]) => infer ReturnType
+    ? ReturnType
+    : R
+  : unknown;
 
 type TPathParams<S extends Scope, M extends Endpoint<S>> = {
   pathParams?: ApiPathParams<S, M>;
@@ -122,8 +138,12 @@ type TInvalidateKey = {
   invalidateKey?: readonly unknown[] | readonly (readonly unknown[])[];
 };
 
-type IsGetEndpoint<S extends Scope, M extends Endpoint<S>> =
-  ServiceDef<S, M> extends { method: "GET" } ? true : false;
+type IsGetEndpoint<S extends Scope, M extends Endpoint<S>> = ServiceDef<
+  S,
+  M
+> extends { method: "GET" }
+  ? true
+  : false;
 
 // تایپ برای آپشن‌های اضافی mutation
 type MutationCallOptions<S extends Scope, M extends Endpoint<S>> = {
@@ -150,75 +170,71 @@ type InfiniteApiReturnType<S extends Scope, M extends Endpoint<S>> = Omit<
   invalidate: () => Promise<void>;
 };
 
-type ApiReturnType<S extends Scope, M extends Endpoint<S>> =
-  IsGetEndpoint<S, M> extends true
-    ? Omit<UseQueryResult<ApiResponseBody<S, M>, IError>, "refetch"> & {
-        refetch: (overrides?: {
-          pathParams?: ApiPathParams<S, M>;
-          params?: ApiParams<S, M>;
-          axiosConfig?: AxiosRequestConfig;
-        }) => Promise<ApiResponseBody<S, M>>;
-        invalidate: () => Promise<void>;
-      }
-    : Omit<
-        UseMutationResult<
-          ApiResponseBody<S, M>,
-          IError,
-          MutationVariables<S, M>
-        >,
-        "mutate" | "mutateAsync"
-      > & {
-        mutate: (
-          body: ApiRequestBody<S, M>,
-          options?: MutationCallOptions<S, M>,
-        ) => void;
-        mutateAsync: (
-          body: ApiRequestBody<S, M>,
-          options?: MutationCallOptions<S, M>,
-        ) => Promise<ApiResponseBody<S, M>>;
-      };
+type ApiReturnType<S extends Scope, M extends Endpoint<S>> = IsGetEndpoint<
+  S,
+  M
+> extends true
+  ? Omit<UseQueryResult<ApiResponseBody<S, M>, IError>, "refetch"> & {
+      refetch: (overrides?: {
+        pathParams?: ApiPathParams<S, M>;
+        params?: ApiParams<S, M>;
+        axiosConfig?: AxiosRequestConfig;
+      }) => Promise<ApiResponseBody<S, M>>;
+      invalidate: () => Promise<void>;
+    }
+  : Omit<
+      UseMutationResult<ApiResponseBody<S, M>, IError, MutationVariables<S, M>>,
+      "mutate" | "mutateAsync"
+    > & {
+      mutate: (
+        body: ApiRequestBody<S, M>,
+        options?: MutationCallOptions<S, M>,
+      ) => void;
+      mutateAsync: (
+        body: ApiRequestBody<S, M>,
+        options?: MutationCallOptions<S, M>,
+      ) => Promise<ApiResponseBody<S, M>>;
+    };
 
-type ApiOptionsType<S extends Scope, M extends Endpoint<S>> =
-  IsGetEndpoint<S, M> extends true
-    ?
-        | (Omit<
-            UseQueryOptions<
-              ApiResponseBody<S, M>,
-              IError,
-              ApiResponseBody<S, M>
-            >,
-            "queryKey" | "queryFn"
-          > &
-            TPathParams<S, M> &
-            TParams<S, M> &
-            TAxiosConfig &
-            TCustomQueryKey &
-            TInvalidateKey &
-            TDisableToastError & { isInfinity?: false })
-        | (Omit<
-            UseInfiniteQueryOptions<
-              ApiResponseBody<S, M>,
-              IError,
-              ApiResponseBody<S, M>
-            >,
-            "queryKey" | "queryFn"
-          > &
-            TPathParams<S, M> &
-            TParams<S, M> &
-            TAxiosConfig &
-            TCustomQueryKey &
-            TInvalidateKey &
-            TIsInfinity &
-            TInfiniteQueryConfig &
-            TDisableToastError)
-    : UseMutationOptions<ApiResponseBody<S, M>, IError, ApiRequestBody<S, M>> &
-        TPathParams<S, M> &
-        TParams<S, M> &
-        TAxiosConfig &
-        TIsFormData &
-        TIsUrlEncoded &
-        TInvalidateKey &
-        TDisableToastError;
+type ApiOptionsType<S extends Scope, M extends Endpoint<S>> = IsGetEndpoint<
+  S,
+  M
+> extends true
+  ?
+      | (Omit<
+          UseQueryOptions<ApiResponseBody<S, M>, IError, ApiResponseBody<S, M>>,
+          "queryKey" | "queryFn"
+        > &
+          TPathParams<S, M> &
+          TParams<S, M> &
+          TAxiosConfig &
+          TCustomQueryKey &
+          TInvalidateKey &
+          TDisableToastError & { isInfinity?: false })
+      | (Omit<
+          UseInfiniteQueryOptions<
+            ApiResponseBody<S, M>,
+            IError,
+            ApiResponseBody<S, M>
+          >,
+          "queryKey" | "queryFn"
+        > &
+          TPathParams<S, M> &
+          TParams<S, M> &
+          TAxiosConfig &
+          TCustomQueryKey &
+          TInvalidateKey &
+          TIsInfinity &
+          TInfiniteQueryConfig &
+          TDisableToastError)
+  : UseMutationOptions<ApiResponseBody<S, M>, IError, ApiRequestBody<S, M>> &
+      TPathParams<S, M> &
+      TParams<S, M> &
+      TAxiosConfig &
+      TIsFormData &
+      TIsUrlEncoded &
+      TInvalidateKey &
+      TDisableToastError;
 
 /**
  * Hook برای کار با API ها با قابلیت Type Safety کامل
@@ -323,10 +339,11 @@ export function useAPI<S extends Scope, M extends Endpoint<S>>(
     if (options?.isInfinity) {
       const infiniteQueryResult = useInfiniteQuery({
         queryKey,
-        queryFn: ({ pageParam }) =>
+        queryFn: ({ pageParam, signal }) =>
           httpClient.get(fillUrl(cfg.url, options?.pathParams), {
             params: { ...options?.params, ...(pageParam || {}) },
             ...options?.axiosConfig,
+            signal,
             ...(options?.disableToastError ? { _disableToastError: true } : {}),
           }),
         initialPageParam: options?.initialPageParam ?? undefined,
@@ -340,9 +357,11 @@ export function useAPI<S extends Scope, M extends Endpoint<S>>(
         params?: unknown;
         axiosConfig?: AxiosRequestConfig;
       }) => {
+        const isCurrentSession = captureSessionCache(queryClient);
         if (!overrides) {
           const res = await infiniteQueryResult.refetch();
-          if (options?.invalidateKey) await invalidateQueries();
+          if (isCurrentSession() && options?.invalidateKey)
+            await invalidateQueries();
           return res;
         }
 
@@ -354,6 +373,8 @@ export function useAPI<S extends Scope, M extends Endpoint<S>>(
           params: overrides?.params ?? options?.params,
           ...(overrides?.axiosConfig ?? options?.axiosConfig),
         });
+
+        if (!isCurrentSession()) throw new CancelledError();
 
         const newQueryKey =
           options?.queryKey ||
@@ -382,10 +403,11 @@ export function useAPI<S extends Scope, M extends Endpoint<S>>(
     // ✅ در غیر این صورت از useQuery معمولی استفاده کن
     const queryResult = useQuery({
       queryKey,
-      queryFn: () =>
+      queryFn: ({ signal }) =>
         httpClient.get(fillUrl(cfg.url, options?.pathParams), {
           params: options?.params,
           ...options?.axiosConfig,
+          signal,
           ...(options?.disableToastError ? { _disableToastError: true } : {}),
         }),
       ...options,
@@ -396,9 +418,11 @@ export function useAPI<S extends Scope, M extends Endpoint<S>>(
       params?: unknown;
       axiosConfig?: AxiosRequestConfig;
     }) => {
+      const isCurrentSession = captureSessionCache(queryClient);
       if (!overrides) {
         const res = await queryResult.refetch();
-        if (options?.invalidateKey) await invalidateQueries();
+        if (isCurrentSession() && options?.invalidateKey)
+          await invalidateQueries();
         return res;
       }
 
@@ -410,6 +434,8 @@ export function useAPI<S extends Scope, M extends Endpoint<S>>(
         params: overrides?.params ?? options?.params,
         ...(overrides?.axiosConfig ?? options?.axiosConfig),
       });
+
+      if (!isCurrentSession()) throw new CancelledError();
 
       const newQueryKey =
         options?.queryKey ||
@@ -436,10 +462,20 @@ export function useAPI<S extends Scope, M extends Endpoint<S>>(
   }
 
   // ---------------------- MUTATION ----------------------
-  const { onSuccess: userOnSuccess, ...restOptions } = options || {};
+  const {
+    onSuccess: userOnSuccess,
+    onError: userOnError,
+    onSettled: userOnSettled,
+    ...restOptions
+  } = options || {};
 
   const mutation = useMutation({
-    mutationFn: (variables: { body: any; options?: any }) => {
+    mutationFn: (variables: {
+      body: any;
+      options?: any;
+      isCurrentSession: () => boolean;
+    }) => {
+      if (!variables.isCurrentSession()) throw new CancelledError();
       const { body, options: callOptions } = variables;
       const method = cfgToClientMethodMapper[cfg?.method || "POST"];
 
@@ -491,20 +527,38 @@ export function useAPI<S extends Scope, M extends Endpoint<S>>(
     },
 
     onSuccess: async (...args) => {
+      if (!args[1].isCurrentSession()) return;
       await invalidateQueries();
-      if (userOnSuccess) userOnSuccess(...args);
+      if (args[1].isCurrentSession()) return userOnSuccess?.(...args);
     },
 
+    onError: (...args) => {
+      if (args[1].isCurrentSession()) return userOnError?.(...args);
+    },
+    onSettled: (...args) => {
+      if (args[2].isCurrentSession()) return userOnSettled?.(...args);
+    },
     ...restOptions,
   });
 
   // Wrapper functions برای API بهتر
   const wrappedMutate = (body: any, callOptions?: any) => {
-    mutation.mutate({ body, options: callOptions });
+    mutation.mutate({
+      body,
+      options: callOptions,
+      isCurrentSession: captureSessionCache(queryClient),
+    });
   };
 
-  const wrappedMutateAsync = (body: any, callOptions?: any) => {
-    return mutation.mutateAsync({ body, options: callOptions });
+  const wrappedMutateAsync = async (body: any, callOptions?: any) => {
+    const isCurrentSession = captureSessionCache(queryClient);
+    const result = await mutation.mutateAsync({
+      body,
+      options: callOptions,
+      isCurrentSession,
+    });
+    if (!isCurrentSession()) throw new CancelledError();
+    return result;
   };
 
   return {

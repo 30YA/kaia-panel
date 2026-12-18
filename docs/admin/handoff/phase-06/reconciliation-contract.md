@@ -1,0 +1,5 @@
+# Reconciliation
+
+Scan durable capture and linked order evidence for unmatched captures, missing paid-order evidence, amount mismatch, multiple captures and duplicate provider references within a provider. Detect unknown verification, cancelled paid orders with financial follow-up, unknown refund outcomes, inconsistent capacity and settlement amount or evidence gaps. Each issue records stable identity and classifies missing evidence, discrepancy or investigation independently of its review state.
+
+Repeated scans preserve issue identity, version and review state when evidence is unchanged. Record newly detected, materially changed and cleared issues as correlated events when a scan is persisted. Reads derive a current view including order cancellation changes. Record review notes, assigned reviewer and resolution or dismissal reason. Acknowledgement changes review state only. It cannot change capture, settle money or bypass a safety gate. Material changes can reopen an issue. If data later resolves an issue, the scan updates the review projection and preserves historical events.

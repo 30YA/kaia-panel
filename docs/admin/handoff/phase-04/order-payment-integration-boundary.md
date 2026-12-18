@@ -1,0 +1,3 @@
+# Later commerce boundary
+
+Do not expose checkout, payment or return operations through this Admin implementation. In a future Backend flow, validate and hold available stock atomically, reconcile payment and commit/release the hold under D06, then deduct physical stock exactly once at the approved settlement/fulfillment boundary. Resolve cancellation through an authorized release or compensation. Return restocking requires inspected, sellable items and approved D10 transitions. Intent, provider event and shipment idempotency are independent concerns. Callbacks and frontend timers never mutate Admin inventory. Preserve immutable order snapshots, inventory movement references and audit.

@@ -1,43 +1,31 @@
 "use client";
 
 import { Area, AreaChart, CartesianGrid, XAxis, YAxis } from "recharts";
+import { formatToman } from "@/core/utils/persian";
 import {
   type ChartConfig,
   ChartContainer,
   ChartTooltip,
   ChartTooltipContent,
 } from "@/shared/components/ui/chart";
-
-const data = [
-  { month: "ژانویه", revenue: 3200, expenses: 1800 },
-  { month: "فوریه", revenue: 4800, expenses: 2200 },
-  { month: "مارس", revenue: 4500, expenses: 2100 },
-  { month: "آوریل", revenue: 4700, expenses: 2400 },
-  { month: "مه", revenue: 5100, expenses: 2300 },
-  { month: "ژوئن", revenue: 6000, expenses: 2800 },
-  { month: "ژوئیه", revenue: 5300, expenses: 2600 },
-  { month: "اوت", revenue: 5700, expenses: 2500 },
-  { month: "سپتامبر", revenue: 4200, expenses: 2000 },
-  { month: "اکتبر", revenue: 3100, expenses: 1900 },
-  { month: "نوامبر", revenue: 4400, expenses: 2100 },
-  { month: "دسامبر", revenue: 1600, expenses: 1200 },
-];
+import type { SalesPoint } from "../service";
 
 const chartConfig = {
-  revenue: {
-    label: "درآمد",
+  grossToman: {
+    label: "فروش ناخالص",
     color: "var(--chart-5)",
   },
-  expenses: {
-    label: "هزینه‌ها",
+  netToman: {
+    label: "فروش خالص",
     color: "var(--chart-2)",
   },
 } satisfies ChartConfig;
 
-export function RevenueChart() {
+export function RevenueChart({ data }: { data: SalesPoint[] }) {
   return (
     <ChartContainer config={chartConfig} className="h-[260px] w-full">
       <AreaChart
+        accessibilityLayer
         data={data}
         margin={{ top: 4, right: 4, left: -16, bottom: 0 }}
       >
@@ -45,24 +33,24 @@ export function RevenueChart() {
           <linearGradient id="colorRevenue" x1="0" y1="0" x2="0" y2="1">
             <stop
               offset="5%"
-              stopColor="var(--color-revenue)"
+              stopColor="var(--color-grossToman)"
               stopOpacity={0.15}
             />
             <stop
               offset="95%"
-              stopColor="var(--color-revenue)"
+              stopColor="var(--color-grossToman)"
               stopOpacity={0}
             />
           </linearGradient>
           <linearGradient id="colorExpenses" x1="0" y1="0" x2="0" y2="1">
             <stop
               offset="5%"
-              stopColor="var(--color-expenses)"
+              stopColor="var(--color-netToman)"
               stopOpacity={0.15}
             />
             <stop
               offset="95%"
-              stopColor="var(--color-expenses)"
+              stopColor="var(--color-netToman)"
               stopOpacity={0}
             />
           </linearGradient>
@@ -73,7 +61,7 @@ export function RevenueChart() {
           className="stroke-border/40"
         />
         <XAxis
-          dataKey="month"
+          dataKey="period"
           tickLine={false}
           axisLine={false}
           tick={{ fontSize: 11 }}
@@ -82,20 +70,21 @@ export function RevenueChart() {
         <YAxis
           tickLine={false}
           axisLine={false}
+          allowDecimals={false}
           tick={{ fontSize: 11 }}
-          tickFormatter={(v) => `$${(v / 1000).toFixed(0)}k`}
+          tickFormatter={formatToman}
         />
         <ChartTooltip
           content={
             <ChartTooltipContent
-              formatter={(value) => `$${Number(value).toLocaleString()}`}
+              formatter={(value) => formatToman(Number(value))}
             />
           }
         />
         <Area
           type="monotone"
-          dataKey="revenue"
-          stroke="var(--color-revenue)"
+          dataKey="grossToman"
+          stroke="var(--color-grossToman)"
           strokeWidth={2}
           fill="url(#colorRevenue)"
           dot={false}
@@ -103,8 +92,8 @@ export function RevenueChart() {
         />
         <Area
           type="monotone"
-          dataKey="expenses"
-          stroke="var(--color-expenses)"
+          dataKey="netToman"
+          stroke="var(--color-netToman)"
           strokeWidth={2}
           fill="url(#colorExpenses)"
           dot={false}

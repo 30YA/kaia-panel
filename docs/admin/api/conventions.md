@@ -1,0 +1,13 @@
+# Draft Admin API conventions
+
+Proposed mount `/v1/admin`. Prefer plural kebab-case resource collections, opaque path identifiers, standard methods for resource operations and explicit contracts for domain commands. Version major breaking changes at the mount or as agreed with backend. Use direct typed JSON and explicit nullability. Preserve integer `TOMAN` and UTC RFC 3339 timestamps with `Z`.
+
+Propose `{ code, message, requestId, fieldErrors?, retryAfterSeconds? }` with stable machine codes and JSON Pointer fields. Translate stable codes to Persian at the UI boundary, retain request ID and use a safe default for unknown codes. Agree 401 for absent/expired staff session, 403 for denied actions, 404 for absent or deliberately concealed resources, 409/412 for write conflicts according to the approved contract, 422 for invalid fields and 429 with Retry-After. Do not send submitted sensitive data in errors.
+
+Choose per list between page/pageSize with total for bounded grids and opaque cursor/limit with nextCursor for ordered event feeds. Agree defaults and caps, canonical filter names/values and allowlisted sort keys with a unique tie-breaker. Bind cursors to authorized scope, filter and sort. Reset pagination with changed filters. Apply authorization before totals or data projection.
+
+Agree session transport, staff-only audience, revocation, CSRF/origin policy and elevated authentication under D02/D15. Apply server checks on each action and private response cache policy. Derive resource scope from grants and authoritative context. Use minimum projection for private data and audit sensitive reads and exports.
+
+Require an approved idempotency contract for retryable writes such as stock moves, order transitions and refunds. Bind a key to actor, operation and canonical payload. An identical repeat replays the recorded outcome and a different payload conflicts. Agree deduplication duration and check authorization on replay. Preserve intent references when a provider response is uncertain and reconcile before any second charge/refund attempt. Use strong ETag/If-Match or an explicit revision per approved resource. On stale writes return a typed conflict and require UI review. Sensitive actions produce authoritative server audit metadata with actor, action, resource, time, reason when required and correlation ID.
+
+For each contract, extract the business need, draft request/response and examples, identify action and resource permissions, record business rules and acceptance checks, review with backend and owners, implement compatible synthetic mocks, then version and freeze the approved revision. Document compatibility, migration and consumer checks for changes.

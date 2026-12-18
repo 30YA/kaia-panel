@@ -1,0 +1,39 @@
+# KAIA Admin architecture
+
+## Repository audit
+
+KAIA Admin is a standalone Next.js App Router application. Installed versions are Next.js 16.5.1, React/React DOM 19.3.1, TypeScript 5.9.3, Tailwind 4.3.0, TanStack Query 5.101.0 and Table 8.21.3, next-themes 0.4.6, Recharts 3.8.0, Zod 4.4.3 and Biome 2.2.0. The pnpm 12.14.0 lockfile uses format 9. Initial working tree was clean. TypeScript is strict with `@/*` mapped to `src/*`. shadcn uses Radix Nova and Lucide. The supplied local RTK include was unavailable.
+
+The original shell had an icon-collapsible desktop sidebar, mobile sheet and light/dark theme. The search input, alert badge and account menu were template UI. Login redirected locally and the route group name provided no authentication. Existing examples include TanStack grids with filters, URL state and server pagination, file upload, dialogs, drawers, chart primitives, Sonner and messaging. Axios and `useAPI` provide HTTP handling, and a root QueryClient owns remote cache. Theme, sidebar and demo conversation state use their own providers or local state. Zod and form primitives are installed. The form-builder guide mentions React Hook Form, but it is not declared in the package. The installed repo has no configured application test runner or ESLint script.
+
+Phase 01 keeps the shell, theme tokens, IRANSansX, shadcn primitives and dashboard card styling. App Router pages compose feature modules. `src/features/<domain>` owns feature presentation, services and mapping. `src/core` owns cross-feature contracts, endpoint definitions and formatters. `src/shared` owns reusable UI and providers. Keep a feature local until a second consumer establishes a shared pattern.
+
+## Business boundaries
+
+The [handoff](../backend-handoff/README.md) describes storefront behavior and proposed backend rules. Start with [admin requirements](../backend-handoff/admin-requirements.md) and trace changes to [business rules](../backend-handoff/business-rules.md), [models](../backend-handoff/domain-models.md), [workflows](../backend-handoff/workflows.md) and [acceptance criteria](../backend-handoff/acceptance-criteria.md). Draft values in storefront fixtures require owner approval before use as business policy.
+
+The route map groups dashboard and analytics, catalog and variants, inventory and media, orders and finance, promotions and shipping, customers and support, editorial content and system administration. Staff identity, roles, permission grants and audit are explicit boundaries. This repository consumes approved admin API contracts and holds UI-oriented synthetic fixtures. Database transactions, payment verification, provider credentials, SMS and authoritative policy execution belong to the backend.
+
+## Data access and representations
+
+The dashboard server component calls a typed feature service returning a discriminated success/error result. Its deterministic adapter returns an explicit empty state without network or artificial delay. Keep adapters independent of JSX, toasts and routing. For future client-side HTTP, register scoped definitions in `src/core/services/**/apis.ts` and `src/core/services/apis.ts` and use `useAPI`. React Query handles scoped cache and invalidation. Include principal/scope and normalized query inputs in cache identity as applicable and clear private caches on session loss or change. Keep transient view state local or in the URL.
+
+Map approved Admin DTOs into domain projections, editable form values and table rows. Storefront DTOs and fixtures are reference material. Preserve opaque stable product/variant IDs and SKU, separate slug/display references, keep order snapshot and status events distinct, and preserve payment and fulfillment states independently. Use UTC RFC 3339 timestamps and whole safe-integer `TOMAN` on the wire after contract approval. Use checked arithmetic and server-authoritative totals.
+
+## Management screens
+
+Use the existing shell with one page title, a description when needed, breadcrumbs for detail navigation and a primary action only where implemented and permitted. Add metrics only when meaningful. Compose the shared data grid with labeled headers and controls, a stable row ID, explicit loading/empty/error states, retry, and pagination. Keep wide tables inside a horizontally scrollable container. Use existing sorting, filtering, search, column visibility and selection primitives. Prefer URL state for shareable filters, sort and page. Reset pagination on filter changes. For server lists, fetch the visible page and pass authoritative totals or cursor metadata. Distinguish empty result from no data and from an error. Scope bulk selection explicitly, clear or revalidate it after query changes, and surface partial outcomes.
+
+Use shadcn fields and Zod for client feedback, map API field errors by field path, focus the first invalid field and retain user input on failure. Use one pending submission per intent, disable duplicate submit and expose pending feedback. Announce success or failure with Sonner or inline feedback. Warn about unsaved changes where navigation loses edits. Use an actionable confirmation for sensitive writes with scope, impact and reason where required. Use operation-specific commands for stock adjustments, order transitions, deletion and refunds. On version conflict, preserve the draft, fetch current facts and require review before reapplying. Idempotency and correctness are server enforced.
+
+Display localized numbers, Persian calendar, validation messages and approved status labels. Use shared formatters in `src/core/utils/persian.ts` and treat search normalization as presentation until contractual filters are defined. Isolate phone, SKU and order references with bidi markup. Keep timestamps and structured input values canonical. Test keyboard focus, accessible names, modal focus return, mobile overflow and contrast across both themes with WCAG 2.2 AA as the target.
+
+## Identity and audit
+
+D15 requires owner, security and backend approval. Candidate roles for review are Owner, Administrator, Catalog Manager, Inventory Manager, Fulfillment Operator, Finance Operator, Support Agent, Content Editor and Analyst. Define action and resource scope for read, create, edit, publish, stock adjustment, order transition, export and refund. Default to least privilege. Backend validates staff audience and grants on every protected action. UI navigation metadata controls visibility only. Phase 02-A adds a staff-only mock session in local development and blocks production dashboard access until a staff authentication backend is integrated. See [Authentication Foundation](authentication-foundation.md).
+
+Backend owns tamper-evident audit of catalog/price changes and publication, stock adjustments, order transitions, refunds, grants and sensitive customer views or exports. Record actor, action, resource, UTC timestamp, reason when required and correlation ID. Approve access, retention and review process. Exclude credentials, OTPs, raw payment data and unnecessary personal data.
+
+## Financial operations
+
+Phase 06 uses a development-only Finance repository with strict schemas, typed state transitions, a deterministic execution adapter and one atomic same-tab storage write for aggregate facts, notes, audit events and receipts. Orders retain their purchase snapshots and are read through a dedicated evidence projection. Finance owns the current financial projection. Paid cancellation invalidates both domains. Refund commands only write Finance and preserve order, fulfillment and inventory history. Authorized dashboard summaries use the same reporting queries, with Tehran day boundaries. Production requires durable provider verification, resource authorization, cross-process concurrency and approved Finance policy. [Finance handoff](handoff/phase-06/README.md)

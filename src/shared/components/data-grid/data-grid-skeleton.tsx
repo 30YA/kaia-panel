@@ -24,7 +24,7 @@ export function DataGridSkeleton({
 
   return (
     <div className="rounded-xl border bg-card">
-      <Table>
+      <Table scrollControls={false}>
         <TableHeader>
           <TableRow className="hover:bg-transparent">
             {headKeys.map((key) => (

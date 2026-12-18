@@ -8,7 +8,14 @@
     "build": "next build",
     "start": "next start",
     "lint": "biome check",
-    "format": "biome format --write"
+    "format": "biome format --write",
+    "test:auth": "tsc --module commonjs --target es2020 --strict --skipLibCheck --esModuleInterop --resolveJsonModule --outDir .next/auth-tests src/features/auth/tests/*.test.ts && node --test .next/auth-tests/features/auth/tests/*.test.js",
+    "test:catalog": "tsc --module commonjs --target es2022 --strict --skipLibCheck --esModuleInterop --resolveJsonModule --outDir .next/catalog-tests src/features/catalog-taxonomy/tests/*.test.ts && node --test .next/catalog-tests/features/catalog-taxonomy/tests/*.test.js",
+    "test:attributes": "tsc --module commonjs --target es2022 --strict --skipLibCheck --esModuleInterop --resolveJsonModule --outDir .next/attribute-tests src/features/product-attributes/tests/*.test.ts && node --test .next/attribute-tests/features/product-attributes/tests/*.test.js",
+    "test:products": "tsc --module commonjs --target es2022 --strict --skipLibCheck --esModuleInterop --resolveJsonModule --outDir .next/product-tests src/features/products/tests/*.test.ts && node --test .next/product-tests/features/products/tests/*.test.js",
+    "test:inventory": "tsc --module commonjs --target es2022 --strict --skipLibCheck --esModuleInterop --resolveJsonModule --outDir .next/inventory-tests src/features/inventory/tests/*.test.ts && node --test .next/inventory-tests/features/inventory/tests/*.test.js",
+    "test:orders": "tsc --module commonjs --target es2022 --strict --skipLibCheck --esModuleInterop --resolveJsonModule --outDir .next/order-tests src/features/orders/tests/*.test.ts && node --test .next/order-tests/features/orders/tests/*.test.js",
+    "test:finance": "tsc --module commonjs --target es2022 --strict --skipLibCheck --esModuleInterop --resolveJsonModule --outDir .next/finance-tests src/features/finance/tests/*.test.ts && node --test .next/finance-tests/features/finance/tests/*.test.js"
   },
   "dependencies": {
     "@base-ui/react": "^1.5.0",

@@ -1,24 +1,24 @@
-# kaia-panel
+# KAIA Admin
 
-An admin panel built with Next.js, TypeScript, and shadcn/ui. It includes a dashboard, a customer data grid, a file upload demo, messaging, and an AI chat interface.
+پنل مستقل مدیریت فروشگاه کایا با Next.js، TypeScript و shadcn/ui. نقطه ورود فاز اول داشبورد فارسی و راست‌چین فروشگاه است. داشبورد در این فاز وضعیت خالی را نمایش می‌دهد و به داده‌ها یا حساب‌های واقعی دسترسی ندارد.
 
-## Getting started
+## اجرای محلی
 
-Use Node.js 20.9 or later and pnpm 12.14.0.
+به Node.js نسخه 20.9 یا بالاتر و pnpm نسخه 12.14.0 نیاز است.
 
 ```bash
 pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-Open [localhost:3000](http://localhost:3000). The home route redirects to `/login`.
+نشانی [localhost:3000](http://localhost:3000) به داشبورد هدایت می‌شود. در توسعه، ورود آزمایشی برای مشاهدهٔ داشبورد لازم است. [راهنمای ورود آزمایشی](docs/admin/authentication-foundation.md) مسیرهای نمونه در [نقشه مسیرها](docs/admin/route-map.md) ثبت شده‌اند.
 
-## Project commands
-
-| Command | Purpose |
+| فرمان | کاربرد |
 | --- | --- |
-| `pnpm lint` | Check formatting and lint rules with Biome. |
-| `pnpm build` | Create a production build. The build downloads Inter and Geist Mono from Google Fonts. |
-| `pnpm start` | Run the production server after building. |
+| `pnpm exec next typegen` | ساخت انواع مسیرها |
+| `pnpm exec tsc --noEmit` | بررسی TypeScript |
+| `pnpm lint` | بررسی کد با Biome |
+| `pnpm build` | ساخت production، شامل دریافت Inter و Geist Mono از Google Fonts |
+| `pnpm start` | اجرای خروجی production |
 
-See the [documentation index](docs/INDEX.md) for the project structure and development guides.
+[معماری](docs/admin/architecture.md) · [نقشه راه](docs/admin/roadmap.md) · [وضعیت پیشرفت](docs/admin/progress.md) · [قراردادهای API](docs/admin/api/contract-registry.md) · [مستندات تحویل فروشگاه](docs/backend-handoff/README.md)

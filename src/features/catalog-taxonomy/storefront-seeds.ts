@@ -1,0 +1,85 @@
+import type { Category, Collection } from "./model";
+
+// Projections of the synthetic Storefront handoff catalog and its product memberships.
+export const categorySeeds: readonly Category[] = [
+  {
+    id: "tees",
+    name: "تیشرت‌ها",
+    slug: "tees",
+    description: "",
+    sortOrder: 0,
+    status: "active",
+    image: null,
+    productCount: 8,
+    createdAt: null,
+    updatedAt: null,
+    revision: 1,
+  },
+  {
+    id: "hoodies",
+    name: "هودی‌ها",
+    slug: "hoodies",
+    description: "",
+    sortOrder: 1,
+    status: "active",
+    image: null,
+    productCount: 4,
+    createdAt: null,
+    updatedAt: null,
+    revision: 1,
+  },
+];
+
+export const collectionSeeds: readonly Collection[] = [
+  {
+    id: "nature",
+    name: "مجموعه طبیعت",
+    slug: "nature",
+    description: "کوهستان، جنگل و آرامش بیرون از شهر",
+    sortOrder: 0,
+    status: "published",
+    image: {
+      src: "/images/brand/v2/alpine.webp",
+      alt: "قله‌ای برفی در میان مه و درختان پاییزی",
+    },
+    productCount: 8,
+    createdAt: null,
+    updatedAt: null,
+    publishedAt: null,
+    revision: 1,
+  },
+  {
+    id: "art",
+    name: "مجموعه هنر",
+    slug: "art",
+    description: "خط، فرم و برداشت‌هایی از هنر کلاسیک",
+    sortOrder: 1,
+    status: "published",
+    image: {
+      src: "/images/collections/art.webp",
+      alt: "نور و سایه روی تیشرت کرم با چهرهٔ خطی",
+    },
+    productCount: 5,
+    createdAt: null,
+    updatedAt: null,
+    publishedAt: null,
+    revision: 1,
+  },
+  {
+    id: "cosmos",
+    name: "مجموعه کیهان",
+    slug: "cosmos",
+    description: "طرح‌هایی از مدار، ماه و ستاره‌ها",
+    sortOrder: 2,
+    status: "published",
+    image: {
+      src: "/images/collections/cosmos.webp",
+      alt: "نقش سیاره و حلقه‌های روشن روی هودی زیتونی",
+    },
+    productCount: 3,
+    createdAt: null,
+    updatedAt: null,
+    publishedAt: null,
+    revision: 1,
+  },
+];

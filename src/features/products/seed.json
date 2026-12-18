@@ -1,0 +1,1890 @@
+{
+  "products": [
+    {
+      "id": "moonrise",
+      "slug": "moonrise",
+      "name": "تیشرت طلوع ماه",
+      "categoryId": "tees",
+      "collectionIds": ["nature", "cosmos"],
+      "sizeGuideId": null,
+      "revision": 1,
+      "status": "published",
+      "content": {
+        "description": "ماه کامل و ابرهای مرکبی روی تیشرت آزاد نخی.",
+        "designNote": "",
+        "specifications": [],
+        "care": []
+      },
+      "variants": [
+        {
+          "id": "moonrise-black-S",
+          "colorId": "black",
+          "sizeId": "S",
+          "sku": "KAIA-MOONRISE-BLACK-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "moonrise-black-M",
+          "colorId": "black",
+          "sizeId": "M",
+          "sku": "KAIA-MOONRISE-BLACK-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "moonrise-black-L",
+          "colorId": "black",
+          "sizeId": "L",
+          "sku": "KAIA-MOONRISE-BLACK-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "moonrise-black-XL",
+          "colorId": "black",
+          "sizeId": "XL",
+          "sku": "KAIA-MOONRISE-BLACK-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "moonrise-bone-S",
+          "colorId": "bone",
+          "sizeId": "S",
+          "sku": "KAIA-MOONRISE-BONE-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "moonrise-bone-M",
+          "colorId": "bone",
+          "sizeId": "M",
+          "sku": "KAIA-MOONRISE-BONE-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "moonrise-bone-L",
+          "colorId": "bone",
+          "sizeId": "L",
+          "sku": "KAIA-MOONRISE-BONE-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "moonrise-bone-XL",
+          "colorId": "bone",
+          "sizeId": "XL",
+          "sku": "KAIA-MOONRISE-BONE-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        }
+      ],
+      "price": {
+        "amount": 790000,
+        "compareAt": null
+      },
+      "media": {
+        "primaryId": "handoff:/images/products/v2/moonrise.webp",
+        "gallery": [
+          {
+            "assetId": "handoff:/images/products/v2/moonrise.webp",
+            "colorId": null,
+            "alt": null
+          }
+        ]
+      },
+      "createdAt": "2026-11-18",
+      "updatedAt": null,
+      "publishedAt": null,
+      "archivedAt": null
+    },
+    {
+      "id": "wave",
+      "slug": "wave",
+      "name": "تیشرت موج",
+      "categoryId": "tees",
+      "collectionIds": ["nature", "art"],
+      "sizeGuideId": null,
+      "revision": 1,
+      "status": "published",
+      "content": {
+        "description": "موجی از خطوط مرکبی و خورشیدی خاکی روی پنبه نرم.",
+        "designNote": "",
+        "specifications": [],
+        "care": []
+      },
+      "variants": [
+        {
+          "id": "wave-cream-S",
+          "colorId": "cream",
+          "sizeId": "S",
+          "sku": "KAIA-WAVE-CREAM-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "wave-cream-M",
+          "colorId": "cream",
+          "sizeId": "M",
+          "sku": "KAIA-WAVE-CREAM-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "wave-cream-L",
+          "colorId": "cream",
+          "sizeId": "L",
+          "sku": "KAIA-WAVE-CREAM-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "wave-cream-XL",
+          "colorId": "cream",
+          "sizeId": "XL",
+          "sku": "KAIA-WAVE-CREAM-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "wave-black-S",
+          "colorId": "black",
+          "sizeId": "S",
+          "sku": "KAIA-WAVE-BLACK-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "wave-black-M",
+          "colorId": "black",
+          "sizeId": "M",
+          "sku": "KAIA-WAVE-BLACK-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "wave-black-L",
+          "colorId": "black",
+          "sizeId": "L",
+          "sku": "KAIA-WAVE-BLACK-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "wave-black-XL",
+          "colorId": "black",
+          "sizeId": "XL",
+          "sku": "KAIA-WAVE-BLACK-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "wave-charcoal-S",
+          "colorId": "charcoal",
+          "sizeId": "S",
+          "sku": "KAIA-WAVE-CHARCOAL-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "wave-charcoal-M",
+          "colorId": "charcoal",
+          "sizeId": "M",
+          "sku": "KAIA-WAVE-CHARCOAL-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "wave-charcoal-L",
+          "colorId": "charcoal",
+          "sizeId": "L",
+          "sku": "KAIA-WAVE-CHARCOAL-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "wave-charcoal-XL",
+          "colorId": "charcoal",
+          "sizeId": "XL",
+          "sku": "KAIA-WAVE-CHARCOAL-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        }
+      ],
+      "price": {
+        "amount": 790000,
+        "compareAt": null
+      },
+      "media": {
+        "primaryId": "handoff:/images/products/v2/wave.webp",
+        "gallery": [
+          {
+            "assetId": "handoff:/images/products/v2/wave.webp",
+            "colorId": null,
+            "alt": null
+          }
+        ]
+      },
+      "createdAt": "2026-10-14",
+      "updatedAt": null,
+      "publishedAt": null,
+      "archivedAt": null
+    },
+    {
+      "id": "mountain",
+      "slug": "mountain",
+      "name": "تیشرت کوهستان",
+      "categoryId": "tees",
+      "collectionIds": ["nature"],
+      "sizeGuideId": null,
+      "revision": 1,
+      "status": "published",
+      "content": {
+        "description": "خط افق کوهستان و خورشید مسی، چاپ‌شده روی پنبه ضخیم با برش آزاد.",
+        "designNote": "",
+        "specifications": [],
+        "care": []
+      },
+      "variants": [
+        {
+          "id": "mountain-bone-S",
+          "colorId": "bone",
+          "sizeId": "S",
+          "sku": "KAIA-MOUNTAIN-BONE-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "mountain-bone-M",
+          "colorId": "bone",
+          "sizeId": "M",
+          "sku": "KAIA-MOUNTAIN-BONE-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "mountain-bone-L",
+          "colorId": "bone",
+          "sizeId": "L",
+          "sku": "KAIA-MOUNTAIN-BONE-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "mountain-bone-XL",
+          "colorId": "bone",
+          "sizeId": "XL",
+          "sku": "KAIA-MOUNTAIN-BONE-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "mountain-olive-S",
+          "colorId": "olive",
+          "sizeId": "S",
+          "sku": "KAIA-MOUNTAIN-OLIVE-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "mountain-olive-M",
+          "colorId": "olive",
+          "sizeId": "M",
+          "sku": "KAIA-MOUNTAIN-OLIVE-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "mountain-olive-L",
+          "colorId": "olive",
+          "sizeId": "L",
+          "sku": "KAIA-MOUNTAIN-OLIVE-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "mountain-olive-XL",
+          "colorId": "olive",
+          "sizeId": "XL",
+          "sku": "KAIA-MOUNTAIN-OLIVE-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "mountain-charcoal-S",
+          "colorId": "charcoal",
+          "sizeId": "S",
+          "sku": "KAIA-MOUNTAIN-CHARCOAL-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "mountain-charcoal-M",
+          "colorId": "charcoal",
+          "sizeId": "M",
+          "sku": "KAIA-MOUNTAIN-CHARCOAL-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "mountain-charcoal-L",
+          "colorId": "charcoal",
+          "sizeId": "L",
+          "sku": "KAIA-MOUNTAIN-CHARCOAL-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "mountain-charcoal-XL",
+          "colorId": "charcoal",
+          "sizeId": "XL",
+          "sku": "KAIA-MOUNTAIN-CHARCOAL-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        }
+      ],
+      "price": {
+        "amount": 890000,
+        "compareAt": null
+      },
+      "media": {
+        "primaryId": "handoff:/images/products/v2/mountain.webp",
+        "gallery": [
+          {
+            "assetId": "handoff:/images/products/v2/mountain.webp",
+            "colorId": null,
+            "alt": null
+          }
+        ]
+      },
+      "createdAt": "2026-11-21",
+      "updatedAt": null,
+      "publishedAt": null,
+      "archivedAt": null
+    },
+    {
+      "id": "apollo",
+      "slug": "apollo",
+      "name": "تیشرت آپولو",
+      "categoryId": "tees",
+      "collectionIds": ["art"],
+      "sizeGuideId": null,
+      "revision": 1,
+      "status": "published",
+      "content": {
+        "description": "برداشتی گرافیکی از مجسمه کلاسیک آپولو، با برش راحت.",
+        "designNote": "",
+        "specifications": [],
+        "care": []
+      },
+      "variants": [
+        {
+          "id": "apollo-cream-S",
+          "colorId": "cream",
+          "sizeId": "S",
+          "sku": "KAIA-APOLLO-CREAM-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "apollo-cream-M",
+          "colorId": "cream",
+          "sizeId": "M",
+          "sku": "KAIA-APOLLO-CREAM-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "apollo-cream-L",
+          "colorId": "cream",
+          "sizeId": "L",
+          "sku": "KAIA-APOLLO-CREAM-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "apollo-cream-XL",
+          "colorId": "cream",
+          "sizeId": "XL",
+          "sku": "KAIA-APOLLO-CREAM-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "apollo-bone-S",
+          "colorId": "bone",
+          "sizeId": "S",
+          "sku": "KAIA-APOLLO-BONE-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "apollo-bone-M",
+          "colorId": "bone",
+          "sizeId": "M",
+          "sku": "KAIA-APOLLO-BONE-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "apollo-bone-L",
+          "colorId": "bone",
+          "sizeId": "L",
+          "sku": "KAIA-APOLLO-BONE-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "apollo-bone-XL",
+          "colorId": "bone",
+          "sizeId": "XL",
+          "sku": "KAIA-APOLLO-BONE-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        }
+      ],
+      "price": {
+        "amount": 890000,
+        "compareAt": null
+      },
+      "media": {
+        "primaryId": "handoff:/images/products/v2/apollo.webp",
+        "gallery": [
+          {
+            "assetId": "handoff:/images/products/v2/apollo.webp",
+            "colorId": null,
+            "alt": null
+          }
+        ]
+      },
+      "createdAt": "2026-09-10",
+      "updatedAt": null,
+      "publishedAt": null,
+      "archivedAt": null
+    },
+    {
+      "id": "koi",
+      "slug": "koi",
+      "name": "تیشرت ماهی کوی",
+      "categoryId": "tees",
+      "collectionIds": ["art", "nature"],
+      "sizeGuideId": null,
+      "revision": 1,
+      "status": "published",
+      "content": {
+        "description": "دو ماهی مرکبی روی پارچه نخی کرم با برش معمولی.",
+        "designNote": "",
+        "specifications": [],
+        "care": []
+      },
+      "variants": [
+        {
+          "id": "koi-cream-S",
+          "colorId": "cream",
+          "sizeId": "S",
+          "sku": "KAIA-KOI-CREAM-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "koi-cream-M",
+          "colorId": "cream",
+          "sizeId": "M",
+          "sku": "KAIA-KOI-CREAM-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "koi-cream-L",
+          "colorId": "cream",
+          "sizeId": "L",
+          "sku": "KAIA-KOI-CREAM-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "koi-cream-XL",
+          "colorId": "cream",
+          "sizeId": "XL",
+          "sku": "KAIA-KOI-CREAM-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "koi-charcoal-S",
+          "colorId": "charcoal",
+          "sizeId": "S",
+          "sku": "KAIA-KOI-CHARCOAL-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "koi-charcoal-M",
+          "colorId": "charcoal",
+          "sizeId": "M",
+          "sku": "KAIA-KOI-CHARCOAL-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "koi-charcoal-L",
+          "colorId": "charcoal",
+          "sizeId": "L",
+          "sku": "KAIA-KOI-CHARCOAL-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "koi-charcoal-XL",
+          "colorId": "charcoal",
+          "sizeId": "XL",
+          "sku": "KAIA-KOI-CHARCOAL-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        }
+      ],
+      "price": {
+        "amount": 760000,
+        "compareAt": null
+      },
+      "media": {
+        "primaryId": "handoff:/images/products/v2/koi.webp",
+        "gallery": [
+          {
+            "assetId": "handoff:/images/products/v2/koi.webp",
+            "colorId": null,
+            "alt": null
+          }
+        ]
+      },
+      "createdAt": "2026-09-18",
+      "updatedAt": null,
+      "publishedAt": null,
+      "archivedAt": null
+    },
+    {
+      "id": "orbit",
+      "slug": "orbit",
+      "name": "تیشرت مدار",
+      "categoryId": "tees",
+      "collectionIds": ["cosmos"],
+      "sizeGuideId": null,
+      "revision": 1,
+      "status": "published",
+      "content": {
+        "description": "مدار سیاره‌ها با خطوط ظریف روی تیشرت آزاد مشکی.",
+        "designNote": "",
+        "specifications": [],
+        "care": []
+      },
+      "variants": [
+        {
+          "id": "orbit-black-S",
+          "colorId": "black",
+          "sizeId": "S",
+          "sku": "KAIA-ORBIT-BLACK-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "orbit-black-M",
+          "colorId": "black",
+          "sizeId": "M",
+          "sku": "KAIA-ORBIT-BLACK-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "orbit-black-L",
+          "colorId": "black",
+          "sizeId": "L",
+          "sku": "KAIA-ORBIT-BLACK-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "orbit-black-XL",
+          "colorId": "black",
+          "sizeId": "XL",
+          "sku": "KAIA-ORBIT-BLACK-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "orbit-charcoal-S",
+          "colorId": "charcoal",
+          "sizeId": "S",
+          "sku": "KAIA-ORBIT-CHARCOAL-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "orbit-charcoal-M",
+          "colorId": "charcoal",
+          "sizeId": "M",
+          "sku": "KAIA-ORBIT-CHARCOAL-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "orbit-charcoal-L",
+          "colorId": "charcoal",
+          "sizeId": "L",
+          "sku": "KAIA-ORBIT-CHARCOAL-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "orbit-charcoal-XL",
+          "colorId": "charcoal",
+          "sizeId": "XL",
+          "sku": "KAIA-ORBIT-CHARCOAL-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        }
+      ],
+      "price": {
+        "amount": 860000,
+        "compareAt": null
+      },
+      "media": {
+        "primaryId": "handoff:/images/products/v2/orbit.webp",
+        "gallery": [
+          {
+            "assetId": "handoff:/images/products/v2/orbit.webp",
+            "colorId": null,
+            "alt": null
+          }
+        ]
+      },
+      "createdAt": "2026-11-07",
+      "updatedAt": null,
+      "publishedAt": null,
+      "archivedAt": null
+    },
+    {
+      "id": "silence",
+      "slug": "silence",
+      "name": "تیشرت سکوت",
+      "categoryId": "tees",
+      "collectionIds": ["art"],
+      "sizeGuideId": null,
+      "revision": 1,
+      "status": "published",
+      "content": {
+        "description": "یک چهره خطی با برش آزاد، روی پارچه زغالی نرم.",
+        "designNote": "",
+        "specifications": [],
+        "care": []
+      },
+      "variants": [
+        {
+          "id": "silence-charcoal-S",
+          "colorId": "charcoal",
+          "sizeId": "S",
+          "sku": "KAIA-SILENCE-CHARCOAL-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "silence-charcoal-M",
+          "colorId": "charcoal",
+          "sizeId": "M",
+          "sku": "KAIA-SILENCE-CHARCOAL-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "silence-charcoal-L",
+          "colorId": "charcoal",
+          "sizeId": "L",
+          "sku": "KAIA-SILENCE-CHARCOAL-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "silence-charcoal-XL",
+          "colorId": "charcoal",
+          "sizeId": "XL",
+          "sku": "KAIA-SILENCE-CHARCOAL-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "silence-cream-S",
+          "colorId": "cream",
+          "sizeId": "S",
+          "sku": "KAIA-SILENCE-CREAM-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "silence-cream-M",
+          "colorId": "cream",
+          "sizeId": "M",
+          "sku": "KAIA-SILENCE-CREAM-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "silence-cream-L",
+          "colorId": "cream",
+          "sizeId": "L",
+          "sku": "KAIA-SILENCE-CREAM-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "silence-cream-XL",
+          "colorId": "cream",
+          "sizeId": "XL",
+          "sku": "KAIA-SILENCE-CREAM-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        }
+      ],
+      "price": {
+        "amount": 690000,
+        "compareAt": null
+      },
+      "media": {
+        "primaryId": "handoff:/images/products/v2/silence.webp",
+        "gallery": [
+          {
+            "assetId": "handoff:/images/products/v2/silence.webp",
+            "colorId": null,
+            "alt": null
+          }
+        ]
+      },
+      "createdAt": "2026-10-22",
+      "updatedAt": null,
+      "publishedAt": null,
+      "archivedAt": null
+    },
+    {
+      "id": "horizon",
+      "slug": "horizon",
+      "name": "تیشرت افق",
+      "categoryId": "tees",
+      "collectionIds": ["nature"],
+      "sizeGuideId": null,
+      "revision": 1,
+      "status": "published",
+      "content": {
+        "description": "رد کم‌رنگ خورشید روی خط افق، بر پارچه نخی زیتونی.",
+        "designNote": "",
+        "specifications": [],
+        "care": []
+      },
+      "variants": [
+        {
+          "id": "horizon-olive-S",
+          "colorId": "olive",
+          "sizeId": "S",
+          "sku": "KAIA-HORIZON-OLIVE-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "horizon-olive-M",
+          "colorId": "olive",
+          "sizeId": "M",
+          "sku": "KAIA-HORIZON-OLIVE-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "horizon-olive-L",
+          "colorId": "olive",
+          "sizeId": "L",
+          "sku": "KAIA-HORIZON-OLIVE-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "horizon-olive-XL",
+          "colorId": "olive",
+          "sizeId": "XL",
+          "sku": "KAIA-HORIZON-OLIVE-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "horizon-black-S",
+          "colorId": "black",
+          "sizeId": "S",
+          "sku": "KAIA-HORIZON-BLACK-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "horizon-black-M",
+          "colorId": "black",
+          "sizeId": "M",
+          "sku": "KAIA-HORIZON-BLACK-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "horizon-black-L",
+          "colorId": "black",
+          "sizeId": "L",
+          "sku": "KAIA-HORIZON-BLACK-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "horizon-black-XL",
+          "colorId": "black",
+          "sizeId": "XL",
+          "sku": "KAIA-HORIZON-BLACK-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        }
+      ],
+      "price": {
+        "amount": 740000,
+        "compareAt": null
+      },
+      "media": {
+        "primaryId": "handoff:/images/products/v2/horizon.webp",
+        "gallery": [
+          {
+            "assetId": "handoff:/images/products/v2/horizon.webp",
+            "colorId": null,
+            "alt": null
+          }
+        ]
+      },
+      "createdAt": "2026-11-28",
+      "updatedAt": null,
+      "publishedAt": null,
+      "archivedAt": null
+    },
+    {
+      "id": "forest",
+      "slug": "forest",
+      "name": "هودی جنگل",
+      "categoryId": "hoodies",
+      "collectionIds": ["nature"],
+      "sizeGuideId": null,
+      "revision": 1,
+      "status": "published",
+      "content": {
+        "description": "جنگلی آرام زیر هلال ماه، روی هودی پنبه‌ای ضخیم.",
+        "designNote": "طرح پشت هودی از سکوت جنگل در شب و روشنایی کم‌رنگ هلال ماه الهام گرفته است.",
+        "specifications": [
+          {
+            "label": "پارچه",
+            "value": "پنبهٔ ضخیم"
+          },
+          {
+            "label": "طرح",
+            "value": "چاپ کاج و هلال ماه در پشت"
+          },
+          {
+            "label": "جیب",
+            "value": "کانگورویی"
+          }
+        ],
+        "care": [
+          "لباس را پشت‌ورو و با آب سرد بشوی.",
+          "برای محافظت از طرح، اتو را مستقیم روی چاپ نگذار."
+        ]
+      },
+      "variants": [
+        {
+          "id": "forest-olive-S",
+          "colorId": "olive",
+          "sizeId": "S",
+          "sku": "KAIA-FOREST-OLIVE-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "forest-olive-M",
+          "colorId": "olive",
+          "sizeId": "M",
+          "sku": "KAIA-FOREST-OLIVE-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "forest-olive-L",
+          "colorId": "olive",
+          "sizeId": "L",
+          "sku": "KAIA-FOREST-OLIVE-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "forest-olive-XL",
+          "colorId": "olive",
+          "sizeId": "XL",
+          "sku": "KAIA-FOREST-OLIVE-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "forest-black-S",
+          "colorId": "black",
+          "sizeId": "S",
+          "sku": "KAIA-FOREST-BLACK-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "forest-black-M",
+          "colorId": "black",
+          "sizeId": "M",
+          "sku": "KAIA-FOREST-BLACK-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "forest-black-L",
+          "colorId": "black",
+          "sizeId": "L",
+          "sku": "KAIA-FOREST-BLACK-L",
+          "status": "active",
+          "price": {
+            "amount": 1690000,
+            "compareAt": null
+          },
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "forest-black-XL",
+          "colorId": "black",
+          "sizeId": "XL",
+          "sku": "KAIA-FOREST-BLACK-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "forest-bone-S",
+          "colorId": "bone",
+          "sizeId": "S",
+          "sku": "KAIA-FOREST-BONE-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "forest-bone-M",
+          "colorId": "bone",
+          "sizeId": "M",
+          "sku": "KAIA-FOREST-BONE-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "forest-bone-L",
+          "colorId": "bone",
+          "sizeId": "L",
+          "sku": "KAIA-FOREST-BONE-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "forest-bone-XL",
+          "colorId": "bone",
+          "sizeId": "XL",
+          "sku": "KAIA-FOREST-BONE-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        }
+      ],
+      "price": {
+        "amount": 1590000,
+        "compareAt": null
+      },
+      "media": {
+        "primaryId": "handoff:/images/products/v2/forest.webp",
+        "gallery": [
+          {
+            "assetId": "handoff:/images/products/v2/forest.webp",
+            "colorId": null,
+            "alt": null
+          },
+          {
+            "assetId": "handoff:/images/products/detail/forest-mountain.webp",
+            "colorId": "olive",
+            "alt": null
+          },
+          {
+            "assetId": "handoff:/images/products/detail/forest-front.webp",
+            "colorId": "olive",
+            "alt": null
+          },
+          {
+            "assetId": "handoff:/images/products/detail/forest-fabric.webp",
+            "colorId": "olive",
+            "alt": null
+          },
+          {
+            "assetId": "handoff:/images/products/detail/forest-black.webp",
+            "colorId": "black",
+            "alt": null
+          }
+        ]
+      },
+      "createdAt": "2026-10-11",
+      "updatedAt": null,
+      "publishedAt": null,
+      "archivedAt": null
+    },
+    {
+      "id": "alpine",
+      "slug": "alpine",
+      "name": "هودی کوهستان",
+      "categoryId": "hoodies",
+      "collectionIds": ["nature"],
+      "sizeGuideId": null,
+      "revision": 1,
+      "status": "published",
+      "content": {
+        "description": "قله‌های مرکبی و طلوع مسی، روی هودی آزاد استخوانی.",
+        "designNote": "",
+        "specifications": [],
+        "care": []
+      },
+      "variants": [
+        {
+          "id": "alpine-bone-S",
+          "colorId": "bone",
+          "sizeId": "S",
+          "sku": "KAIA-ALPINE-BONE-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "alpine-bone-M",
+          "colorId": "bone",
+          "sizeId": "M",
+          "sku": "KAIA-ALPINE-BONE-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "alpine-bone-L",
+          "colorId": "bone",
+          "sizeId": "L",
+          "sku": "KAIA-ALPINE-BONE-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "alpine-bone-XL",
+          "colorId": "bone",
+          "sizeId": "XL",
+          "sku": "KAIA-ALPINE-BONE-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "alpine-olive-S",
+          "colorId": "olive",
+          "sizeId": "S",
+          "sku": "KAIA-ALPINE-OLIVE-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "alpine-olive-M",
+          "colorId": "olive",
+          "sizeId": "M",
+          "sku": "KAIA-ALPINE-OLIVE-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "alpine-olive-L",
+          "colorId": "olive",
+          "sizeId": "L",
+          "sku": "KAIA-ALPINE-OLIVE-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "alpine-olive-XL",
+          "colorId": "olive",
+          "sizeId": "XL",
+          "sku": "KAIA-ALPINE-OLIVE-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "alpine-black-S",
+          "colorId": "black",
+          "sizeId": "S",
+          "sku": "KAIA-ALPINE-BLACK-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "alpine-black-M",
+          "colorId": "black",
+          "sizeId": "M",
+          "sku": "KAIA-ALPINE-BLACK-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "alpine-black-L",
+          "colorId": "black",
+          "sizeId": "L",
+          "sku": "KAIA-ALPINE-BLACK-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "alpine-black-XL",
+          "colorId": "black",
+          "sizeId": "XL",
+          "sku": "KAIA-ALPINE-BLACK-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        }
+      ],
+      "price": {
+        "amount": 1490000,
+        "compareAt": 1690000
+      },
+      "media": {
+        "primaryId": "handoff:/images/products/v2/alpine.webp",
+        "gallery": [
+          {
+            "assetId": "handoff:/images/products/v2/alpine.webp",
+            "colorId": null,
+            "alt": null
+          }
+        ]
+      },
+      "createdAt": "2026-10-24",
+      "updatedAt": null,
+      "publishedAt": null,
+      "archivedAt": null
+    },
+    {
+      "id": "botanical",
+      "slug": "botanical",
+      "name": "هودی گیاه‌شناسی",
+      "categoryId": "hoodies",
+      "collectionIds": ["nature", "art"],
+      "sizeGuideId": null,
+      "revision": 1,
+      "status": "published",
+      "content": {
+        "description": "شاخه‌ای ظریف با چاپ هنری روی پارچه پنبه‌ای کرم.",
+        "designNote": "",
+        "specifications": [],
+        "care": []
+      },
+      "variants": [
+        {
+          "id": "botanical-cream-S",
+          "colorId": "cream",
+          "sizeId": "S",
+          "sku": "KAIA-BOTANICAL-CREAM-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "botanical-cream-M",
+          "colorId": "cream",
+          "sizeId": "M",
+          "sku": "KAIA-BOTANICAL-CREAM-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "botanical-cream-L",
+          "colorId": "cream",
+          "sizeId": "L",
+          "sku": "KAIA-BOTANICAL-CREAM-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "botanical-cream-XL",
+          "colorId": "cream",
+          "sizeId": "XL",
+          "sku": "KAIA-BOTANICAL-CREAM-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "botanical-olive-S",
+          "colorId": "olive",
+          "sizeId": "S",
+          "sku": "KAIA-BOTANICAL-OLIVE-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "botanical-olive-M",
+          "colorId": "olive",
+          "sizeId": "M",
+          "sku": "KAIA-BOTANICAL-OLIVE-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "botanical-olive-L",
+          "colorId": "olive",
+          "sizeId": "L",
+          "sku": "KAIA-BOTANICAL-OLIVE-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "botanical-olive-XL",
+          "colorId": "olive",
+          "sizeId": "XL",
+          "sku": "KAIA-BOTANICAL-OLIVE-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        }
+      ],
+      "price": {
+        "amount": 1690000,
+        "compareAt": null
+      },
+      "media": {
+        "primaryId": "handoff:/images/products/v2/botanical.webp",
+        "gallery": [
+          {
+            "assetId": "handoff:/images/products/v2/botanical.webp",
+            "colorId": null,
+            "alt": null
+          }
+        ]
+      },
+      "createdAt": "2026-11-25",
+      "updatedAt": null,
+      "publishedAt": null,
+      "archivedAt": null
+    },
+    {
+      "id": "galaxy",
+      "slug": "galaxy",
+      "name": "هودی کهکشان",
+      "categoryId": "hoodies",
+      "collectionIds": ["cosmos"],
+      "sizeGuideId": null,
+      "revision": 1,
+      "status": "published",
+      "content": {
+        "description": "سیاره‌ای حلقه‌دار روی هودی مشکی با رویه نرم و کلاه آزاد.",
+        "designNote": "",
+        "specifications": [],
+        "care": []
+      },
+      "variants": [
+        {
+          "id": "galaxy-black-S",
+          "colorId": "black",
+          "sizeId": "S",
+          "sku": "KAIA-GALAXY-BLACK-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "galaxy-black-M",
+          "colorId": "black",
+          "sizeId": "M",
+          "sku": "KAIA-GALAXY-BLACK-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "galaxy-black-L",
+          "colorId": "black",
+          "sizeId": "L",
+          "sku": "KAIA-GALAXY-BLACK-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "galaxy-black-XL",
+          "colorId": "black",
+          "sizeId": "XL",
+          "sku": "KAIA-GALAXY-BLACK-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "galaxy-charcoal-S",
+          "colorId": "charcoal",
+          "sizeId": "S",
+          "sku": "KAIA-GALAXY-CHARCOAL-S",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "galaxy-charcoal-M",
+          "colorId": "charcoal",
+          "sizeId": "M",
+          "sku": "KAIA-GALAXY-CHARCOAL-M",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "galaxy-charcoal-L",
+          "colorId": "charcoal",
+          "sizeId": "L",
+          "sku": "KAIA-GALAXY-CHARCOAL-L",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        },
+        {
+          "id": "galaxy-charcoal-XL",
+          "colorId": "charcoal",
+          "sizeId": "XL",
+          "sku": "KAIA-GALAXY-CHARCOAL-XL",
+          "status": "active",
+          "price": null,
+          "createdAt": null,
+          "updatedAt": null
+        }
+      ],
+      "price": {
+        "amount": 1890000,
+        "compareAt": null
+      },
+      "media": {
+        "primaryId": "handoff:/images/products/v2/galaxy.webp",
+        "gallery": [
+          {
+            "assetId": "handoff:/images/products/v2/galaxy.webp",
+            "colorId": null,
+            "alt": null
+          }
+        ]
+      },
+      "createdAt": "2026-11-30",
+      "updatedAt": null,
+      "publishedAt": null,
+      "archivedAt": null
+    }
+  ],
+  "media": [
+    {
+      "id": "handoff:/images/products/v2/moonrise.webp",
+      "name": "moonrise.webp",
+      "alt": "تیشرت طلوع ماه با طرح چاپی کایا",
+      "status": "active",
+      "revision": 1,
+      "source": "handoff",
+      "reference": "/images/products/v2/moonrise.webp",
+      "mimeType": null,
+      "sizeBytes": null,
+      "width": null,
+      "height": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    {
+      "id": "handoff:/images/products/v2/wave.webp",
+      "name": "wave.webp",
+      "alt": "تیشرت موج با طرح چاپی کایا",
+      "status": "active",
+      "revision": 1,
+      "source": "handoff",
+      "reference": "/images/products/v2/wave.webp",
+      "mimeType": null,
+      "sizeBytes": null,
+      "width": null,
+      "height": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    {
+      "id": "handoff:/images/products/v2/mountain.webp",
+      "name": "mountain.webp",
+      "alt": "تیشرت کوهستان با طرح چاپی کایا",
+      "status": "active",
+      "revision": 1,
+      "source": "handoff",
+      "reference": "/images/products/v2/mountain.webp",
+      "mimeType": null,
+      "sizeBytes": null,
+      "width": null,
+      "height": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    {
+      "id": "handoff:/images/products/v2/apollo.webp",
+      "name": "apollo.webp",
+      "alt": "تیشرت آپولو با طرح چاپی کایا",
+      "status": "active",
+      "revision": 1,
+      "source": "handoff",
+      "reference": "/images/products/v2/apollo.webp",
+      "mimeType": null,
+      "sizeBytes": null,
+      "width": null,
+      "height": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    {
+      "id": "handoff:/images/products/v2/koi.webp",
+      "name": "koi.webp",
+      "alt": "تیشرت ماهی کوی با طرح چاپی کایا",
+      "status": "active",
+      "revision": 1,
+      "source": "handoff",
+      "reference": "/images/products/v2/koi.webp",
+      "mimeType": null,
+      "sizeBytes": null,
+      "width": null,
+      "height": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    {
+      "id": "handoff:/images/products/v2/orbit.webp",
+      "name": "orbit.webp",
+      "alt": "تیشرت مدار با طرح چاپی کایا",
+      "status": "active",
+      "revision": 1,
+      "source": "handoff",
+      "reference": "/images/products/v2/orbit.webp",
+      "mimeType": null,
+      "sizeBytes": null,
+      "width": null,
+      "height": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    {
+      "id": "handoff:/images/products/v2/silence.webp",
+      "name": "silence.webp",
+      "alt": "تیشرت سکوت با طرح چاپی کایا",
+      "status": "active",
+      "revision": 1,
+      "source": "handoff",
+      "reference": "/images/products/v2/silence.webp",
+      "mimeType": null,
+      "sizeBytes": null,
+      "width": null,
+      "height": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    {
+      "id": "handoff:/images/products/v2/horizon.webp",
+      "name": "horizon.webp",
+      "alt": "تیشرت افق با طرح چاپی کایا",
+      "status": "active",
+      "revision": 1,
+      "source": "handoff",
+      "reference": "/images/products/v2/horizon.webp",
+      "mimeType": null,
+      "sizeBytes": null,
+      "width": null,
+      "height": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    {
+      "id": "handoff:/images/products/v2/forest.webp",
+      "name": "forest.webp",
+      "alt": "هودی جنگل با طرح چاپی کایا",
+      "status": "active",
+      "revision": 1,
+      "source": "handoff",
+      "reference": "/images/products/v2/forest.webp",
+      "mimeType": null,
+      "sizeBytes": null,
+      "width": null,
+      "height": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    {
+      "id": "handoff:/images/products/detail/forest-mountain.webp",
+      "name": "forest-mountain.webp",
+      "alt": "طرح کاج و هلال ماه در پشت هودی زیتونی جنگل، در کوهستان مه‌آلود",
+      "status": "active",
+      "revision": 1,
+      "source": "handoff",
+      "reference": "/images/products/detail/forest-mountain.webp",
+      "mimeType": null,
+      "sizeBytes": null,
+      "width": null,
+      "height": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    {
+      "id": "handoff:/images/products/detail/forest-front.webp",
+      "name": "forest-front.webp",
+      "alt": "نمای جلو و جیب کانگورویی هودی زیتونی جنگل",
+      "status": "active",
+      "revision": 1,
+      "source": "handoff",
+      "reference": "/images/products/detail/forest-front.webp",
+      "mimeType": null,
+      "sizeBytes": null,
+      "width": null,
+      "height": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    {
+      "id": "handoff:/images/products/detail/forest-fabric.webp",
+      "name": "forest-fabric.webp",
+      "alt": "نمای نزدیک بافت و دوخت هودی زیتونی جنگل",
+      "status": "active",
+      "revision": 1,
+      "source": "handoff",
+      "reference": "/images/products/detail/forest-fabric.webp",
+      "mimeType": null,
+      "sizeBytes": null,
+      "width": null,
+      "height": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    {
+      "id": "handoff:/images/products/detail/forest-black.webp",
+      "name": "forest-black.webp",
+      "alt": "نمای پشت هودی مشکی جنگل با چاپ کاج و هلال ماه",
+      "status": "active",
+      "revision": 1,
+      "source": "handoff",
+      "reference": "/images/products/detail/forest-black.webp",
+      "mimeType": null,
+      "sizeBytes": null,
+      "width": null,
+      "height": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    {
+      "id": "handoff:/images/products/v2/alpine.webp",
+      "name": "alpine.webp",
+      "alt": "هودی کوهستان با طرح چاپی کایا",
+      "status": "active",
+      "revision": 1,
+      "source": "handoff",
+      "reference": "/images/products/v2/alpine.webp",
+      "mimeType": null,
+      "sizeBytes": null,
+      "width": null,
+      "height": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    {
+      "id": "handoff:/images/products/v2/botanical.webp",
+      "name": "botanical.webp",
+      "alt": "هودی گیاه‌شناسی با طرح چاپی کایا",
+      "status": "active",
+      "revision": 1,
+      "source": "handoff",
+      "reference": "/images/products/v2/botanical.webp",
+      "mimeType": null,
+      "sizeBytes": null,
+      "width": null,
+      "height": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    {
+      "id": "handoff:/images/products/v2/galaxy.webp",
+      "name": "galaxy.webp",
+      "alt": "هودی کهکشان با طرح چاپی کایا",
+      "status": "active",
+      "revision": 1,
+      "source": "handoff",
+      "reference": "/images/products/v2/galaxy.webp",
+      "mimeType": null,
+      "sizeBytes": null,
+      "width": null,
+      "height": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    {
+      "id": "handoff:/images/brand/v2/alpine.webp",
+      "name": "alpine.webp",
+      "alt": "قله‌ای برفی در میان مه و درختان پاییزی",
+      "status": "active",
+      "revision": 1,
+      "source": "handoff",
+      "reference": "/images/brand/v2/alpine.webp",
+      "mimeType": null,
+      "sizeBytes": null,
+      "width": null,
+      "height": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    {
+      "id": "handoff:/images/collections/art.webp",
+      "name": "art.webp",
+      "alt": "نور و سایه روی تیشرت کرم با چهرهٔ خطی",
+      "status": "active",
+      "revision": 1,
+      "source": "handoff",
+      "reference": "/images/collections/art.webp",
+      "mimeType": null,
+      "sizeBytes": null,
+      "width": null,
+      "height": null,
+      "createdAt": null,
+      "updatedAt": null
+    },
+    {
+      "id": "handoff:/images/collections/cosmos.webp",
+      "name": "cosmos.webp",
+      "alt": "نقش سیاره و حلقه‌های روشن روی هودی زیتونی",
+      "status": "active",
+      "revision": 1,
+      "source": "handoff",
+      "reference": "/images/collections/cosmos.webp",
+      "mimeType": null,
+      "sizeBytes": null,
+      "width": null,
+      "height": null,
+      "createdAt": null,
+      "updatedAt": null
+    }
+  ],
+  "taxonomyMedia": {
+    "categories": {},
+    "collections": {
+      "nature": "handoff:/images/brand/v2/alpine.webp",
+      "art": "handoff:/images/collections/art.webp",
+      "cosmos": "handoff:/images/collections/cosmos.webp"
+    }
+  }
+}
